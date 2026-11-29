@@ -1,3 +1,7 @@
+## 2026-11-29 — Accessible navigation to writings
+
+- Announce whether the desktop Writings and mobile navigation controls are open, and associate each control with its own links.
+
 ## 2026-11-27 — February retrospective reading links
 
 - Link the two publications named in the February 2025 retrospective to the original article and book notes.

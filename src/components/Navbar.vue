@@ -30,8 +30,8 @@
                     @click="dropdownIsOpen = !dropdownIsOpen"
                     class="inline-flex items-center px-1 pt-1 text-lg font-medium text-gray-500 hover:text-gray-700"
                     id="options-menu"
-                    aria-haspopup="true"
-                    aria-expanded="true"
+                    aria-controls="writings-links"
+                    :aria-expanded="dropdownIsOpen"
                   >
                       Writings
                       <svg class="w-5 h-5 ml-2 -mr-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
@@ -49,7 +49,7 @@
                   leave-to-class="transform scale-95 opacity-0"
               >
                   <div v-show="dropdownIsOpen" class="absolute right-0 w-56 mt-2 origin-top-right bg-white rounded-md shadow-lg ring-1 ring-black ring-opacity-5">
-                      <div class="py-1" role="menu" aria-orientation="vertical" aria-labelledby="options-menu">
+                      <div class="py-1" id="writings-links">
                           <a href="/articles/" class="block px-4 py-2 text-lg text-gray-700 hover:bg-gray-100 hover:text-gray-900">Articles</a>
                           <a href="/tutorials/" class="block px-4 py-2 text-lg text-gray-700 hover:bg-gray-100 hover:text-gray-900">Tutorials</a>
                           <a href="/book-notes/" class="block px-4 py-2 text-lg text-gray-700 hover:bg-gray-100 hover:text-gray-900">Book Notes</a>
@@ -64,8 +64,8 @@
         </div>
         <!-- Mobile menu button -->
         <div class="flex items-center -mr-2 sm:hidden">
-            <button @click="isOpen = !isOpen" class="inline-flex items-center justify-center p-2 text-gray-400 rounded-md hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500" aria-expanded="false">
-              <span class="sr-only">Open main menu</span>
+            <button @click="isOpen = !isOpen" class="inline-flex items-center justify-center p-2 text-gray-400 rounded-md hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500" :aria-expanded="isOpen" aria-controls="mobile-navigation-links">
+              <span class="sr-only">{{ isOpen ? "Close main menu" : "Open main menu" }}</span>
               <svg :class="isOpen ? 'hidden' : 'block'" class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
               </svg>
@@ -78,7 +78,7 @@
     </div>
   </div>
 
-  <div :class="isOpen ? 'block' : 'hidden'">
+  <div id="mobile-navigation-links" class="sm:hidden" :class="isOpen ? 'block' : 'hidden'">
     <div class="pt-2 pb-3 space-y-1">
       <a href="/" class="block py-2 pl-3 pr-4 text-base font-medium text-gray-600 hover:text-gray-800 hover:bg-gray-50 hover:border-gray-300">Home</a>
       <a href="/about/" class="block py-2 pl-3 pr-4 text-base font-medium text-gray-600 hover:text-gray-800 hover:bg-gray-50 hover:border-gray-300">About</a>
