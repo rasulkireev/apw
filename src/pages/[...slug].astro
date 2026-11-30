@@ -90,7 +90,7 @@ const canonicalUrl = entry.data.canonical || `https://www.rasulkireev.com/${entr
   canonical={canonicalUrl}
 >
 
-  <p class="mb-10 text-blue-700">
+  <p class="mb-10 text-blue-700 print:hidden">
     ← <a href={"/" + backUrl + "/"}>back to {entry.data.type}s</a>
   </p>
 
@@ -98,7 +98,9 @@ const canonicalUrl = entry.data.canonical || `https://www.rasulkireev.com/${entr
     {entry.data.type === "book" && <BookHeader data={entry.data} />}
     {(entry.data.type !== "book") && <PostHeader data={entry.data} />}
 
-    <TableOfContents client:load />
+    <div class="contents print:hidden">
+      <TableOfContents client:load />
+    </div>
 
     <div class="my-4 md:my-10 prose lg:prose-xl [overflow-wrap:anywhere]">
       {entry.data.type === 'book' ? (
@@ -117,25 +119,27 @@ const canonicalUrl = entry.data.canonical || `https://www.rasulkireev.com/${entr
     heading={relatedHeading}
   />
 
-  <SocialShareButtons
-    title={entry.data.title}
-    url={Astro.url}
-    text={entry.data.description}
-    class="lg:top-1/3 lg:left-0 lg:m-0 lg:fixed"
-  />
+  <div class="contents print:hidden">
+    <SocialShareButtons
+      title={entry.data.title}
+      url={Astro.url}
+      text={entry.data.description}
+      class="lg:top-1/3 lg:left-0 lg:m-0 lg:fixed"
+    />
 
-  <FullWidthNewsletter client:load
-    title="Tuesday Letter"
-    description="Consider signing up for my personal newsletter. I will share the most interesting articles and resources I've encountered during the week."
-    tag={entry.data.type}
-    source={entry.slug}
-  />
+    <FullWidthNewsletter client:load
+      title="Tuesday Letter"
+      description="Consider signing up for my personal newsletter. I will share the most interesting articles and resources I've encountered during the week."
+      tag={entry.data.type}
+      source={entry.slug}
+    />
 
-  <DiscussOn
-    twitterLink={entry.data.twitterLink}
-    hnLink={entry.data.hnLink}
-    redditLink={entry.data.redditLink}
-    indiehackersLink={entry.data.indiehackersLink}
-  />
+    <DiscussOn
+      twitterLink={entry.data.twitterLink}
+      hnLink={entry.data.hnLink}
+      redditLink={entry.data.redditLink}
+      indiehackersLink={entry.data.indiehackersLink}
+    />
+  </div>
 
 </PostLayout>
