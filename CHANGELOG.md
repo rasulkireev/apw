@@ -1,3 +1,7 @@
+## 2026-11-30 — Printable reading pages
+
+- Keep navigation, sharing controls and the newsletter form off printed posts, including the ten-year Great Books plan. The on-screen reading experience is unchanged.
+
 ## 2026-11-29 — Accessible navigation to writings
 
 - Announce whether the desktop Writings and mobile navigation controls are open, and associate each control with its own links.
