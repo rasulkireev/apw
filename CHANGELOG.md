@@ -1,3 +1,7 @@
+## 2026-12-01 — Archived Pocket email workflow
+
+- Preserve the original workaround as history without linking readers to an email-publishing service or its forwarding address.
+
 ## 2026-11-30 — Printable reading pages
 
 - Keep navigation, sharing controls and the newsletter form off printed posts, including the ten-year Great Books plan. The on-screen reading experience is unchanged.
