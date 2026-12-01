@@ -14,7 +14,7 @@ hnLink: "https://news.ycombinator.com/item?id=23428962"
 description: "Archived 2020 article about saving emails to Pocket for reading and notes. Pocket has shut down; the email-forwarding workflow no longer works."
 ---
 
-> **Historical workflow — updated October 30, 2026:** [Pocket shut down on July 8, 2025](https://support.mozilla.org/en-US/kb/future-of-pocket), and its API was disabled on November 12, 2025. The original 2020 article below is preserved for context, not as current instructions. This workflow no longer works; do not forward emails to the old publishing service.
+> **Historical workflow — updated December 1, 2026:** [Pocket shut down on July 8, 2025](https://support.mozilla.org/en-US/kb/future-of-pocket), and its API was disabled on November 12, 2025. The original 2020 article below is preserved for context, not as current instructions. This workflow no longer works; do not forward emails to the old publishing service.
 
 [Pocket](https://getpocket.com/) is a great invention for people who like to read, when they **want** to read. It gives you superpowers.
 
