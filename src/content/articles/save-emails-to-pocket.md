@@ -1,7 +1,7 @@
 ---
 title: How to Save Emails to Pocket
 dateCreated: 2020-05-30
-dateUpdated: 2026-10-30
+dateUpdated: 2026-12-01
 published: true
 slug: emails-to-pocket
 icon: ./icons/email_open.svg
@@ -14,7 +14,7 @@ hnLink: "https://news.ycombinator.com/item?id=23428962"
 description: "Archived 2020 article about saving emails to Pocket for reading and notes. Pocket has shut down; the email-forwarding workflow no longer works."
 ---
 
-> **Historical workflow — updated October 30, 2026:** [Pocket shut down on July 8, 2025](https://support.mozilla.org/en-US/kb/future-of-pocket), and its API was disabled on November 12, 2025. The original 2020 article below is preserved for context, not as current instructions. This workflow no longer works; do not follow the email-forwarding instructions below.
+> **Historical workflow — updated October 30, 2026:** [Pocket shut down on July 8, 2025](https://support.mozilla.org/en-US/kb/future-of-pocket), and its API was disabled on November 12, 2025. The original 2020 article below is preserved for context, not as current instructions. This workflow no longer works; do not forward emails to the old publishing service.
 
 [Pocket](https://getpocket.com/) is a great invention for people who like to read, when they **want** to read. It gives you superpowers.
 
@@ -30,6 +30,5 @@ Now, let's say that you have signed up for a particularly useful email course, l
 The other problem is making notes. Here, email is not that useful, as opposed to Pocket. Unfortunately, Pocket does not allow for saving emails, only webpages. This is weird, and it doesn't seem like they are planning to add that feature any time soon.
 
 ### Solution
-Do not worry, though, there is an insultingly easy solution for this. [Publish this email](https://www.publishthis.email/) lets you create a web page in seconds. The service is entirely free! All you got to do is send you an email to page@publishthis.email and wait for a reply. That's it. They usually reply within seconds. In that reply, you get a link to a web page with the contents of the email. Now, you can simply press "add to pocket," and you are done.
 
-Now you have a nice centralized location for all the written words you consume during the day!
+The original workaround used Publish This Email to turn a forwarded email into a web page. That page, rather than the email itself, could then be saved to Pocket. Pocket has since shut down. Don’t forward an email for this purpose: doing so shares its contents with a third party.
