@@ -17,7 +17,7 @@ This prompt was inspired by an awesome book "[The Art and Business of Online Wri
 
 I use it in my [SEO Blog Bot](https://seoblogbot.com/) project, to help indie founders come up with ideas for their project's blog.
 
-To use the prompt directly, replace the project fields (like `{name}`) with your own details and change the doubled braces in the JSON example to single braces. If you fill in the fields with Python’s `str.format()`, leave the doubled braces as they are.
+That project is [built with Django](https://builtwithdjango.com/). To use the prompt directly, replace the project fields (like `{name}`) with your own details and change the doubled braces in the JSON example to single braces. If you fill in the fields with Python’s `str.format()`, leave the doubled braces as they are.
 
 
 ```
