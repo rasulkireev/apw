@@ -3,7 +3,7 @@ title: Blog Post Title Suggestions
 slug: blog-post-title-suggestions
 description: This prompt generates blog post titles for any given project. It is inspired by the book "The Art and Business of Online Writing" by Nicolas Cole.
 dateCreated: 2024-12-02
-dateUpdated: 2024-12-02
+dateUpdated: 2026-12-02
 icon: ./icons/title.png
 aiImage: ./images/blog-post-title-suggestions.jpg
 type: prompt
@@ -17,7 +17,7 @@ This prompt was inspired by an awesome book "[The Art and Business of Online Wri
 
 I use it in my [SEO Blog Bot](https://seoblogbot.com/) project, to help indie founders come up with ideas for their project's blog.
 
-That project is [built with django](https://builtwithdjango.com/), so the `{}` syntax you are seing comes from that. You just need to replace the `{name}` with an actual project name, and so on.
+To use the prompt directly, replace the project fields (like `{name}`) with your own details and change the doubled braces in the JSON example to single braces. If you fill in the fields with Python’s `str.format()`, leave the doubled braces as they are.
 
 
 ```
@@ -31,7 +31,7 @@ Generate blog post titles for the following project:
 - Pain Points: {pain_points}
 - Product Usage: {product_usage}
 
-Generate exactly 15 blog post titles (5 for each category) and format them as a JSON array with the following structure:
+Generate exactly 15 blog post titles (5 for each category) and return a JSON object with a `titles` array, using the following structure:
 {{
     "titles": [
         {{

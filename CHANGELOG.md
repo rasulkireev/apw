@@ -1,3 +1,7 @@
+## 2026-12-02 — From headline notes to practice
+
+- Link the headline notes in the Nicolas Cole review to the existing title prompt. Clarify how to fill in the prompt and which JSON format it requests.
+
 ## 2026-12-01 — Archived Pocket email workflow
 
 - Preserve the original workaround as history without linking readers to an email-publishing service or its forwarding address.
