@@ -8,7 +8,7 @@ description: Wonderful book about writing content that people will resonate. Ver
 cover: "./images/the-art-and-business-of-online-writing.jpg"
 dateRead: 2024-09-25
 dateCreated: 2024-10-10
-dateUpdated: 2026-10-31
+dateUpdated: 2026-12-02
 category: "Writing"
 type: book
 hasSummaries: false
@@ -54,6 +54,8 @@ Nicolas's life story was very interesting and motivating. In fact, it seems that
 - Make promises specific and emotional
 - Remove unnecessary connecting words
 - First 2-3 words are most important
+
+Try the [blog post title prompt](/blog-post-title-suggestions) inspired by this book.
 
 ### Content Categories
 - Define your 3 main "content buckets":
