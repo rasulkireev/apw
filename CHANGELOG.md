@@ -1,3 +1,7 @@
+## 2026-12-03 — Filter the prompts collection
+
+- Show matching prompts when readers choose a tag, open a shared filter link, or navigate back and forward.
+
 ## 2026-12-02 — From headline notes to practice
 
 - Link the headline notes in the Nicolas Cole review to the existing title prompt. Clarify how to fill in the prompt and which JSON format it requests.
