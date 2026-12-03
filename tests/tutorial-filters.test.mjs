@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 
-for (const collection of ['tutorials', 'articles']) {
+for (const collection of ['tutorials', 'articles', 'prompts']) {
   const page = readFileSync(new URL(`../src/pages/${collection}.astro`, import.meta.url), 'utf8');
   const script = page.match(/<script>([\s\S]*?)<\/script>/)[1];
 
@@ -34,7 +34,10 @@ for (const collection of ['tutorials', 'articles']) {
     browser.history = { pushState(_state, _title, url) { browser.location = new URL(url); } };
     const document = {
       getElementById: id => id === 'toggleTags' ? toggle : container,
-      querySelectorAll: selector => selector === '.tag-pill' ? pills : items,
+      querySelectorAll(selector) {
+        if (selector === '.tag-pill') return pills;
+        return page.includes(selector.slice(1) + '" data-tags=') ? items : [];
+      },
     };
     vm.runInNewContext(script, { document, window: browser, URL, URLSearchParams });
     return {
