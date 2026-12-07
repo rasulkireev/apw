@@ -168,5 +168,24 @@
       "would want me to replace my own reading",
       "when there were no computers"
     ]
+  },
+  {
+    "claim": "Custom user model migration keeps the User class name, a matching AUTH_USER_MODEL and import, and a cleanup command that spares installed packages",
+    "paths": [
+      "src/content/tutorials/migrate-to-custom-user-mid-progect.md"
+    ],
+    "must_match": [
+      "class User\\(AbstractUser\\)",
+      "AUTH_USER_MODEL = 'users\\.User'",
+      "from users\\.models import User",
+      "-not -path \"\\*/site-packages/\\*\" -delete",
+      "sqlite3 db\\.sqlite3\\n"
+    ],
+    "must_not_match": [
+      "class CustomUser\\(",
+      "users\\.CustomUser",
+      "from \\.models import CustomUser",
+      "-not -name \"__init__\\.py\" -delete"
+    ]
   }
 ]
