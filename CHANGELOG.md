@@ -1,3 +1,7 @@
+## 2026-12-07 — Safer custom user model migration
+
+- Fix the Django custom user model tutorial so the model keeps the `User` name used by the existing group and permission tables, the documented import works, and the migration cleanup command no longer deletes Django's own files when the virtual environment is inside the project.
+
 ## 2026-12-03 — Filter the prompts collection
 
 - Show matching prompts when readers choose a tag, open a shared filter link, or navigate back and forward.
