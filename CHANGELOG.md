@@ -1,3 +1,7 @@
+## 2026-12-08 — Content dates in the sitemap
+
+- List each post's existing "last updated" date in the sitemap so search engines can find corrected pages sooner. Hub pages and tag archives still omit the date instead of showing a build time.
+
 ## 2026-12-07 — Safer custom user model migration
 
 - Fix the Django custom user model tutorial so the model keeps the `User` name used by the existing group and permission tables, the documented import works, and the migration cleanup command no longer deletes Django's own files when the virtual environment is inside the project.
