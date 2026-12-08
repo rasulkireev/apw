@@ -37,3 +37,14 @@ Rollback is a revert PR and deployment of the preceding image/config together.
 No CapRover settings change is needed for this repair. Internal links and feeds
 that still use slashful article aliases remain reachable; any later cleanup
 should point to the declared owner without rewriting article text.
+
+## Sitemap content dates
+
+After canonical paths are settled, `scripts/sitemap-lastmod.mjs` adds a
+`<lastmod>` to a sitemap entry only when the rendered page is its own canonical
+owner and declares exactly one `BlogPosting` `dateModified`. That value is the
+post's existing `dateUpdated` frontmatter, reduced to a W3C date. Hubs, tag
+archives and externally canonical pages keep `lastmod` omitted; the build never
+uses its own timestamp. A future content date fails the build. Page HTML and the
+IndexNow manifest are unchanged. Keep `dateUpdated` meaningful: bump it only for
+real content changes, because search engines stop trusting inaccurate lastmod.
