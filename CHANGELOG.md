@@ -1,3 +1,7 @@
+## 2026-12-09 — robots.txt
+
+- Publish a robots.txt that allows all crawlers and points search engines to the sitemap. The site previously returned a 404 for this file.
+
 ## 2026-12-08 — Content dates in the sitemap
 
 - List each post's existing "last updated" date in the sitemap so search engines can find corrected pages sooner. Hub pages and tag archives still omit the date instead of showing a build time.
