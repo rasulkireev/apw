@@ -65,6 +65,18 @@ test('nginx keeps pages, sitemap, assets and real 404 responses working', { skip
   }
 });
 
+test('robots.txt is served as plain text and points to a working sitemap', { skip: !origin }, async () => {
+  const response = await request('/robots.txt');
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get('location'), null);
+  assert.match(response.headers.get('content-type') ?? '', /^text\/plain/);
+  const sitemap = (await response.text()).match(/^Sitemap:\s*(\S+)\s*$/m)?.[1];
+  assert.ok(sitemap, 'robots.txt names a sitemap');
+  const sitemapResponse = await request(new URL(sitemap).pathname);
+  assert.equal(sitemapResponse.status, 200);
+  assert.match(await sitemapResponse.text(), /<sitemapindex/);
+});
+
 test('every generated article canonical serves directly and its alias redirects once', { skip: !origin }, async () => {
   const response = await request('/indexnow-manifest.json');
   assert.equal(response.status, 200);
