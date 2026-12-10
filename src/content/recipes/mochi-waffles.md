@@ -3,7 +3,7 @@ title: "Mochi Waffles"
 slug: "mochi-waffles"
 description: "Mochi waffles with mochiko flour and 30g sugar, adapted from Joshua Weissman's recipe. Waffle-maker heat options for a chewy or crisp exterior."
 dateCreated: 2023-11-11
-dateUpdated: 2026-11-06
+dateUpdated: 2026-12-10
 category: Breakfast
 type: recipe
 tags:
@@ -30,5 +30,5 @@ Steps:
 4. While mixing, put butter into that vessel you used for liquids and melt in the microwave. __Tip: cover with something to avoid butter being everywhere__.
 5. Mix in the butter until smooth.
 6. Then use your waffle maker. There are two ways you can do that:
-  1. Use low heat setting to make waffles that are chewy from outside to the inside.
-  2. Use high heat setting to get waffle that are crispy on the outside and chewy on the inside.
+   1. Use low heat setting to make waffles that are chewy from outside to the inside.
+   2. Use high heat setting to get waffle that are crispy on the outside and chewy on the inside.

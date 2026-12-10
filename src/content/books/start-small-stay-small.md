@@ -8,7 +8,7 @@ description: A practical, market-first playbook for developers to bootstrap soft
 cover: "./images/start-small-stay-small.webp"
 dateRead: 2025-03-11
 dateCreated: 2025-08-11
-dateUpdated: 2026-10-26
+dateUpdated: 2026-12-10
 category: "Business"
 type: book
 hasSummaries: false
@@ -73,24 +73,24 @@ Walling lays out a complete operating system for a micro SaaS: set written goals
 ### Key Sentences
 
 1. “If you want to self-fund a startup you have to choose a niche.”
-  - **Why it’s crucial**: This is a core premise of the book: bootstrapped software succeeds by focusing tightly on underserved, specific markets rather than broad horizontals. It sets the strategic constraint that shapes product, marketing, and execution choices.
-  - **Proposition**: Bootstrapped founders should target a narrow, well-defined niche to gain traction and avoid head-to-head competition with larger players.
+   - **Why it’s crucial**: This is a core premise of the book: bootstrapped software succeeds by focusing tightly on underserved, specific markets rather than broad horizontals. It sets the strategic constraint that shapes product, marketing, and execution choices.
+   - **Proposition**: Bootstrapped founders should target a narrow, well-defined niche to gain traction and avoid head-to-head competition with larger players.
 
 2. “It’s whether there’s a group of people willing to pay for it.”
-  - **Why it’s crucial**: This sentence names the single most important determinant of success—validated demand—over founders, features, or even marketing. It anchors the market-first approach and everything else (pricing, positioning, channels) follows from it.
-  - **Proposition**: The decisive factor in product success is the existence of a paying market.
+   - **Why it’s crucial**: This sentence names the single most important determinant of success—validated demand—over founders, features, or even marketing. It anchors the market-first approach and everything else (pricing, positioning, channels) follows from it.
+   - **Proposition**: The decisive factor in product success is the existence of a paying market.
 
 3. “Unless you’re marketing to software developers, your order of importance is market, marketing, aesthetic, function.”
-  - **Why it’s crucial**: It provides a priority hierarchy that overturns developer instincts, clarifying where to allocate scarce time and resources. It connects major ideas: market selection first, then customer acquisition, then design, and only then deep functionality.
-  - **Proposition**: Prioritize market selection and marketing ahead of design and features to maximize odds of success.
+   - **Why it’s crucial**: It provides a priority hierarchy that overturns developer instincts, clarifying where to allocate scarce time and resources. It connects major ideas: market selection first, then customer acquisition, then design, and only then deep functionality.
+   - **Proposition**: Prioritize market selection and marketing ahead of design and features to maximize odds of success.
 
 4. “Your number one goal, even beyond selling your product, is turning browsers into prospects.”
-  - **Why it’s crucial**: This reframes how to build sales websites: optimize for email capture and relationship-building instead of immediate purchase. It underpins the book’s emphasis on mailing lists, funnels, and nurturing as sustainable growth engines.
-  - **Proposition**: Design your site and funnel to capture contact information and nurture prospects rather than relying on first-visit sales.
+   - **Why it’s crucial**: This reframes how to build sales websites: optimize for email capture and relationship-building instead of immediate purchase. It underpins the book’s emphasis on mailing lists, funnels, and nurturing as sustainable growth engines.
+   - **Proposition**: Design your site and funnel to capture contact information and nurture prospects rather than relying on first-visit sales.
 
 5. “You should aim to master all three in the long-term but at the start, place emphasis on the latter two to determine if the idea will fly.”
-  - **Why it’s crucial**: Referring to the Product Success Triangle (product, market, execution), it directs early emphasis to market and execution (marketing/sales/support) over product polish. This connects strategy with practical validation and reduces waste.
-  - **Proposition**: Early on, validate market demand and your go-to-market execution before investing heavily in product development.
+   - **Why it’s crucial**: Referring to the Product Success Triangle (product, market, execution), it directs early emphasis to market and execution (marketing/sales/support) over product polish. This connects strategy with practical validation and reduces waste.
+   - **Proposition**: Early on, validate market demand and your go-to-market execution before investing heavily in product development.
 
 ### Unity of the Book
 
