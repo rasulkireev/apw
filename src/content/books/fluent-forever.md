@@ -8,7 +8,7 @@ description: "Gabriel shares his expeience and his research into the most effect
 cover: "./images/fluent-forever.jpg"
 dateRead: 2020-12-10
 dateCreated: 2021-12-14
-dateUpdated: 2021-12-14
+dateUpdated: 2026-12-10
 category: "Language"
 type: book
 twitterLink: https://twitter.com/rasulkireev/status/1470830291069464587
@@ -36,9 +36,9 @@ Learning a language is hard, don't let anyone tell you otherwise, but once you a
 Below are the most important points from the book, IMHO. For more, check out the highlights below, especially the Key Points paragraphs.
 
 1. THE THREE KEYS TO LANGUAGE LEARNING:
-  * Learn pronunciation first.
-  * Don't translate.
-  * Use spaced repetition systems.
+   * Learn pronunciation first.
+   * Don't translate.
+   * Use spaced repetition systems.
 2. We recall images much better than words because we automatically think conceptually when we see an image. Image-recall studies have repeatedly demonstrated that our visual memory is phenomenal. So **when learning new words you need to bind them to images**.
 3. Rote repetition is boring, and it doesn't work for long-term memorization. Take the lazy route instead: **study a concept until you can repeat it once without looking and then stop**. After all, lazy is just another word for "efficient."
 4. To maximize efficiency, spend most of your time recalling rather than reviewing. Use [Anki](https://apps.ankiweb.net/) for that.

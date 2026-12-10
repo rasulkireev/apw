@@ -7,7 +7,7 @@ description: "My review and notes on Mortimer Adler's How to Read a Book: the fo
 cover: "./images/htrab.jpg"
 dateRead: 2024-12-11
 dateCreated: 2024-12-12
-dateUpdated: 2026-11-20
+dateUpdated: 2026-12-10
 category: "Reading"
 type: book
 hasSummaries: false
@@ -167,9 +167,9 @@ STAGE 1: Surveying the Field (Preparation)
 
 1. Create a tentative bibliography using library catalogs, advisors, and bibliographies in books
 2. Inspect all books through inspectional reading to:
-  - Determine which are relevant
-  - Get a clearer idea of the subject
-  - Note: These steps are not strictly chronological but interact with each other
+   - Determine which are relevant
+   - Get a clearer idea of the subject
+   - Note: These steps are not strictly chronological but interact with each other
 
 STAGE 2: Syntopical Reading Proper
 
