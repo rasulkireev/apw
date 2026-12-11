@@ -1,3 +1,7 @@
+## 2026-12-11 — Share buttons send the full title and real address
+
+- Share buttons on posts now link to each post's canonical address instead of a trailing-slash version that redirects, and encode titles and descriptions so characters like "&" no longer cut them off (for example, "Create Smarter & Better Git Commits with AI" was shared as "Create Smarter").
+
 ## 2026-12-10 — Nested steps stay nested
 
 - Keep sub-items inside their numbered step on four existing posts. The mochi waffle recipe now shows the low- and high-heat settings as two options for the last step instead of two extra steps. Fixed the same broken nesting in How to Read a Book (syntopical reading stage 1), Start Small, Stay Small (key sentences) and Fluent Forever (three keys). A test now catches sub-items indented too little to nest.
