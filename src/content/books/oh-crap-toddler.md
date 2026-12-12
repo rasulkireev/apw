@@ -3,11 +3,11 @@ title: Oh Crap! I Have a Toddler
 author: Jamie Glowacki
 rating: 6
 slug: i-have-a-toddler
-description: Good book about raising a toddler. If you are reading this book, you are probably running into some difficulties with your kid. This book won't solve them in the way you are hoping, but it will still help.
+description: "My review of Oh Crap! I Have a Toddler by Jamie Glowacki, with chapter-by-chapter highlights on boundaries, connection, sleep and discipline without time-outs."
 cover: "./images/i-have-a-toddler.jpg"
 dateRead: 2024-06-29
 dateCreated: 2024-06-29
-dateUpdated: 2024-06-29
+dateUpdated: 2026-12-12
 category: "Parenting"
 type: book
 hasSummaries: true

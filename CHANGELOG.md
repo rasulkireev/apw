@@ -1,3 +1,7 @@
+## 2026-12-12 — Oh Crap! I Have a Toddler search preview
+
+- Describe the existing Oh Crap! I Have a Toddler review in search results as a review with chapter-by-chapter highlights (boundaries, connection, sleep, discipline without time-outs). The review text, title, rating and original dates are unchanged.
+
 ## 2026-12-11 — Share buttons send the full title and real address
 
 - Share buttons on posts now link to each post's canonical address instead of a trailing-slash version that redirects, and encode titles and descriptions so characters like "&" no longer cut them off (for example, "Create Smarter & Better Git Commits with AI" was shared as "Create Smarter").
