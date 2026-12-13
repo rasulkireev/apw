@@ -4,11 +4,11 @@ subtitle: What Ancient Cultures Can Teach Us About the Lost Art of Raising Happy
 author: Michaeleen Doucleff
 rating: 9
 slug: hunt-gather-parent
-description: I am a huge fan of this book. This is **the** book I'm recommending to all parents. I believe that this book can make the whole world a better place just by helping parents figure out how to have fun with their kids and not be all tires and depressed.
+description: "My review of Hunt, Gather, Parent by Michaeleen Doucleff, the book I recommend to all parents: TEAM parenting, tantrum tools and highlights from each section."
 cover: "./images/hunt-gather-parent.jpg"
 dateRead: 2025-03-01
 dateCreated: 2025-03-07
-dateUpdated: 2026-10-25
+dateUpdated: 2026-12-13
 category: "Parenting"
 type: book
 hasSummaries: true
@@ -34,7 +34,7 @@ tags:
 
 ## My Thoughts
 
-A lot of thought and learning below. To set the right tone, I'll start by saying that I am a huge fan of this book. This is **the** book I'm recommending to all parents. I believe that this book can make the whole world a better place just by helping parents figure out how to have fun with their kids and not be all tires and depressed.
+A lot of thought and learning below. To set the right tone, I'll start by saying that I am a huge fan of this book. This is **the** book I'm recommending to all parents. I believe that this book can make the whole world a better place just by helping parents figure out how to have fun with their kids and not be all tired and depressed.
 
 Some points below might seem a little unstructured, but I'm just brain vomitting things here. I am such a huge fun of this book that I just want to share all the things it changed in my life.
 
