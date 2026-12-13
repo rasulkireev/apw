@@ -1,3 +1,7 @@
+## 2026-12-13 — Hunt, Gather, Parent search preview
+
+- Describe the existing Hunt, Gather, Parent review in search results by what it covers (TEAM parenting, tantrum tools, highlights from each section). The old preview showed raw `**` markdown and a typo ("tires" for "tired"), which is also fixed in the review's opening paragraph. The review's wording, title, rating and original dates are otherwise unchanged.
+
 ## 2026-12-12 — Oh Crap! I Have a Toddler search preview
 
 - Describe the existing Oh Crap! I Have a Toddler review in search results as a review with chapter-by-chapter highlights (boundaries, connection, sleep, discipline without time-outs). The review text, title, rating and original dates are unchanged.
