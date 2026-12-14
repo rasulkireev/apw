@@ -7,7 +7,7 @@ description: "My review of Oh Crap! I Have a Toddler by Jamie Glowacki, with cha
 cover: "./images/i-have-a-toddler.jpg"
 dateRead: 2024-06-29
 dateCreated: 2024-06-29
-dateUpdated: 2026-12-12
+dateUpdated: 2026-12-14
 category: "Parenting"
 type: book
 hasSummaries: true
@@ -39,7 +39,7 @@ What’s in the book?
 
 Jamie's approach is all about shifting your perspective from controlling to connecting. Her strategies aren’t just about surviving these years but really enjoying this wild phase of life.
 
-Actinable advice:
+Actionable advice:
 
 - Define what is okay and what isn't clearly and consistently. Don't change the rules often. Stand by what you say.
 - Adapt your parenting as your child's needs change. Don't be rigid, your kid is growing and his personality as well.
@@ -51,17 +51,17 @@ Actinable advice:
 You are curious about this book for one of two reasons:
 
 1. You are preparing for the toddler years of your baby and are curious.
-2. You have a uncontrollable toddler on your hands and need some help and support, now!
+2. You have an uncontrollable toddler on your hands and need some help and support, now!
 
 When I picked up this book I was the latter. It was a difficult week and our baby was out of control. I needed some help, fast.
 
-This book doesn't have a magical pill that will make your baby quiet and sit still for hours on end. Such advice doesn't exists.
-Ther is no changing your baby. Instead, you are the one that needs to change.
+This book doesn't have a magical pill that will make your baby quiet and sit still for hours on end. Such advice doesn't exist.
+There is no changing your baby. Instead, you are the one that needs to change.
 
 That was a hard pill to swallow, but a necessary truth.
 
-This books still brough some comfort by aknowledging my feelings and helping me go through them (something you should apply to your baby too).
-And co-incidentilly, our toddler is much more fun to play with. Not sure if I actually changed my ways, or just accepted the truth.
+This book still brought some comfort by acknowledging my feelings and helping me go through them (something you should apply to your baby too).
+And coincidentally, our toddler is much more fun to play with. Not sure if I actually changed my ways, or just accepted the truth.
 
 He is always fun to play with but sometimes, it gets a little too much. Knowing that this is a small test by your baby, which you should calmly get through is great.
 
