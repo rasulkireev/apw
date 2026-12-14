@@ -1,3 +1,7 @@
+## 2026-12-14 — Typos in the Oh Crap! I Have a Toddler review
+
+- Fix spelling and grammar slips in my own review text of Oh Crap! I Have a Toddler ("Actinable", "Ther is", "This books still brough", "aknowledging", "co-incidentilly", "a uncontrollable", "doesn't exists"). Book quotes, notes, meaning, title, rating and original dates are unchanged.
+
 ## 2026-12-13 — Hunt, Gather, Parent search preview
 
 - Describe the existing Hunt, Gather, Parent review in search results by what it covers (TEAM parenting, tantrum tools, highlights from each section). The old preview showed raw `**` markdown and a typo ("tires" for "tired"), which is also fixed in the review's opening paragraph. The review's wording, title, rating and original dates are otherwise unchanged.
