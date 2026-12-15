@@ -1,7 +1,7 @@
 ---
 title: 2025 Goals
 dateCreated: 2025-02-02
-dateUpdated: 2025-02-02
+dateUpdated: 2026-12-15
 published: true
 slug: 2025-goals
 icon: ./icons/soccer_goal.png
@@ -35,7 +35,7 @@ These are less quantifiable on more feel based. For instance the last 2 weeks of
 - Be proactive about fixing bugs that are easy to fix
 
 ## Family
-- Be more proactive about my relationship with Tanya. I think [[The Way of the Superior Man]] is a fantastic source for that!
+- Be more proactive about my relationship with Tanya. I think [The Way of the Superior Man](/way-of-superior-man) is a fantastic source for that!
 - Continue spending time with Theo! I've been pretty good with that in 2024.
 
 ## Personal Work
@@ -55,5 +55,5 @@ Now that I have stabilized my work work, I'm slowly going to insert more Side Pr
 ## Learning
 
 - I'm not going to put any specific tech to learn in 2025. I think through the virtue of goals above some things will come naturally. Plus, my previous expserience has shown that interests change during the year. I have no concrete desire to learn anything specific, so I don't need to be too intentional about it. If I had to choose something it would be learning to automate work with AI.
-- My reading habit has been pretty good in [[2024 in Review | 2024]], especially when I've been going to bed early. Keep it up in 2025.
+- My reading habit has been pretty good in [2024](/2024), especially when I've been going to bed early. Keep it up in 2025.
 - Be a little more consistent with daily logs. Which should help me with consistency on the weekly and monthly logs. Many times during the year I felt like I haven't done much from day to day, later to look at the month and realize that quite a bit was done. I want to reduce this useless feeling of unproductivity.

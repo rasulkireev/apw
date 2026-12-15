@@ -1,5 +1,5 @@
 ---
-title: The Way of Superior Man
+title: The Way of the Superior Man
 author: David Deida
 rating: 8
 slug: way-of-superior-man
@@ -7,7 +7,7 @@ description: "David Deida explores the most important issues in men's lives—fr
 cover: "./images/the-way-of-superior-man.jpeg"
 dateRead: 2021-03-07
 dateCreated: 2022-06-04
-dateUpdated: 2022-06-04
+dateUpdated: 2026-12-15
 category: "Self-Help"
 type: book
 twitterLink: "https://twitter.com/rasulkireev/status/1533267693838733312"
