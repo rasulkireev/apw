@@ -22,7 +22,6 @@ export function unresolvedWikilinks(text) {
       fence = marker[1];
       return;
     }
-    if (/^( {4}|\t)/.test(line)) return;
     const prose = line.replace(/(`+)[^`]*?\1/g, '');
     for (const match of prose.matchAll(WIKILINK)) found.push(`${index + 1}: ${match[0]}`);
   });
@@ -43,7 +42,7 @@ test('detects wiki-style links that Markdown would print as brackets', () => {
   assert.deepEqual(unresolvedWikilinks('Fleeting notes [[1]](https://example.com).'), []);
   assert.deepEqual(unresolvedWikilinks('[The Way of the Superior Man](/way-of-superior-man)'), []);
   assert.deepEqual(unresolvedWikilinks('```python\nx = df[[\'position\']]\n```\n'), []);
-  assert.deepEqual(unresolvedWikilinks('    x = df[[\'position\']]\n'), []);
+  assert.deepEqual(unresolvedWikilinks('- Parent\n    - [[Note]]\n'), ['2: [[Note]]']);
   assert.deepEqual(unresolvedWikilinks('Use `[[Note]]` syntax.'), []);
 });
 
