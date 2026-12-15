@@ -1,3 +1,8 @@
+## 2026-12-15 — The Way of the Superior Man title and links in 2025 Goals
+
+- Correct the book's title on its review page from "The Way of Superior Man" to "The Way of the Superior Man" (David Deida's actual title), which also fixes the heading and search title. The review text, rating, description, address and original dates are unchanged.
+- In 2025 Goals, two notes written as `[[wiki links]]` showed up as literal brackets. They now link to the existing Way of the Superior Man review and the 2024 in Review post. A test catches unresolved wiki-style links in posts.
+
 ## 2026-12-14 — Typos in the Oh Crap! I Have a Toddler review
 
 - Fix spelling and grammar slips in my own review text of Oh Crap! I Have a Toddler ("Actinable", "Ther is", "This books still brough", "aknowledging", "co-incidentilly", "a uncontrollable", "doesn't exists"). Book quotes, notes, meaning, title, rating and original dates are unchanged.
