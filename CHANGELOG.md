@@ -1,3 +1,7 @@
+## 2026-12-16 — Typos in the Fluent Forever search preview
+
+- Fix three typos in the Fluent Forever review's search and share description ("expeience", "THe", "you journey"). The wording, review text, title, rating and original dates are otherwise unchanged.
+
 ## 2026-12-15 — The Way of the Superior Man title and links in 2025 Goals
 
 - Correct the book's title on its review page from "The Way of Superior Man" to "The Way of the Superior Man" (David Deida's actual title), which also fixes the heading and search title. The review text, rating, description, address and original dates are unchanged.
