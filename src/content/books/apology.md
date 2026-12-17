@@ -7,7 +7,7 @@ description: "The Apology is Plato's record of the speech given by Socrates in c
 cover: "./images/plato-apology.jpg"
 dateRead: 2022-01-24
 dateCreated: 2022-01-25
-dateUpdated: 2022-01-25
+dateUpdated: 2026-12-17
 category: "Classics"
 type: book
 twitterLink: "https://twitter.com/rasulkireev/status/1486060943268323333"
