@@ -1,7 +1,7 @@
 ## 2026-12-17 — Great Books reading notes link to each other
 
 - Connect the existing How to Read a Book, The Great Conversation and Apology reviews with a "More Great Books reading notes" section. Adler's book led me to the 10 Year Reading Plan, The Great Conversation is the series introduction that proposes it, and Apology is a Year 1 reading. Review text, titles, search previews, ratings and original dates are unchanged; only modification dates are updated. No new editorial posts.
-- The hand-picked reading paths now live in one list, and a test fails if any of them names a book that does not exist.
+- The hand-picked reading paths now live in one list. A test fails if any of them names a book that does not exist, and CI checks the built Great Books pages still link to each other.
 
 ## 2026-12-16 — Typos in the Fluent Forever search preview
 
