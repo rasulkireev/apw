@@ -19,12 +19,16 @@ export async function getStaticPaths() {
   const recipeEntries = await getCollection('recipes');
   const promptEntries = await getCollection('prompts');
 
-  // A focused reading path, rather than every broadly categorized Business book.
-  const bootstrappingSlugs = ['getting-real', 'start-small-stay-small', 'minimalist-entrepreneur'];
-  // The Dhandho review credits Wilkinson as its reading trigger; Never Enough is his memoir.
-  const wilkinsonReadingSlugs = ['dhandho-investor', 'never-enough'];
-  // Writing craft and online publishing, rather than the broader note-taking category.
-  const writingSlugs = ['economical-writing', 'doing-content-right-book-review', 'the-art-and-business-of-online-writing'];
+  const readingPaths = [
+    // A focused reading path, rather than every broadly categorized Business book.
+    { slugs: ['getting-real', 'start-small-stay-small', 'minimalist-entrepreneur'], heading: 'More bootstrapping book notes' },
+    // The Dhandho review credits Wilkinson as its reading trigger; Never Enough is his memoir.
+    { slugs: ['dhandho-investor', 'never-enough'], heading: 'Related book notes' },
+    // Writing craft and online publishing, rather than the broader note-taking category.
+    { slugs: ['economical-writing', 'doing-content-right-book-review', 'the-art-and-business-of-online-writing'], heading: 'More writing book notes' },
+    // Adler's reading method, the Great Books series introduction behind the 10 Year Reading Plan, and its first Year 1 reading.
+    { slugs: ['how-to-read-a-book', 'the-great-conversation', 'apology-plato'], heading: 'More Great Books reading notes' },
+  ];
 
   const entries = [
     ...articleEntries,
@@ -34,37 +38,34 @@ export async function getStaticPaths() {
     ...promptEntries,
   ];
 
-  return entries.map(entry => ({
-    params: {
-      slug: entry.slug
-    },
-    props: {
-      entry,
-      relatedBooks: entry.collection === 'books' && (
-        bootstrappingSlugs.includes(entry.slug) || wilkinsonReadingSlugs.includes(entry.slug) || writingSlugs.includes(entry.slug) || ['Parenting', 'Productivity'].includes(entry.data.category)
-      )
-        ? bookEntries
-            .filter(book => book.slug !== entry.slug && (
-              bootstrappingSlugs.includes(entry.slug)
-                ? bootstrappingSlugs.includes(book.slug)
-                : wilkinsonReadingSlugs.includes(entry.slug)
-                  ? wilkinsonReadingSlugs.includes(book.slug)
-                  : writingSlugs.includes(entry.slug)
-                    ? writingSlugs.includes(book.slug)
-                    : book.data.category === entry.data.category
-            ))
-            .sort((a, b) => a.data.title.localeCompare(b.data.title, 'en'))
-            .map(book => ({ slug: book.slug, title: book.data.title, author: book.data.author }))
-        : [],
-      relatedHeading: entry.collection === 'books' && bootstrappingSlugs.includes(entry.slug)
-        ? 'More bootstrapping book notes'
-        : entry.collection === 'books' && wilkinsonReadingSlugs.includes(entry.slug)
-          ? 'Related book notes'
-          : entry.collection === 'books' && writingSlugs.includes(entry.slug)
-            ? 'More writing book notes'
-            : entry.data.category === 'Productivity' ? 'More productivity book notes' : undefined,
-    },
-  }));
+  return entries.map(entry => {
+    const readingPath = entry.collection === 'books'
+      ? readingPaths.find(path => path.slugs.includes(entry.slug))
+      : undefined;
+    const hasCategoryPath = entry.collection === 'books' && ['Parenting', 'Productivity'].includes(entry.data.category);
+
+    return {
+      params: {
+        slug: entry.slug
+      },
+      props: {
+        entry,
+        relatedBooks: readingPath || hasCategoryPath
+          ? bookEntries
+              .filter(book => book.slug !== entry.slug && (
+                readingPath
+                  ? readingPath.slugs.includes(book.slug)
+                  : book.data.category === entry.data.category
+              ))
+              .sort((a, b) => a.data.title.localeCompare(b.data.title, 'en'))
+              .map(book => ({ slug: book.slug, title: book.data.title, author: book.data.author }))
+          : [],
+        relatedHeading: readingPath
+          ? readingPath.heading
+          : entry.data.category === 'Productivity' ? 'More productivity book notes' : undefined,
+      },
+    };
+  });
 }
 
 const { entry, relatedBooks, relatedHeading } = Astro.props;

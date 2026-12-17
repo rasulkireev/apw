@@ -44,6 +44,9 @@ jobs:
       - name: Build
         run: pnpm run build
 
+      - name: Test built related reading
+        run: node --test tests/related-reading.test.mjs
+
   docker-build:
     name: Docker build
     runs-on: ubuntu-24.04

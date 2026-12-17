@@ -8,7 +8,7 @@ description: "This is an intro book to the Great Books of the Western World seri
 cover: "./images/the-great-conversation.jpeg"
 dateRead: 2021-01-17
 dateCreated: 2022-06-26
-dateUpdated: 2022-06-26
+dateUpdated: 2026-12-17
 category: "Education"
 type: book
 twitterLink: https://twitter.com/rasulkireev/status/1541425209932013568
