@@ -8,7 +8,7 @@ description: Great guide to building financial security in our modern, tech-driv
 cover: "./images/algebra-of-wealth.jpg"
 dateRead: 2024-06-26
 dateCreated: 2024-06-26
-dateUpdated: 2024-06-26
+dateUpdated: 2026-12-18
 category: "Life"
 type: book
 hasSummaries: true

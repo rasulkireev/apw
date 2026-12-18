@@ -8,7 +8,7 @@ description: "My review of The Millionaire Fastlane by MJ DeMarco: summary, chap
 cover: "./images/millionaire-fastlane.jpg"
 dateRead: 2023-03-15
 dateCreated: 2023-03-17
-dateUpdated: 2026-11-01
+dateUpdated: 2026-12-18
 category: "Finance"
 type: book
 twitterLink: https://twitter.com/rasulkireev/status/1636888586908835840
