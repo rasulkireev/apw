@@ -7,7 +7,7 @@ description: "'The Richest Man In Babylon' is a collection of short and educatio
 cover: "./images/richest-man-in-babylon.jpg"
 dateRead: 2021-04-05
 dateCreated: 2021-05-11
-dateUpdated: 2021-05-11
+dateUpdated: 2026-12-18
 category: "Wealth"
 type: book
 twitterLink: "https://twitter.com/rasulkireev/status/1392876920686227464"

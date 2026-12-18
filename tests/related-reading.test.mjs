@@ -35,14 +35,21 @@ test('every hand-picked reading path names existing book notes', () => {
 const dist = join(root, 'dist/client');
 const built = join(dist, 'how-to-read-a-book/index.html');
 
-test('Great Books reading notes link to one another in the build', { skip: !existsSync(built) && 'run after pnpm run build' }, () => {
-  const group = ['how-to-read-a-book', 'the-great-conversation', 'apology-plato'];
+function assertLinkedGroup(group, heading) {
   for (const slug of group) {
     const html = readFileSync(join(dist, slug, 'index.html'), 'utf8');
-    assert.match(html, /More Great Books reading notes/);
+    assert.ok(html.includes(heading), `${slug} should show "${heading}"`);
     for (const other of group.filter(s => s !== slug)) {
       assert.ok(html.includes(`href="/${other}"`), `${slug} should link to ${other}`);
     }
     assert.ok(!html.includes(`<a href="/${slug}" class="text-blue-700`), `${slug} should not link to itself`);
   }
+}
+
+test('Great Books reading notes link to one another in the build', { skip: !existsSync(built) && 'run after pnpm run build' }, () => {
+  assertLinkedGroup(['how-to-read-a-book', 'the-great-conversation', 'apology-plato'], 'More Great Books reading notes');
+});
+
+test('personal finance book notes link to one another in the build', { skip: !existsSync(built) && 'run after pnpm run build' }, () => {
+  assertLinkedGroup(['richest-man-in-babylon', 'algebra-of-wealth', 'millionaire-fastlane'], 'More personal finance book notes');
 });

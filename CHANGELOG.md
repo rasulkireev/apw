@@ -1,3 +1,8 @@
+## 2026-12-18 — Personal finance book notes link to each other
+
+- Connect the existing The Richest Man in Babylon, The Algebra of Wealth and The Millionaire Fastlane reviews with a "More personal finance book notes" section. Babylon's rules are to save a tenth and invest it, Galloway builds on saving, time and diversification, and DeMarco argues that saving and stock-market investing is the "Slowlane". Review text, titles, search previews, ratings and original dates are unchanged; only modification dates are updated. No new editorial posts.
+- CI checks the built personal finance pages link to each other.
+
 ## 2026-12-17 — Great Books reading notes link to each other
 
 - Connect the existing How to Read a Book, The Great Conversation and Apology reviews with a "More Great Books reading notes" section. Adler's book led me to the 10 Year Reading Plan, The Great Conversation is the series introduction that proposes it, and Apology is a Year 1 reading. Review text, titles, search previews, ratings and original dates are unchanged; only modification dates are updated. No new editorial posts.
