@@ -1,3 +1,8 @@
+## 2026-12-19 — Garbled and doubled lines from an old import
+
+- An old import that renamed the post `date` field also rewrote "date" inside post text and printed each of those lines twice. Seven existing posts showed lines like "I will updateCreated this post" or "up to dateCreated" twice in a row. Those lines now read as originally intended ("update", "updated", "updates", "consolidated", "up to date", "closing date") and appear once: Joplin, Designing My First Site, My Pocket Workflow, PyGotham Day II and Selling Info Products. In the Django get_context_data and Gridsome multiple queries tutorials, the code samples repeated a line (`dateCreated = models.DateTimeField()`, `ordering = '-dateCreated'`, the `order_by` context line and the GraphQL date field); each now appears once and the field names are unchanged. Wording, titles, previews and original dates are otherwise unchanged; only modification dates are updated. No new editorial posts.
+- A test fails if a post contains garbled `dateCreated` text or a doubled line from that import.
+
 ## 2026-12-18 — Personal finance book notes link to each other
 
 - Connect the existing The Richest Man in Babylon, The Algebra of Wealth and The Millionaire Fastlane reviews with a "More personal finance book notes" section. Babylon's rules are to save a tenth and invest it, Galloway builds on saving, time and diversification, and DeMarco argues that saving and stock-market investing is the "Slowlane". Review text, titles, search previews, ratings and original dates are unchanged; only modification dates are updated. No new editorial posts.
