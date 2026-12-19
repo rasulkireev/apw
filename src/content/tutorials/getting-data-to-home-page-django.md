@@ -1,7 +1,7 @@
 ---
 title: Getting data to home page with Django
 dateCreated: 2020-02-20
-dateUpdated: 2020-02-20
+dateUpdated: 2026-12-19
 published: true
 slug: django-get-context-data
 icon: ./icons/dj.png
@@ -32,7 +32,6 @@ class Post(MentionableMixin, models.Model):
     title = models.CharField(max_length=200)
     body = models.TextField()
     dateCreated = models.DateTimeField()
-    dateCreated = models.DateTimeField()
     category = models.CharField(max_length=100)
 
     # if you are not sure what the code below does, don't worry about it.
@@ -49,7 +48,6 @@ Next, you have two views, one for a list of posts and one for the post itself.
 class PostListView(ListView):
     model = Post
     template_name = 'writings/posts/all-posts.html'
-    ordering = '-dateCreated'
     ordering = '-dateCreated'
 
 class PostDetailView(DetailView):
@@ -116,7 +114,6 @@ class HomePageView(TemplateView):
     # new
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
-        context['posts'] = Post.objects.filter(draft=False).order_by('-dateCreated')[0:5]
         context['posts'] = Post.objects.filter(draft=False).order_by('-dateCreated')[0:5]
 
         return context
