@@ -1,7 +1,7 @@
 ---
 title: "Joplin: open-source note-taking at its best"
 dateCreated: 2020-02-05
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-20
 published: true
 slug: joplin
 icon: ./icons/joplin.jpg
@@ -10,7 +10,7 @@ tags: [joplin, notetaking, opensource, productivity]
 category: Productivity
 type: article
 twitterLink: "https://twitter.com/rasulkireev/status/1225152107487137792"
-description: I use Joplin to take note. I use it for my personal life and for my projects. This post explains why you should use it too.
+description: I use Joplin, the free and open-source note-taking app, for my personal life and for my projects. This post explains why you should use it too.
 ---
 
 Note taking apps are everywhere. Just to seem more credible I have to list a few:
@@ -29,7 +29,7 @@ My argument is that you, as a user, don't need, or shouldn't care about those sm
 
 Some people will argue with that statement, and that's fine. As long as some people agree with me on this, I consider the point valid.
 
-These are the features are think would count to a core requirement of a note-taking app:
+These are the features I think would count to a core requirement of a note-taking app:
 
 * Available offline
 * Sync across all major devices (macOS, Linux, Windows, Android, iOS)
@@ -41,7 +41,7 @@ These are the features are think would count to a core requirement of a note-tak
 * Web clipper
 * Free (or at least not expensive)
 
-That's about it. Not too much to ask. Usually, you would expect that one would begin listing all the negatives of most projects and why they don't fit the criteria. I don't want to do that, or at least I don't want to start with that. Instead, I want to focus on why I think Joplin is the tool that you should use, or at least give a try.
+That's about it. Not too much to ask. Usually, you would expect that one would begin listing all the negatives of most projects and why they don't fit the criteria. I don't want to do that, or at least I don't want to start with that. Instead, I want to focus on why I think [Joplin](https://joplinapp.org/) is the tool that you should use, or at least give a try.
 
 ## Structure
 
@@ -63,11 +63,11 @@ One of the most significant advantages, in my opinion, is that this piece of sof
 
 * It is **free**
 * Its **source code is public**, so anyone can inspect how it works. Open source alone is not a privacy guarantee.
-* If it is popular, then you get a lot of different people working on it, continually improving the product. (It currently has 12.4k stars on Github)
+* If it is popular, then you get a lot of different people working on it, continually improving the product. (It had 12.4k stars on GitHub when I wrote this in February 2020, and more than 57k by December 2026.)
 * If you know how to code you can easily add functionality that you need
-* If you run into a bug or some sort of error, there will be someone who can help you. There are a [ton of forums](https://discourse.joplinapp.org/)and issue trackers.
+* If you run into a bug or some sort of error, there will be someone who can help you. There are a [ton of forums](https://discourse.joplinapp.org/) and issue trackers.
 
-One of the recent news from the Joplin core team was that they will participate in [Google's Summer of Code 2020](https://joplinapp.org/gsoc2020/). To me, this indicates further improvement. This means long term sustainability.
+One of the recent news from the Joplin core team was that they will participate in [Google's Summer of Code 2020](https://joplinapp.org/help/dev/gsoc/gsoc2020/). To me, this indicates further improvement. This means long term sustainability.
 
 ## Data Ownership
 
@@ -101,7 +101,7 @@ I personally find Joplin perfect for writing blog posts. Recently, I have been e
 
 I tried services that let you write, draft, and post in the same interface as [Ghost](https://ghost.org/). I tried online tools like [Notion](https://notion.so), [Coda](https://coda.io/welcome), and [DraftIn](https://draftin.com/). But currently, I've stopped my searches. I'm using Joplin full time. I like it for its simplicity and reliability.
 
-I can simply weep out my phone whenever I have a thought. It doesn't matter if I have internet access, it's just ways going to work.
+I can simply whip out my phone whenever I have a thought. It doesn't matter if I have internet access, it's always going to work.
 
 I am actually writing this post in Joplin.
 
@@ -131,7 +131,7 @@ You can have to-do lists that are set up in two ways.
 
     ![4c1c2027665a42c48e92d01dfaaf3fc3.png](https://dj-pw-static.s3.amazonaws.com/media/images/uploads/2020/02/05/741ec53ef2-4c1c2027665a42c48e92d01dfaaf3fc3.png)
 
-    Check them off once you are done, and that's it, they will disappear (of you tell the program to do that).
+    Check them off once you are done, and that's it, they will disappear (if you tell the program to do that).
 
 2. Within a note use Markdown syntax for checkboxes, `"- [ ]"`.
 
