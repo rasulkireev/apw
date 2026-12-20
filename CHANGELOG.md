@@ -1,3 +1,10 @@
+## 2026-12-20 — Joplin post: search preview, star count, links and typos
+
+- The Joplin post's search and share description said "I use Joplin to take note". It now reads "I use Joplin, the free and open-source note-taking app, for my personal life and for my projects."
+- The post said Joplin "currently has 12.4k stars on Github". That was the 2020 figure; it now says so and adds the current count (more than 57k on GitHub, checked December 2026).
+- The Google Summer of Code 2020 link returned a 404 after Joplin moved its docs; it now points to Joplin's GSoC 2020 page. The first mention of Joplin links to the official site, joplinapp.org.
+- Fix typos in my own text ("features are think", "weep out my phone", "just ways going to work", "of you tell", a missing space after the forums link). Meaning, title, address and the original date are unchanged; only the modification date is updated. No new editorial posts.
+
 ## 2026-12-19 — Garbled and doubled lines from an old import
 
 - An old import that renamed the post `date` field also rewrote "date" inside post text and printed each of those lines twice. Seven existing posts showed lines like "I will updateCreated this post" or "up to dateCreated" twice in a row. Those lines now read as originally intended ("update", "updated", "updates", "consolidated", "up to date", "closing date") and appear once: Joplin, Designing My First Site, My Pocket Workflow, PyGotham Day II and Selling Info Products. In the Django get_context_data and Gridsome multiple queries tutorials, the code samples repeated a line (`dateCreated = models.DateTimeField()`, `ordering = '-dateCreated'`, the `order_by` context line and the GraphQL date field); each now appears once and the field names are unchanged. Wording, titles, previews and original dates are otherwise unchanged; only modification dates are updated. No new editorial posts.
