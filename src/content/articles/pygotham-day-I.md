@@ -1,7 +1,7 @@
 ---
 title: "PyGotham 2019: Day 1"
 dateCreated: 2019-10-05
-dateUpdated: 2019-10-05
+dateUpdated: 2026-12-21
 published: true
 slug: pygotham-day-one
 icon: ./icons/pygotham.png
@@ -183,7 +183,7 @@ Def Foo(type: str)  -> str
 ## Why your tech company from recruit from philosophy department
 ### [Katherine Hartling](http://www.katbelle.com/) - @KatOnceSaid
 * [Jackpocket.com](https://jackpocket.com/)
-* [Plato's concept of classes](https://oregonstate.edu/instruct/phl201/modules/Philosophers/Plato/plato_on_women_in_the_ideal_state_part_I_the_context.html)
+* [Plato's concept of classes](https://web.archive.org/web/20210506143134/https://oregonstate.edu/instruct/phl201/modules/Philosophers/Plato/plato_on_women_in_the_ideal_state_part_I_the_context.html)
 
 ## Greed an homage
 ### Julian, @[julian](https://github.com/Julian) - GitHub, @[julianwastaken](https://twitter.com/julianwastaken?lang=en) on Twitter

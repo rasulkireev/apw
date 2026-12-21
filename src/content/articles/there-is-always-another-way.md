@@ -1,7 +1,7 @@
 ---
 title: There is Always Another Way
 dateCreated: 2025-09-03
-dateUpdated: 2025-09-03
+dateUpdated: 2026-12-21
 published: true
 slug: there-is-always-another-way
 icon: ./icons/lightbulb.svg
@@ -23,7 +23,7 @@ It was in the "[The Law of the Category](https://ericsink.com/laws/Law_02.html)"
 
 I'm still going through the book, but it seems that the world "law" is used sparringly here. Yes, these are strict rules, but all of them have an interesting workaround that can be exploited.
 
-I'm sure this is the same with life. There are rules and laws that prevent you from doing something or becoming something. But all of these [rules can be "broken"](https://julesh.com/2017/08/16/breaking-the-rules/) if you use your imagination and creativity.
+I'm sure this is the same with life. There are rules and laws that prevent you from doing something or becoming something. But all of these [rules can be "broken"](https://web.archive.org/web/20230601215522/https://julesh.com/2017/08/16/breaking-the-rules/) if you use your imagination and creativity.
 
 The simplest example that comes to mind is that with a Russian citizenship (which I have) [you can't apply for a Dutch visa](https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-russian-federation), which I needed to travel to Curacao to meet with my team. I could give up, or I could realize that you can enter on a different Schengen visa. Yes, the travelling would take much longer, but at least I achieved the desired goal, despite the rules.
 

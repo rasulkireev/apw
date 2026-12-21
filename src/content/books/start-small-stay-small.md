@@ -8,7 +8,7 @@ description: A practical, market-first playbook for developers to bootstrap soft
 cover: "./images/start-small-stay-small.webp"
 dateRead: 2025-03-11
 dateCreated: 2025-08-11
-dateUpdated: 2026-12-10
+dateUpdated: 2026-12-21
 category: "Business"
 type: book
 hasSummaries: false
@@ -714,7 +714,7 @@ One way to avoid the multi-step process of brainstorming niches, evaluating dema
 
 - [http://www.ahbbo.com/ideas.html](http://www.ahbbo.com/ideas.html) – Over 400 home business ideas. More of a generator of niche ideas than product ideas.
 
-- [http://ycombinator.com/ideas.html](http://http://ycombinator.com/ideas.html) – Startup ideas YCombinator would like to fund.
+- [http://ycombinator.com/ideas.html](https://web.archive.org/web/20080723033304/http://ycombinator.com/ideas.html) – Startup ideas YCombinator would like to fund.
 
 For ongoing inspiration, I subscribe to every one of the following blogs. Even when I’m not prepared to build a product I scribble a note about an idea that I keep for review when I’m ready to build my next application.
 

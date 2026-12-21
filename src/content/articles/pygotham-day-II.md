@@ -1,7 +1,7 @@
 ---
 title: "PyGotham 2019: Day 2"
 dateCreated: 2019-10-15
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-21
 published: true
 slug: pygotham-day-two
 icon: ./icons/pygotham.png
@@ -41,7 +41,7 @@ _Please note: I took some pictures, but am not able to upload that as of this se
 
 ***
 # Distributed Machine Learning with Python
-## [Brad Miro](http://https://www.linkedin.com/in/brad-miro/) @google
+## [Brad Miro](https://www.linkedin.com/in/brad-miro/) @google
 * Latest ml updates,: Gpu, Tensorflow unit
 * Kubeflow, marries Tensorflow and Kubernetes
 

@@ -1,7 +1,7 @@
 ---
 title: Setting up Python virtual environment (for a Django Project)
 dateCreated: 2019-08-29
-dateUpdated: 2026-11-22
+dateUpdated: 2026-12-21
 published: true
 slug: django-venv
 icon: ./icons/python.svg
@@ -14,7 +14,7 @@ description: How to set up a virtual environment for your Django Project, or any
 
 For this tutorial I will assume you have a little experience working with the command line tools like "Terminal". If you don't I promise to make a post or two about that, meanwhile you can check those two out:
 
-* [Mac](https://www.dummies.com/computers/macs/mac-operating-systems/how-to-use-basic-unix-commands-to-work-in-terminal-on-your-mac/)
+* [Mac](https://support.apple.com/guide/terminal/welcome/mac)
 * [Windows](https://www.cs.princeton.edu/courses/archive/spr05/cos126/cmd-prompt.html)
 
 

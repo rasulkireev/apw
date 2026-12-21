@@ -1,7 +1,7 @@
 ---
 title: 2020 Goals
 dateCreated: 2019-12-31
-dateUpdated: 2019-12-31
+dateUpdated: 2026-12-21
 published: true
 slug: 2020-goals
 icon: ./icons/2020.svg
@@ -48,7 +48,7 @@ Learn to Stripe. This would mean to learn to integrate Stripe API and Stripe.js 
 Actually, I have a list of things I'd like to learn and write posts about. There are a bunch of them actually. Here is a small sample:
 * [D3.js](https://d3js.org/)
 * [Webmentions](https://indieweb.org/webmention)
-* [GraphQl](http://https://graphql.org/)
+* [GraphQl](https://graphql.org/)
 * [Vue.js](https://vuejs.org/) ([Gridsome](https://gridsome.org/), [JavaScript](https://www.javascript.com/))
 * [LaTeX](https://www.latex-project.org/)
 * [regex](https://en.wikipedia.org/wiki/Regular_expression)
