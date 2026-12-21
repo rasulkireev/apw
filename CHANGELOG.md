@@ -1,3 +1,15 @@
+## 2026-12-21 — Dead and broken outbound links in existing posts
+
+- The weekly external link check found links that now return 404 or could never work. Each was rechecked by hand before changing it.
+- Setting up a Python virtual environment: the Mac Terminal basics link (a Dummies article that was removed) now points to Apple's Terminal User Guide.
+- Free Books and Courses: the Scientific Python Lectures PDF was removed, so the link goes to the lectures site. The Truth about Linear Regression link had stray asterisks in its address (`TALR.*pdf*`) and now points to `TALR.pdf`.
+- 2020 Goals (GraphQL) and PyGotham Day II (Brad Miro) had addresses written as `http://https://...`, which no browser can open; the repeated scheme is removed.
+- Cleanapp and Fast Shipping: the Django SaaS Starter repository is now private and archived, so the link goes to its public successor, Djass (djass.dev).
+- There Is Always Another Way (Jules Hall's "Breaking the rules"), PyGotham Day 1 (Plato's classes, Oregon State) link to Internet Archive copies of pages that were taken down. The source of the 8 February 2022 Tuesday Letter (not published as a page here) gets the same fix for Thinking West's 10-year reading plan.
+- In the Start Small, Stay Small notes, the YCombinator ideas link was written as `http://http://...`; the page it named is gone, so it now opens an Internet Archive copy. The visible link text from the book is unchanged.
+- Wording, titles, previews and original dates are unchanged; only modification dates are updated. No new editorial posts.
+- A test fails if a post or page has a link with a repeated scheme.
+
 ## 2026-12-20 — Joplin post: search preview, star count, links and typos
 
 - The Joplin post's search and share description said "I use Joplin to take note". It now reads "I use Joplin, the free and open-source note-taking app, for my personal life and for my projects."

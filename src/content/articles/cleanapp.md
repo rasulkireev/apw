@@ -1,7 +1,7 @@
 ---
 title: Cleanapp and Fast Shipping
 dateCreated: 2025-10-21
-dateUpdated: 2025-10-21
+dateUpdated: 2026-12-21
 published: true
 slug: cleanapp
 icon: ./icons/rocket.svg
@@ -27,7 +27,7 @@ This was supposed to help with pages containing old content, old screenshots, or
 
 So I got to work.
 
-This morning, I quickly got my [Django SaaS Starter](https://github.com/rasulkireev/django-saas-starter) ready to generate the project.
+This morning, I quickly got my [Django SaaS Starter](https://djass.dev/) ready to generate the project.
 
 After a couple of hours of coding, it was live on [cleanapp.dev](https://cleanapp.dev/), ready for people to check out. I was very surprised by how quickly I was able to get it running.
 
