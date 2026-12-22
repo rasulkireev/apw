@@ -167,7 +167,7 @@ llm keys set anthropic
 
 Models get retired over time. If the script stops with a model error, run `llm anthropic models` to see what your key can use, then change the name after `anthropic/` in the script.
 
-Also note that the script runs `git add --all` and sends the full diff to Anthropic, so make sure secrets are in your `.gitignore` before you run it.
+Also note that the script runs `git add --all` and sends the full diff to Anthropic. A `.gitignore` entry only keeps out files that Git isn't already tracking, so check for secrets with `git add --all && git diff --cached` before you run it.
 
 ## 💻 Setting it up
 
