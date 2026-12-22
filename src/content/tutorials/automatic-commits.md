@@ -1,7 +1,7 @@
 ---
 title: "Create Smarter & Better Git Commits with AI"
 dateCreated: 2025-02-03
-dateUpdated: 2025-02-03
+dateUpdated: 2026-12-22
 published: true
 slug: commit
 icon: ./icons/send_comment.png
@@ -32,15 +32,17 @@ git commit -m "fix"
 git push
 ```
 
-If you are a super lazy person like, me you maybe even created a git alias for that and only have to do:
+If you are a super lazy person like me, you maybe even created a git alias for that and only have to do:
 ```bash
 git cm "fix"
 gp
 ```
 
-Today I decided to change this forever. I decided to be the most thoughtful person in he world and think about my future self an anyone who is going to search for my code in the future...
+Today I decided to change this forever. I decided to be the most thoughtful person in the world and think about my future self and anyone who is going to search for my code in the future...
 
 Enter `commit`.
+
+Update (12/22/2026): The original script used Claude 3.5 Sonnet, which Anthropic [retired on October 28, 2025](https://platform.claude.com/docs/en/about-claude/model-deprecations). The script below now uses Claude Sonnet 5.5.
 
 ## 🙏 The Script
 
@@ -64,7 +66,7 @@ generate_commit_message() {
     local files_changed=$(git status --porcelain)
 
     echo -e "Files changed:\n$files_changed\n\nChanges:\n$diff_content" | \
-        llm -m anthropic/claude-3-5-sonnet-latest \
+        llm -m anthropic/claude-sonnet-5-5 \
         "Generate a git commit message for these changes. The message must have:
 
         1. TITLE LINE: A specific, concise summary (max 50 chars) that clearly
@@ -129,7 +131,7 @@ generate_commit_message() {
     local files_changed=$(git status --porcelain)
 
     echo -e "Files changed:\n$files_changed\n\nChanges:\n$diff_content" | \
-        llm -m anthropic/claude-3-5-sonnet-latest \
+        llm -m anthropic/claude-sonnet-5-5 \
         "Generate a git commit message for these changes. The message must have:
 
         1. TITLE LINE: A specific, concise summary (max 50 chars) that clearly
@@ -156,11 +158,20 @@ This is where the magic happens - the script analyzes your changes and uses AI t
 
 The script uses [Simon Willison](https://simonwillison.net/)'s `llm` [command-line tool](https://github.com/simonw/llm), which is an incredibly useful utility for interacting with various AI models directly from your terminal. Head over to his [documentation](https://llm.datasette.io/) to learn more about it. How to set it up and actually use it.
 
-Please note that I use anthropic's model in this script, which means you will have to set up the [llm-anthropic](https://github.com/simonw/llm-anthropic) plugin.
+Please note that I use anthropic's model in this script, which means you will have to set up the [llm-anthropic](https://github.com/simonw/llm-anthropic) plugin and add an Anthropic API key:
+
+```bash
+llm install -U llm-anthropic
+llm keys set anthropic
+```
+
+Models get retired over time. If the script stops with a model error, run `llm anthropic models` to see what your key can use, then change the name after `anthropic/` in the script.
+
+Also note that the script runs `git add --all` and sends the full diff to Anthropic, so make sure secrets are in your `.gitignore` before you run it.
 
 ## 💻 Setting it up
 
-To run this, just create a commit file and add it your bin directory, such that it ends up in you PATH.
+To run this, just create a commit file and add it your bin directory, such that it ends up in your PATH.
 
 Don't forget to run
 ```bash
