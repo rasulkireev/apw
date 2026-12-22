@@ -1,3 +1,9 @@
+## 2026-12-22 — AI git commit script works again
+
+- The script in "Create Smarter & Better Git Commits with AI" called Claude 3.5 Sonnet, which Anthropic retired on 28 October 2025, so copying it gave a model error and no commit. Both copies of the script now use Claude Sonnet 5.5, and a dated note says what changed.
+- The setup section now includes the commands to install the `llm-anthropic` plugin and add an API key, how to list current models when one is retired, and a reminder that the script stages everything and sends the full diff to Anthropic.
+- Fix four typos in my own text. Title, address, search preview, the prompt and the original date are unchanged; only the modification date is updated. No new editorial posts.
+
 ## 2026-12-21 — Dead and broken outbound links in existing posts
 
 - The weekly external link check found links that now return 404 or could never work. Each was rechecked by hand before changing it.
