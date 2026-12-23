@@ -127,10 +127,17 @@ ContentType.objects.filter(app_label='auth', model='user').update(app_label='use
 "
 ```
 
-If you get a unique constraint error, `migrate` has already created a second set of user permissions. Remove that set with the line below, in the same shell command and above the `update` line. This also removes any user permissions you have granted since the switch, so you will need to grant those again.
+If you get a unique constraint error, `migrate` has already been run again and created a second set of user permissions. In that case, copy what your users and groups had over to the new set. Nothing is deleted:
 
-```python
-ContentType.objects.filter(app_label='users', model='user').delete()
+```bash
+python manage.py shell -c "
+from django.contrib.auth.models import Permission
+
+for old in Permission.objects.filter(content_type__app_label='auth', content_type__model='user'):
+    new = Permission.objects.get(content_type__app_label='users', content_type__model='user', codename=old.codename)
+    new.user_set.add(*old.user_set.all())
+    new.group_set.add(*old.group_set.all())
+"
 ```
 
 If your code or templates check these permissions by name, change `auth.change_user` to `users.change_user` (same for `add_user`, `delete_user` and `view_user`).

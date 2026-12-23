@@ -1,6 +1,6 @@
 ## 2026-12-23 — Custom user model tutorial: keep user permissions working
 
-- Following "Migrating to a Custom User Model mid-project in Django" left user permissions attached to the old model, so staff who are not superusers got a 403 on the user list in the admin. A new step moves those permissions to the new model, and covers projects where `migrate` has already been run again. Tested on Django 6.1.4 with SQLite, with and without the step.
+- Following "Migrating to a Custom User Model mid-project in Django" left user permissions attached to the old model, so staff who are not superusers got a 403 on the user list in the admin. A new step moves those permissions to the new model, and copies them across for projects where `migrate` has already been run again. Tested on Django 4.2, 5.2 and 6.1 with SQLite.
 - The search and share description had a grammar mistake and was too long to show in full. It now says what the steps do. One typo in the introduction is fixed.
 - Title, address and original date are unchanged; the modification date is updated. No new editorial posts.
 
