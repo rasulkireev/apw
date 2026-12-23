@@ -179,7 +179,8 @@
       "AUTH_USER_MODEL = 'users\\.User'",
       "from users\\.models import User",
       "-not -path \"\\*/site-packages/\\*\" -delete",
-      "sqlite3 db\\.sqlite3\\n"
+      "sqlite3 db\\.sqlite3\\n",
+      "filter\\(app_label='auth', model='user'\\)\\.update\\(app_label='users'\\)"
     ],
     "must_not_match": [
       "class CustomUser\\(",

@@ -1,7 +1,7 @@
 ---
 title: Migrating to a Custom User Model mid-project in Django
 dateCreated: 2020-11-19
-dateUpdated: 2026-12-07
+dateUpdated: 2026-12-23
 published: true
 slug: custom-user-model-mid-project-django
 icon: ./icons/bird.png
@@ -15,12 +15,12 @@ tags:
 category: Django
 type: tutorial
 twitterLink: "https://twitter.com/rasulkireev/status/1329393168840871936"
-description: Whenever you building a site with Django that will have user authentication, it is recommended to create a Custom User Model, before the first migration. Sometimes you forget to do that. In this case you have to follow a strict procedure, which I'll show you in the post.
+description: Forgot to create a Custom User Model before the first migration in Django? Here is how to switch mid-project and keep your users, groups and permissions.
 ---
 
 Whenever you are building a site with [Django](https://www.djangoproject.com) that will have user authentication, it is recommended to create a [Custom User Model](https://docs.djangoproject.com/en/dev/topics/auth/customizing/) before the first migration. Sometimes you forget to do that. In this case, you have to follow a strict procedure, which I'll show you in the post.
 
-This was [Issue was discussed at length](https://code.djangoproject.com/ticket/25313) by the Django community. There is now a consensus about the best and the least painful way to do that. I'd like to take that discussion and summarize it into a set of actionable steps.
+This [issue was discussed at length](https://code.djangoproject.com/ticket/25313) by the Django community. There is now a consensus about the best and the least painful way to do that. I'd like to take that discussion and summarize it into a set of actionable steps.
 
 ### 1. Create the `users` app
 
@@ -114,7 +114,28 @@ TRUNCATE TABLE django_migrations;
 python manage.py migrate --fake
 ```
 
-### 8. Test
+### 8. Move the user permissions to the new model
+Django stores permissions like "Can change user" against the app the model lives in, and that is still `auth`. Skip this step and staff users who are not superusers lose access to users in the admin, even though the permission still shows on their account.
+
+Run this right after the previous step, before you run `migrate` again:
+
+```bash
+python manage.py shell -c "
+from django.contrib.contenttypes.models import ContentType
+
+ContentType.objects.filter(app_label='auth', model='user').update(app_label='users')
+"
+```
+
+If you get a unique constraint error, `migrate` has already created a second set of user permissions. Remove that set with the line below, in the same shell command and above the `update` line. This also removes any user permissions you have granted since the switch, so you will need to grant those again.
+
+```python
+ContentType.objects.filter(app_label='users', model='user').delete()
+```
+
+If your code or templates check these permissions by name, change `auth.change_user` to `users.change_user` (same for `add_user`, `delete_user` and `view_user`).
+
+### 9. Test
 ```bash
 python manage.py runserver
 ```
