@@ -29,6 +29,7 @@ test('links avoid Internet Classics Archive pages that stop partway through the 
   const cutOff = ['Plutarch/lycurgus.html', 'Plutarch/alexandr.html', 'Plutarch/caesar.html', 'Plato/stateman.html',
     'Plato/theatu.html', 'Plato/phaedo.html', 'Plato/philebus.html', 'Plato/gorgias.html', 'Plato/sophist.html',
     'Plato/symposium.html', 'Sophocles/oedipus.html', 'Sophocles/ajax.html', 'Aeschylus/agamemnon.html',
-    'Euripides/medea.html', 'Euripides/hippolytus.html', 'Euripides/bacchan.html', 'Aristotle/physics.4.iv.html'];
+    'Euripides/medea.html', 'Euripides/hippolytus.html', 'Euripides/bacchan.html', 'Aristotle/physics.4.iv.html',
+    'Antoninus/meditations.html'];
   for (const page of cutOff) assert.ok(!source.includes(`classics.mit.edu/${page}`), page);
 });
