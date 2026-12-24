@@ -1,3 +1,11 @@
+## 2026-12-24 — Free texts for the whole 10-year Great Books plan
+
+- In "10 Years of Great Books", only the first readings of Year 1 linked to a free text. All ten years now do, using Project Gutenberg, the Internet Classics Archive, Wikisource, the Internet Archive and a few reference and university sites. The readings that still have no link are named above the list.
+- The Lycurgus, Alexander and Caesar links opened copies that stop partway through, because the Internet Classics Archive cuts long pages off. They now go to the full text at Project Gutenberg, and other works with incomplete pages on that site link to a complete copy.
+- Fix copying mistakes in the list ("Gargantual", "Tristam", "theGeneration", a stray volume number, two Canterbury Tales split in half) and seven typos in my own text.
+- The search and share description now says what the page has: the plan year by year, with links to free texts. Title, address, crossed-out readings and original date are unchanged. No new editorial posts.
+- A test fails if a reading loses its link or if one of the cut-off pages comes back.
+
 ## 2026-12-23 — Custom user model tutorial: keep user permissions working
 
 - Following "Migrating to a Custom User Model mid-project in Django" left user permissions attached to the old model, so staff who are not superusers got a 403 on the user list in the admin. A new step moves those permissions to the new model, and copies them across for projects where `migrate` has already been run again. Tested on Django 4.2, 5.2 and 6.1 with SQLite.
