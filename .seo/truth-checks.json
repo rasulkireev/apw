@@ -188,5 +188,23 @@
       "from \\.models import CustomUser",
       "-not -name \"__init__\\.py\" -delete"
     ]
+  },
+  {
+    "claim": "Happy Sleeper review describes the Sleep Wave with its repeated 5-minute checks and the book's age range",
+    "paths": [
+      "src/content/books/happy-sleeper.md"
+    ],
+    "must_match": [
+      "1\\. Wait until he has really been crying for 5 minutes\\.",
+      "repeat this every 5 minutes until he falls asleep",
+      "Put your baby down awake",
+      "kids from 5 months to 2 years old",
+      "11 hours after bedtime",
+      "no progress after 30-40 minutes"
+    ],
+    "must_not_match": [
+      "for kids 6 months and older",
+      "Say the key phrase that you came up with earlier\\.\\n3\\. Exit\\.\\n"
+    ]
   }
 ]
