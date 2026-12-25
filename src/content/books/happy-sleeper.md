@@ -53,13 +53,15 @@ My wife and I tried to do a full 6 month one but then reduced it down a little. 
 
 This is the first portion. Put your baby down awake, say the key phrase and leave the room. Next things can go 2 ways. Your baby sleeps (great!) or your baby screams. If the former, nothing for you to do, just enjoy life. If the latter, here is what you do:
 
-1. Wait 5 minutes. This is for real crying, not fussing or whining.
+1. Wait until he has really been crying for 5 minutes. Fussing and whining don't count, and if he stops, start the 5 minutes over.
 2. Go into your baby's room and stop at the door or next to the crib, where he can see and hear you. Don't touch him or pick him up.
 3. Say the key phrase that you came up with earlier, word for word.
 4. Exit. The whole visit takes about 10 seconds.
-5. If he is still crying, repeat this every 5 minutes until he falls asleep. If he stops and then starts crying again, start the 5 minutes over.
+5. If he is still crying, repeat this every 5 minutes until he falls asleep.
 
-Do the same when he wakes up at night, after any feeding he still needs, and for naps. The authors say that 20 to 60 minutes of crying at bedtime is not unusual, that the second or third night can be longer, and that most babies figure out the pattern in two to four days.
+Do the same when he wakes up at night, until the morning wake-up time, which the authors set at 11 hours after bedtime. If he still needs a night feeding, use the checks after it, and don't wake him if he fell asleep while eating. Naps work the same way, but if there is no progress after 30-40 minutes, [the authors say](https://www.thehappysleeper.com/blog/top-5-nap-mistakes) you can end the attempt and try again in 45 minutes to an hour.
+
+According to the book, 20 to 60 minutes of crying at bedtime is not unusual, the second or third night can be longer, and most babies figure out the pattern in two to four days.
 
 That's it. With this method, your baby will be a pro sleeper in no time. There are some psychological difficulties for parents to let their baby cry. Authors cover this too. However, these arguments didn't really help my wife. In the "My Thoughts" section I will share what helped her. But here is what the authors have to say about this:
 

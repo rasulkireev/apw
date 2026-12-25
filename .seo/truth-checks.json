@@ -195,11 +195,12 @@
       "src/content/books/happy-sleeper.md"
     ],
     "must_match": [
-      "1\\. Wait 5 minutes\\.",
+      "1\\. Wait until he has really been crying for 5 minutes\\.",
       "repeat this every 5 minutes until he falls asleep",
       "Put your baby down awake",
       "kids from 5 months to 2 years old",
-      "after any feeding he still needs"
+      "11 hours after bedtime",
+      "no progress after 30-40 minutes"
     ],
     "must_not_match": [
       "for kids 6 months and older",

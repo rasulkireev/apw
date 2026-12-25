@@ -1,7 +1,7 @@
 ## 2026-12-25 — Happy Sleeper review: the method steps now include the 5-minute checks
 
 - The steps for the Sleep Wave method in the review of "The Happy Sleeper" told readers to go in once, say the key phrase and leave. The book's method is to wait 5 minutes, visit briefly and repeat every 5 minutes while the baby is crying. The steps now match the book passages already quoted further down the page, and a dated note says what was missing.
-- The age range is corrected from "6 months and older" to 5 months to 2 years, as in the book's chapter title. The steps also say to put the baby down awake, and that the checks apply to night wakings after any feeding and to naps.
+- The age range is corrected from "6 months and older" to 5 months to 2 years, as in the book's chapter title. The steps also say to put the baby down awake, and how the checks work for night wakings, night feedings and naps, with a link to the authors' nap advice.
 - The method has its own heading, the search and share description mentions the steps, and one typo is fixed. Title, address, personal story, book highlights and original date are unchanged. No new editorial posts.
 
 ## 2026-12-24 — Free texts for the whole 10-year Great Books plan
