@@ -4,11 +4,11 @@ subtitle: The Science-Backed Guide to Helping Your Baby Get a Good Night's Sleep
 author: Julie Wright & Heather Turgeon
 rating: 8
 slug: happy-sleeper
-description: "My review of The Happy Sleeper by Julie Wright and Heather Turgeon, with notes on the Sleep Wave method and my family's experience with bedtime routines."
+description: "My review of The Happy Sleeper by Julie Wright and Heather Turgeon: the Sleep Wave method step by step, and how bedtime went for my family."
 cover: "./images/happy-sleeper.jpeg"
 dateRead: 2022-09-15
 dateCreated: 2023-11-18
-dateUpdated: 2026-10-27
+dateUpdated: 2026-12-25
 category: Parenting
 type: book
 notAffiliateLink: https://bookshop.org/p/books/the-happy-sleeper-the-science-backed-guide-to-helping-your-baby-get-a-good-night-s-sleep-newborn-to-school-age-julie-wright/11297770?ean=9780399166020
@@ -30,7 +30,11 @@ tags:
 - Consistency and creating patterns are important for babies and children to relax and sleep well.
 - Well-rested babies and children are emotionally balanced, healthier, more creative, and have better cognitive abilities.
 
-These are the arguments laid out to convince you to follow their method. Below I will describe the method they provide for kids 6 months and older. They do also have a chapter for younger kids, but I skipped it since it was irrelevant to me.
+These are the arguments laid out to convince you to follow their method. Below I will describe the method they provide for kids from 5 months to 2 years old. They do also have a chapter for younger kids, but I skipped it since it was irrelevant to me.
+
+### The Happy Sleeper method: the Sleep Wave
+
+*Updated December 25, 2026: an earlier version of the steps below left out the 5-minute checks, which are the core of the method.*
 
 **The Sleep Wave method** is going to be your weapon of choice.
 
@@ -44,14 +48,18 @@ My wife and I tried to do a full 6 month one but then reduced it down a little. 
 2. Bath until about ~7pm
 3. Pajamas
 4. A little Breast Milk
-5. "Songs and Lullabies" if my wife putting him to sleep, and saying good night to objects if I'm putting him to sleep.
+5. "Songs and Lullabies" if my wife is putting him to sleep, and saying good night to objects if I'm putting him to sleep.
 6. Key Phrase: "Mom and Dad love you very much. We are right here, next door. Have some rest and when you wake up we will play". This can be anything that you want.
 
-This is the first portion. Next things can go 2 ways. Your baby sleeps (great!) or your baby screams. If the former, nothing for you to do, just enjoy life. If the latter, here is what you do:
+This is the first portion. Put your baby down awake, say the key phrase and leave the room. Next things can go 2 ways. Your baby sleeps (great!) or your baby screams. If the former, nothing for you to do, just enjoy life. If the latter, here is what you do:
 
-1. Go into your baby's room. Don't go close to him, just enter and close the door behind you (not all the way).
-2. Say the key phrase that you came up with earlier.
-3. Exit.
+1. Wait 5 minutes. This is for real crying, not fussing or whining.
+2. Go into your baby's room and stop at the door or next to the crib, where he can see and hear you. Don't touch him or pick him up.
+3. Say the key phrase that you came up with earlier, word for word.
+4. Exit. The whole visit takes about 10 seconds.
+5. If he is still crying, repeat this every 5 minutes until he falls asleep. If he stops and then starts crying again, start the 5 minutes over.
+
+Do the same when he wakes up at night, after any feeding he still needs, and for naps. The authors say that 20 to 60 minutes of crying at bedtime is not unusual, that the second or third night can be longer, and that most babies figure out the pattern in two to four days.
 
 That's it. With this method, your baby will be a pro sleeper in no time. There are some psychological difficulties for parents to let their baby cry. Authors cover this too. However, these arguments didn't really help my wife. In the "My Thoughts" section I will share what helped her. But here is what the authors have to say about this:
 
