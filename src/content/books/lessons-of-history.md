@@ -3,11 +3,11 @@ title: "The Lessons of History"
 author: "Will and Ariel Durant"
 rating: 10
 slug: "lessons-of-history"
-description: "My review and notes on The Lessons of History by Will and Ariel Durant: human nature, religion, government, war and progress."
+description: "My summary and notes on The Lessons of History by Will and Ariel Durant: the main point of each of the 13 chapters, with quotes from the book."
 cover: "./images/lessons-of-history.jpg"
 dateRead: 2020-12-20
 dateCreated: 2021-03-15
-dateUpdated: 2026-10-23
+dateUpdated: 2026-12-26
 category: "History"
 type: book
 twitterLink: "https://twitter.com/rasulkireev/status/1371646873723883523"
@@ -26,24 +26,27 @@ The Lessons of History is a fantastic book, the best one I read in [2020](/2020/
 
 There are only 100 pages, so you should be able to read this book in a couple of days. But I would suggest to take it slow. Read one chapter at a time and think about what you read.
 
-This books is separated into 13 little chapters, each highlighting a major topic, how changed during our history, and what lessons can we take in those topics.
+This book is separated into 13 little chapters, each highlighting a major topic, how it changed during our history, and what lessons we can take from it.
 
-#### I. Hesitations
-#### II. History and the Earth
-#### III. Biology and History
-#### IV. Race and History
-#### V. Character and History
-#### VI. Morals and History
-#### VII. Religion and History
-#### VIII. Economics and History
-#### IX. Socialism and History
-#### X. Government and History
-#### XI. History and War
-#### XII. Growth and Decay
-#### XIII. Is Progress Real?
+### The main point of each chapter
 
+*Added December 26, 2026. Chapters II to XIII link to my quotes and notes below.*
 
-While reading the book, or those notes keep in mind that it was written in 1968. So many of Will's and Ariel's predictions came true. It makes you think that studying our history can teach us a lot about our future.
+- **I. Hesitations.** We only know part of the past: "Most history is guessing, and the rest is prejudice." The authors warn that their own conclusions are uncertain too.
+- **[II. History and the Earth](#ii-history-and-the-earth).** Geography matters less as technology grows, but climate still sets limits. Air travel takes away some of the advantage that countries with long coasts had.
+- **[III. Biology and History](#iii-biology-and-history).** Life is competition, life is selection, and life must breed. Groups co-operate mostly to compete better with other groups.
+- **[IV. Race and History](#iv-race-and-history).** Race does not make a civilization. Geography, economics and politics create a culture, and the culture shapes the people.
+- **[V. Character and History](#v-character-and-history).** Tools change, but human motives stay the same. New ideas should be heard, and they should also have to survive opposition.
+- **[VI. Morals and History](#vi-morals-and-history).** Historians record the exceptional, so the past looks worse than ordinary life was. Loose morals may correct themselves.
+- **[VII. Religion and History](#vii-religion-and-history).** Religion gave the poor hope and gave moral rules their force. It declines and comes back again and again.
+- **[VIII. Economics and History](#viii-economics-and-history).** Wealth naturally concentrates in a few hands, and is then partly redistributed, either peacefully or by violence.
+- **[IX. Socialism and History](#ix-socialism-and-history).** State-run economies are an old idea, tried in Diocletian's Rome and Wang An-shih's China. Freedom at home shrinks as danger from outside grows.
+- **[X. Government and History](#x-government-and-history).** The first job of government is order, because unlimited freedom ends in chaos. Democracy has done the least harm and the most good, but war, class conflict and unshared wealth can end it.
+- **[XI. History and War](#xi-history-and-war).** War is a constant: by the authors' count in 1968, only 268 of the last 3,421 years had none. States fight for the same reasons people compete, but without the restraints.
+- **[XII. Growth and Decay](#xii-growth-and-decay).** History repeats itself only in outline. Civilizations decline when their leaders fail to meet change, but their best work survives them.
+- **[XIII. Is Progress Real?](#xiii-is-progress-real)** Yes, if progress means more control over our environment. We are not born better than our ancestors, but we inherit more, and education passes it on.
+
+While reading the book, or these notes, keep in mind that it was written in 1968. So many of Will's and Ariel's predictions came true. It makes you think that studying our history can teach us a lot about our future.
 
 I know for certain that I will be coming back to read this again, and again, in the future.
 
@@ -57,14 +60,14 @@ Climate no longer controls us as severely as Montesquieu and Buckle supposed, bu
 
 
 The development of the airplane will again alter the map of civilization. Trade routes will follow less and less the rivers and seas; men and goods will be flown more and more directly to their goal. Countries like England and France will lose the commercial advantage of abundant coast lines conveniently indented; countries like Russia, China, and Brazil, which were hampered by the excess of their land mass over their coasts, will cancel part of that handicap by taking to the air. Coastal cities will derive less of their wealth from the clumsy business of transferring goods from ship to train or from train to ship.
-When sea power finally gives place to air and power in transport war, we shall have seen one of the basic revolutions in history.
+When sea power finally gives place to air power in transport and war, we shall have seen one of the basic revolutions in history.
 
 
 ### III. Biology and History
 
 
 So the first biological lesson of history is that life is competition.
-Competition is not only the life of trade, it is the trade of lifepeaceful when food abounds, violent when the mouths outrun the food. Animals eat one another without qualm; civilized men consume one another by due process of law. Co-operation is real, and increases with social development, but mostly because it is a tool and form of competition; we co-operate in our group-our family, community, club, church, party, "race," or nation-in order to strengthen our group in its competition with other groups.
+Competition is not only the life of trade, it is the trade of life—peaceful when food abounds, violent when the mouths outrun the food. Animals eat one another without qualm; civilized men consume one another by due process of law. Co-operation is real, and increases with social development, but mostly because it is a tool and form of competition; we co-operate in our group-our family, community, club, church, party, "race," or nation-in order to strengthen our group in its competition with other groups.
 
 
 Our states, being ourselves multiplied, are what we are; they write our natures in bolder type, and do our good and evil on an elephantine scale. We are acquisitive, greedy, and pugnacious because our blood remembers millenniums through which our forebears had to chase and fight and kill in order to survive, and had to eat to their gastric capacity for fear they should not soon capture another feast. War is a nation's way of eating. It promotes co-operation because it is the ultimate form of competition. Until our states become members of a large and effectively protective group they will continue to act like individuals and families in the hunting stage.
@@ -76,7 +79,7 @@ The second biological lesson of history is that life is selection. In the compet
 Nature loves difference as the necessary material of selection and evolution; identical twins differ in a hundred ways, and no two peas are alike.
 
 
-The third biological lesson of history is that life must breed. Nature has no use for organisms, variations, or groups that cannot reproduce abundantly. She has a passion for quantity as prerequisite to the selection of quality; she likes large litters, and relishes the struggle that picks the surviving few; doubtless she looks on approvingly at the upstream race of a thousand to fertilize one ovum. She sperms is more interested in the species than in the individual, and makes little difference between civilization and barbarism. She does not care that a high birth rate has usually accompanied a culturally low civilization, and a low birth rate a civilization culturally high; and she (here meaning Nature as the process of birth, variation, competition, selection, and survival) sees to it that a nation with a low birth rate shall be periodically chastened by some more virile and fertile group.
+The third biological lesson of history is that life must breed. Nature has no use for organisms, variations, or groups that cannot reproduce abundantly. She has a passion for quantity as prerequisite to the selection of quality; she likes large litters, and relishes the struggle that picks the surviving few; doubtless she looks on approvingly at the upstream race of a thousand sperms to fertilize one ovum. She is more interested in the species than in the individual, and makes little difference between civilization and barbarism. She does not care that a high birth rate has usually accompanied a culturally low civilization, and a low birth rate a civilization culturally high; and she (here meaning Nature as the process of birth, variation, competition, selection, and survival) sees to it that a nation with a low birth rate shall be periodically chastened by some more virile and fertile group.
 
 
 much of what we call intelligence is the result of individual education, opportunity, and experience; and there is no evidence that such intellectual acquirements are transmitted in the genes. Even the children of Ph.D.s must be educated and go through their adolescent measles of errors, dogmas, and isms; nor can we say how much potential ability and genius lurk in the chromosomes of the harassed and handicapped poor.
@@ -109,7 +112,7 @@ It is good that new ideas should be heard, for the sake of the few that can be u
 We must remind ourselves again that history as usually written (peccavimus) is quite different from history as usually lived: the historian records the exceptional because it is interesting-because it is exceptional.
 
 
-Even in recorded history we find so popuissance affecretino ostituprotherican many instances of goodness, even of nobility, that we can forgive, though not forget, the sins. The gifts of charity have almost equaled the cruelties of battlefields and jails.
+Even in recorded history we find so many instances of goodness, even of nobility, that we can forgive, though not forget, the sins. The gifts of charity have almost equaled the cruelties of battlefields and jails.
 
 
 Sexual license may cure itself through its own excess; our unmoored children may live to see order and modesty become fashionable; clothing will be more stimulating than nudity.
@@ -123,7 +126,7 @@ It has kept the poor (said Napoleon) from murdering the rich. For since the natu
 **Note:** Atheist = rich?
 
 
-Religion does not seem at first to have had connection with morals. Apparently (for we are merely guessing, or echoing Petronius, who echoed Lucretius) "it was fear that first made the gods" 25 -fear of hidden forces in the earth, rivers, oceans, trees, winds, and any sky. Religion became the propitiatory worship of these forces  through offerings, sacrifice, incantation, and prayer.
+Religion does not seem at first to have had connection with morals. Apparently (for we are merely guessing, or echoing Petronius, who echoed Lucretius) "it was fear that first made the gods"—fear of hidden forces in the earth, rivers, oceans, trees, winds, and sky. Religion became the propitiatory worship of these forces  through offerings, sacrifice, incantation, and prayer.
 
 **Note:** Origins of religion
 
@@ -135,12 +138,12 @@ It pictured the god Thoth giving laws to Menes for Egypt, the god Shamash giving
 Pagan cults and Christian creeds proclaimed that earthly rulers were appointed and protected by the gods. Gratefully nearly ever state shared its lands and revenues with the priests.
 
 
-Some recusants have doubted that religion ever promoted morality, since immorality has flourished even in of religious domination. Certainly sensuality, drunkenness, coarseness, greed, dishonesty, robbery, and violence existed in the Middle Ages; but probably the moral disorder born of half a millennium of barbarian invasion, ages war, economic devastation, and political disorganization would have been much worse without the moderating effect of the Christian ethic, priestly exhortations, saintly exemplars, and a calming, unifying ritual.
+Some recusants have doubted that religion ever promoted morality, since immorality has flourished even in ages of religious domination. Certainly sensuality, drunkenness, coarseness, greed, dishonesty, robbery, and violence existed in the Middle Ages; but probably the moral disorder born of half a millennium of barbarian invasion, war, economic devastation, and political disorganization would have been much worse without the moderating effect of the Christian ethic, priestly exhortations, saintly exemplars, and a calming, unifying ritual.
 
 **Note:** Religion decreased violence?
 
 
-A thousand signs proclaim that Christianity is undergoing the same decline that fell upon the old Greek ad nd religion after the coming of the Sophists and the Greek Enlightenment.
+A thousand signs proclaim that Christianity is undergoing the same decline that fell upon the old Greek religion after the coming of the Sophists and the Greek Enlightenment.
 
 **Note:** Decline
 
@@ -163,7 +166,7 @@ The outstanding personalities in these movements were effects, not causes; Agame
 
 At the other end of the scale history reports that "the men who can manage men manage the men who can manage only things, and the men who can manage money manage all."
 
-**Note:** My dad told me very similar truth about earning. People who are in close proximity to large sums of money have it easier when it comes to earning. Half percent of a million is more that 80% of 60000
+**Note:** My dad told me very similar truth about earning. People who are in close proximity to large sums of money have it easier when it comes to earning. Half percent of a million is more than 80% of 60000
 
 
 Perhaps it is one secret of their power that, having studied the fluctuations of prices, they know that history is inflationary, and that money is the last thing a wise man will hoard.
@@ -180,10 +183,10 @@ We conclude that the concentration of wealth is natural and inevitable, and is p
 ### IX. Socialism and History
 
 
-When businessmen predicted ruin, Diocletian explained that the barbarians were at the gate, and that individual liberty had to be shelved until collective liberty ent could be made secure. The socialism of Diocletian was a war economy, made possible by fear of foreign attack. Other factors equal, internal liberty varies inversely as external danger.
+When businessmen predicted ruin, Diocletian explained that the barbarians were at the gate, and that individual liberty had to be shelved until collective liberty could be made secure. The socialism of Diocletian was a war economy, made possible by fear of foreign attack. Other factors equal, internal liberty varies inversely as external danger.
 
 
-Conservatives, led by Wang An-shih's brother, argued that human corruptibility and incompetence make governmenis tal control of industry impracticable, and that the best economy a laissez-faire system that relies on the natural impulses of men.
+Conservatives, led by Wang An-shih's brother, argued that human corruptibility and incompetence make governmental control of industry impracticable, and that the best economy is a laissez-faire system that relies on the natural impulses of men.
 
 **Note:** Open economy is superior to the communism type of regime since it appeals to the innate human desires. Trying to keep everything under government will lead to corruption .
 
@@ -193,22 +196,22 @@ Simply put, man is a flawed being.
 ### X. Government and History
 
 
-Alexander Pope thought that only a fool would dispute over forms of government. History has a good word to say for all of them, and for for government in general.
+Alexander Pope thought that only a fool would dispute over forms of government. History has a good word to say for all of them, and for government in general.
 
-Only fools dispute over forms of government, i.e t talking about us elections is a fools job.
+**Note:** Only fools dispute over forms of government, i.e. talking about US elections is a fool's job.
 
 
 Since men love freedom, and the freedom of individuals in society requires some regulation of conduct, the first condition of freedom is its limitation; make it absolute and it dies in chaos. So the prime task of government is to establish order; organized central force is the sole alternative to incalculable and disruptive force in private hands.
 
-**Note:** One could say that government is necessary evil or rather something like a devils advocate
+**Note:** One could say that government is necessary evil or rather something like a devil's advocate
 
 
 "If," said Gibbon, "a man were called upon to fix the period during which the condition of the human race was most happy and prosperous, he would without hesitation name that which elapsed from the accession of Nerva to the death of Marcus Aurelius. Their united reigns are possibly the only period of history in which the happiness of a great people was the sole object of government."
 
 
-In that brilliant agc, when Rome's subjects complimented themselves on being under her rule, monarchy was adoptive: the emperor transmitted his authority not to his offspring but to the ablest man he could find; he adopted this man as his son, trained him in the functions of government, and gradually surrendered to him the reins of power.
+In that brilliant age, when Rome's subjects complimented themselves on being under her rule, monarchy was adoptive: the emperor transmitted his authority not to his offspring but to the ablest man he could find; he adopted this man as his son, trained him in the functions of government, and gradually surrendered to him the reins of power.
 
-**Note:** Arguably the most successful period of the Roman Empire was when the leader was not chosen by relatedness to the current emperor but by the treaties that make a good future leader. This is what Plato was suggesting in his work the Republic
+**Note:** Arguably the most successful period of the Roman Empire was when the leader was not chosen by relatedness to the current emperor but by the traits that make a good future leader. This is what Plato was suggesting in his work the Republic
 
 How to come up with a government system that incentivizes the current leader to select the next best leader, *for the people*?
 
@@ -220,7 +223,7 @@ The excessive increase of anything causes a reaction in the opposite direction; 
 
 **Note:** Quote From Plato’s The Republic
 
-All deductions having been made, democracy has done less harm, and more good, than any other form of government. It gave to hu man existence a zest and camaraderie that outweighed its pitfalls and defects. It gave to thought and science and enterprise the freedom essential to their operation and growth. It broke down the walls of privilege and class, and in each generation it raised up ability from every rank and place.
+All deductions having been made, democracy has done less harm, and more good, than any other form of government. It gave to human existence a zest and camaraderie that outweighed its pitfalls and defects. It gave to thought and science and enterprise the freedom essential to their operation and growth. It broke down the walls of privilege and class, and in each generation it raised up ability from every rank and place.
 
 **Note:** Democracy is the best
 
@@ -252,7 +255,7 @@ The causes of war are the same as the causes of competition among individuals: a
 **Note:** Causes of war. States are just like humans but without the restraints.
 
 
-States will unite in basic co-operation only when they are in common attacked from without. Perhaps we are now restlessly moving toward that higher plateau of competition; we may make contact with ambitious species on other planets or stars; soon thereafter there will be interplanetary war. Then, and only then, will we of this earth be one."
+States will unite in basic co-operation only when they are in common attacked from without. Perhaps we are now restlessly moving toward that higher plateau of competition; we may make contact with ambitious species on other planets or stars; soon thereafter there will be interplanetary war. Then, and only then, will we of this earth be one.
 
 
 ### XII. Growth and Decay
@@ -303,7 +306,7 @@ Consider education not as the painful accumulation of facts and dates and reigns
 **Note:** What is education?
 
 
-If progress is real despite our whining, it is not because we are  born any healthier, better, or wiser than infants were in the because we are born to a richer heritage, born on a higher level of that pedestal which the accumulation of knowledge and art raises as the ground and support of our being. The heritage rises, and man rises in proportion as he receives it.
+If progress is real despite our whining, it is not because we are born any healthier, better, or wiser than infants were in the past, but because we are born to a richer heritage, born on a higher level of that pedestal which the accumulation of knowledge and art raises as the ground and support of our being. The heritage rises, and man rises in proportion as he receives it.
 
 **Note:** Compound interest in the largest of scales
 
