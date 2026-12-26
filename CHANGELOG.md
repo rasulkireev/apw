@@ -1,3 +1,9 @@
+## 2026-12-26 — The Lessons of History: chapter summary and readable quotes
+
+- The Summary section of the review listed the book's 13 chapters as headings with nothing under them. It now gives the main point of each chapter in a sentence or two, with links to the quotes further down the page and a dated note.
+- Fourteen book quotes had scanning errors, such as "popuissance affecretino ostituprotherican" in the middle of a sentence, "the trade of lifepeaceful" and "She sperms is more interested". They now match the book's wording, checked against Google Books previews.
+- The search and share description says the page has a summary of every chapter. A few typos in my own notes are fixed. Title, address, rating, choice of quotes and original date are unchanged. No new editorial posts.
+
 ## 2026-12-25 — Happy Sleeper review: the method steps now include the 5-minute checks
 
 - The steps for the Sleep Wave method in the review of "The Happy Sleeper" told readers to go in once, say the key phrase and leave. The book's method is to wait 5 minutes, visit briefly and repeat every 5 minutes while the baby is crying. The steps now match the book passages already quoted further down the page, and a dated note says what was missing.

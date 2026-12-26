@@ -206,5 +206,29 @@
       "for kids 6 months and older",
       "Say the key phrase that you came up with earlier\\.\\n3\\. Exit\\.\\n"
     ]
+  },
+  {
+    "claim": "The Lessons of History review quotes the book without scanning errors and gives the main point of all 13 chapters",
+    "paths": [
+      "src/content/books/lessons-of-history.md"
+    ],
+    "must_match": [
+      "it is the trade of life—peaceful when food abounds",
+      "a thousand sperms to fertilize one ovum\\. She is more",
+      "we find so many instances of goodness",
+      "to air power in transport and war",
+      "in the past, but because we are born",
+      "- \\*\\*I\\. Hesitations\\.\\*\\*",
+      "- \\*\\*\\[XIII\\. Is Progress Real\\?\\]\\(#xiii-is-progress-real\\)\\*\\*"
+    ],
+    "must_not_match": [
+      "lifepeaceful",
+      "popuissance",
+      "She sperms",
+      "governmenis",
+      "ad nd religion",
+      "brilliant agc",
+      "liberty ent could"
+    ]
   }
 ]
