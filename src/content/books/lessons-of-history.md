@@ -30,7 +30,7 @@ This book is separated into 13 little chapters, each highlighting a major topic,
 
 ### The main point of each chapter
 
-*Added December 26, 2026. The chapter names link to the quotes below.*
+*Added December 26, 2026. Chapters II to XIII link to my quotes and notes below.*
 
 - **I. Hesitations.** We only know part of the past: "Most history is guessing, and the rest is prejudice." The authors warn that their own conclusions are uncertain too.
 - **[II. History and the Earth](#ii-history-and-the-earth).** Geography matters less as technology grows, but climate still sets limits. Air travel takes away some of the advantage that countries with long coasts had.
@@ -42,7 +42,7 @@ This book is separated into 13 little chapters, each highlighting a major topic,
 - **[VIII. Economics and History](#viii-economics-and-history).** Wealth naturally concentrates in a few hands, and is then partly redistributed, either peacefully or by violence.
 - **[IX. Socialism and History](#ix-socialism-and-history).** State-run economies are an old idea, tried in Diocletian's Rome and Wang An-shih's China. Freedom at home shrinks as danger from outside grows.
 - **[X. Government and History](#x-government-and-history).** The first job of government is order, because unlimited freedom ends in chaos. Democracy has done the least harm and the most good, but war, class conflict and unshared wealth can end it.
-- **[XI. History and War](#xi-history-and-war).** War is a constant: only 268 of the last 3,421 years had none. States fight for the same reasons people compete, but without the restraints.
+- **[XI. History and War](#xi-history-and-war).** War is a constant: by the authors' count in 1968, only 268 of the last 3,421 years had none. States fight for the same reasons people compete, but without the restraints.
 - **[XII. Growth and Decay](#xii-growth-and-decay).** History repeats itself only in outline. Civilizations decline when their leaders fail to meet change, but their best work survives them.
 - **[XIII. Is Progress Real?](#xiii-is-progress-real)** Yes, if progress means more control over our environment. We are not born better than our ancestors, but we inherit more, and education passes it on.
 
