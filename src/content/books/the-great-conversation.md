@@ -57,7 +57,7 @@ They keep returning to the same questions: "What is the good life? What is a goo
 
 - **[I. The Tradition of the West](#chapter-i-the-tradition-of-the-west).** What sets the West apart is a long dialogue in which nothing is supposed to go undiscussed. Liberal education is how a person learns to take part in it.
 - **II. Modern Times.** Old books are not out of date, because the basic human questions stay the same while societies change.
-- **[III. Education and Economics](#chapter-iii-education-and-economics).** Liberal education used to be for the few who had political power and leisure. In an industrial democracy everybody has both, so everybody needs it.
+- **[III. Education and Economics](#chapter-iii-education-and-economics).** Liberal education used to be for the few who had political power and leisure. In 1952, Hutchins said, everybody in America had both, and other countries would follow, so everybody needs it.
 - **[IV. The Disappearance of Liberal Education](#chapter-iv-the-disappearance-of-liberal-education).** Teachers turned the classics into drill, and the public came to believe that science and specialization could replace them.
 - **[V. Experimental Science](#chapter-v-experimental-science).** Science is part of the conversation, but experiments are not the only way to find the truth.
 - **[VI. Education for All](#chapter-vi-education-for-all).** Nobody has proved that ordinary people can't get this education, so we should try before deciding that they can't.
@@ -72,7 +72,7 @@ The book suggests three ways into the set:
 
 1. **Follow a topic.** Volumes 2 and 3, the Syntopicon, are an index of 102 ideas that shows where the authors discuss them.
 2. **Start at the beginning,** or with any book that interests you, and let it lead you to the others.
-3. **Use the ten-year plan.** It has 18 readings a year, which get longer and harder as you go, and it opens with Plato's [Apology](/apology-plato). The [full list, with links to free texts](/10-years-of-great-books), is on this site.
+3. **Use the ten-year plan.** The book counts 18 selections a year, some made up of several texts. They get longer and harder as you go, and the first is Plato's [Apology](/apology-plato). The [full list, with links to free texts](/10-years-of-great-books), is on this site.
 
 ## My Thoughts
 
