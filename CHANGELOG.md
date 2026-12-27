@@ -1,3 +1,10 @@
+## 2026-12-27 — The Great Conversation: what the phrase means and what each chapter says
+
+- The review of "The Great Conversation" never explained its title. It now opens with what Hutchins means by the phrase, gives the main point of each of the ten chapters with links to the quotes further down, and lists the book's three suggestions for where to start reading. Dated notes mark the new parts, and the facts were checked against a scan of the 1952 edition.
+- The text said Hutchins and Mortimer Adler both make the book's argument. Hutchins wrote it, on behalf of the editors, so that sentence is corrected.
+- The link to the ten-year reading plan was on the words "Great Conversation" and is now on "10 Year Reading Plan". The search and share description says what the page covers, and three typos are fixed.
+- Title, address, rating, summary points, quotes and original date are unchanged. No new editorial posts.
+
 ## 2026-12-26 — The Lessons of History: chapter summary and readable quotes
 
 - The Summary section of the review listed the book's 13 chapters as headings with nothing under them. It now gives the main point of each chapter in a sentence or two, with links to the quotes further down the page and a dated note.

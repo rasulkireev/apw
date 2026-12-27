@@ -230,5 +230,23 @@
       "brilliant agc",
       "liberty ent could"
     ]
+  },
+  {
+    "claim": "The Great Conversation review explains the phrase, credits Hutchins as the author and gives the main point of all 10 chapters",
+    "paths": [
+      "src/content/books/the-great-conversation.md"
+    ],
+    "must_match": [
+      "## What Is the Great Conversation\\?",
+      "443 works by 74 authors",
+      "an index of 102 ideas",
+      "The book counts 18 selections a year",
+      "- \\*\\*II\\. Modern Times\\.\\*\\*",
+      "- \\*\\*\\[X\\. A Letter to the Reader\\]\\(#chapter-x-a-letter-to-the-reader\\)\\.\\*\\*"
+    ],
+    "must_not_match": [
+      "Robert Hutchins and Mortimer Adler try to convince",
+      "\\[Great Conversation\\]\\(/10-years-of-great-books\\)"
+    ]
   }
 ]
