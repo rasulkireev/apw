@@ -1,3 +1,11 @@
+## 2026-12-28 — How to Read a Book: a summary, the four questions and every chapter
+
+- The review of "How to Read a Book" had long notes but no short summary, and never listed the four questions the book tells you to ask. It now opens with a summary of the four levels and the four questions, and gives the main point of each of the 21 chapters with links to the highlights. Dated notes mark the new parts.
+- The page now says that these notes are on the 1972 edition, which Adler rewrote with Charles Van Doren. The search and share description says what the page has, and six typos are fixed.
+- In `/llms.txt`, links to a section of a post had no page address, so they led nowhere. They now open the section on the post itself.
+- The Four Thousand Weeks review misspelled the author's name and had mistakes in its search description. Those and the typos in my own notes are fixed.
+- Titles, addresses, ratings, opinions, book quotes, existing section links and original dates are unchanged. No new editorial posts.
+
 ## 2026-12-27 — The Great Conversation: what the phrase means and what each chapter says
 
 - The review of "The Great Conversation" never explained its title. It now opens with what Hutchins means by the phrase, gives the main point of each of the ten chapters with links to the quotes further down, and lists the book's three suggestions for where to start reading. Dated notes mark the new parts, and the facts were checked against a scan of the 1952 edition.

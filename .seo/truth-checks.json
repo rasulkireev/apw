@@ -248,5 +248,33 @@
       "Robert Hutchins and Mortimer Adler try to convince",
       "\\[Great Conversation\\]\\(/10-years-of-great-books\\)"
     ]
+  },
+  {
+    "claim": "The How to Read a Book review gives the four questions, names the 1972 edition and its co-author, and has the main point of all 21 chapters",
+    "paths": [
+      "src/content/books/how-to-read-a-book.md"
+    ],
+    "must_match": [
+      "rewrote it with Charles Van Doren in 1972",
+      "1\\. What is the book about as a whole\\?",
+      "4\\. What of it\\?",
+      "- \\*\\*\\[21\\. Reading and the Growth of the Mind\\]"
+    ],
+    "must_not_match": [
+      "The purposed of"
+    ]
+  },
+  {
+    "claim": "The Four Thousand Weeks review spells the author's name correctly",
+    "paths": [
+      "src/content/books/four-thousand-weeks.md"
+    ],
+    "must_match": [
+      "Oliver Burkeman explores"
+    ],
+    "must_not_match": [
+      "Burkman",
+      "relatinship"
+    ]
   }
 ]

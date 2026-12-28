@@ -188,6 +188,9 @@ export async function GET(context) {
       rawContent = rawContent.trim();
     }
 
+    // Section links only work on the page itself, so point them at its address
+    if (url) rawContent = rawContent.replace(/\]\(#/g, () => `](${url}#`);
+
     output += `\nContent:\n${rawContent}\n\n`;
     output += '---\n\n';
 

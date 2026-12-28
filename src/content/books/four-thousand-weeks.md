@@ -4,11 +4,11 @@ subtitle: Time Management for Mortals
 author: Oliver Burkeman
 rating: 7
 slug: 4000-weeks
-description: "Great book about our relatinship with time and productivity. The core idea is that we are to consumed by the idea of being at maximum productivity and that harms us and stops from enjoying life."
+description: "Great book about our relationship with time and productivity. The core idea is that we are too consumed by the idea of being at maximum productivity, and that harms us and stops us from enjoying life."
 cover: "./images/four-thousand-weeks.jpeg"
 dateRead: 2023-09-01
 dateCreated: 2023-10-24
-dateUpdated: 2026-10-22
+dateUpdated: 2026-12-28
 category: "Productivity"
 type: book
 notAffiliateLink: https://bookshop.org/p/books/four-thousand-weeks-time-management-for-mortals-oliver-burkeman/18140090?ean=9780374159122
@@ -32,7 +32,7 @@ tags:
 
 ## Summary
 
-In Four Thousand Weeks, Oliver Burkman explores the concept of time and how our limited lifespan affects our perception of it. He argues that our obsession with productivity, efficiency, and control over our time actually makes us more stressed and anxious. He goes against the idea that we can achieve work-life balance or find satisfaction by trying to do more and be more productive. Instead, he suggests embracing our limitations, accepting that we can't do everything, and focusing on what truly matters to us. The book also delves into the importance of patience, embracing discomfort, and finding meaning in the present moment. Ultimately, the author encourages us to let go of the pressure to achieve greatness and instead embrace the ordinary moments of life.
+In Four Thousand Weeks, Oliver Burkeman explores the concept of time and how our limited lifespan affects our perception of it. He argues that our obsession with productivity, efficiency, and control over our time actually makes us more stressed and anxious. He goes against the idea that we can achieve work-life balance or find satisfaction by trying to do more and be more productive. Instead, he suggests embracing our limitations, accepting that we can't do everything, and focusing on what truly matters to us. The book also delves into the importance of patience, embracing discomfort, and finding meaning in the present moment. Ultimately, the author encourages us to let go of the pressure to achieve greatness and instead embrace the ordinary moments of life.
 
 Here are some things you can do to improve your life, today:
 
@@ -49,13 +49,13 @@ Here are some things you can do to improve your life, today:
 
 ## My Thoughts
 
-I can't exactly recall why I decided to pick up that book, but I can tell you that I was suprised when I started reading it.
+I can't exactly recall why I decided to pick up that book, but I can tell you that I was surprised when I started reading it.
 I expected it to be something else entirely. That was a pleasant surprise though.
 
-If you are into producitivity stuff, you might have seen that more and more blog posts are devoted to our unhealthy relationship with productivity.
+If you are into productivity stuff, you might have seen that more and more blog posts are devoted to our unhealthy relationship with productivity.
 I think the source for such inspiration and focus change is that book.
 
-At times I have felt that it could have been shorter and that a similar theme is streched out over the course of the whole book, but that was a rare thought. Most of the time the author kept me interested by sharing not only his thoughts on the topic, but the thoughts and examples from many different people across the world and ages.
+At times I have felt that it could have been shorter and that a similar theme is stretched out over the course of the whole book, but that was a rare thought. Most of the time the author kept me interested by sharing not only his thoughts on the topic, but the thoughts and examples from many different people across the world and ages.
 
 I definitely would recommend this book to a friend.
 
@@ -246,7 +246,7 @@ At the end of your life, looking back, whatever compelled your attention from mo
 
 But the crucial point isn’t that it’s wrong to choose to spend your time relaxing, whether at the beach or on BuzzFeed. It’s that the distracted person isn’t really choosing at all. Their attention has been commandeered by forces that don’t have their highest interests at heart. The proper response to this situation, we’re often told today, is to render ourselves indistractible in the face of interruptions: to learn the secrets of “relentless focus”—usually involving meditation, web-blocking apps, expensive noise-canceling headphones, and more meditation—so as to win the attentional struggle once and for all. But this is a trap. When you aim for this degree of control over your attention, you’re making the mistake of addressing one truth about human limitation—your limited time, and the consequent need to use it well—by denying another truth about human limitation, which is that achieving total sovereignty over your attention is almost certainly impossible.
 
-**Note:** I love how thos book talks aboit things very differently from how eveyone else talk on the subject.
+**Note:** I love how this book talks about things very differently from how everyone else talks on the subject.
 
 
 
