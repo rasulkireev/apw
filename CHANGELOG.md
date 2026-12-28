@@ -2,6 +2,7 @@
 
 - The review of "How to Read a Book" had long notes but no short summary, and never listed the four questions the book tells you to ask. It now opens with a summary of the four levels and the four questions, and gives the main point of each of the 21 chapters with links to the highlights. Dated notes mark the new parts.
 - The page now says that these notes are on the 1972 edition, which Adler rewrote with Charles Van Doren. The search and share description says what the page has, and six typos are fixed.
+- In `/llms.txt`, links to a section of a post had no page address, so they led nowhere. They now open the section on the post itself.
 - The Four Thousand Weeks review misspelled the author's name and had mistakes in its search description. Those and the typos in my own notes are fixed.
 - Titles, addresses, ratings, opinions, book quotes, existing section links and original dates are unchanged. No new editorial posts.
 

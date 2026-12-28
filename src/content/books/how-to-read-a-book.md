@@ -26,7 +26,7 @@ hnLink: https://news.ycombinator.com/item?id=42486143
 The book describes four levels of reading, and each one includes the levels before it:
 
 1. **Elementary:** you can tell what the sentences say.
-2. **[Inspectional](#inspectional-reading):** you skim the book, or read it through quickly, to learn what it is about and whether it deserves more time.
+2. **[Inspectional](#inspectional-reading):** you skim the book to learn what it is about and whether it deserves more time. If it is a difficult one, you then read it through quickly without stopping.
 3. **[Analytical](#analytical-reading):** you work through one book until you understand it, and only then judge it.
 4. **[Syntopical](#syntopical-reading):** you read several books on one subject and compare what they say.
 
@@ -273,7 +273,7 @@ Key Points about Syntopical Reading:
 *Added December 28, 2026. These are the book's arguments, shortened; each link goes to my highlights from that chapter.*
 
 - **[1. The Activity and Art of Reading](#chapter-1---the-activity-and-art-of-reading).** Being informed is not the same as understanding. You grow by working, on your own, through a book that is a little over your head.
-- **[2. The Levels of Reading](#chapter-2---the-levels-of-reading).** Remembering what an author says gives you information. You are enlightened when you also know what he means and why he says it.
+- **[2. The Levels of Reading](#chapter-2---the-levels-of-reading).** There are four levels, and each one builds on the ones below it. Remembering what an author says only informs you; you are enlightened when you also know what he means and why he says it.
 - **[3. The First Level of Reading: Elementary Reading](#chapter-3---the-first-level-of-reading-elementary-reading).** This is the reading we learn as children. Teaching it before a child is ready does more harm than starting late.
 - **[4. The Second Level of Reading: Inspectional Reading](#chapter-4---the-second-level-of-reading-inspectional-reading).** Skim a book first to see if it deserves a careful read. If it is difficult, read it through once without stopping at the parts you don't understand.
 - **[5. How to Be a Demanding Reader](#chapter-5---how-to-be-a-demanding-reader).** Ask the four questions while you read, and mark the book, because writing keeps you awake and thinking.
@@ -282,7 +282,7 @@ Key Points about Syntopical Reading:
 - **[8. Coming to Terms with an Author](#chapter-8---coming-to-terms-with-an-author).** Find the important words and work out exactly what the author means by them (rule 5).
 - **[9. Determining an Author’s Message](#chapter-9---determining-an-authors-message).** Find the key sentences and arguments, and see which problems the author solved. The test is whether you can say it in your own words (rules 6 to 8).
 - **[10. Criticizing a Book Fairly](#chapter-10---criticizing-a-book-fairly).** Don't agree or disagree until you understand. Then don't argue just to win, and give reasons for your judgment (rules 9 to 11).
-- **[11. Agreeing or Disagreeing with an Author](#chapter-11---agreeing-or-disagreeing-with-an-author).** To disagree, show that the author is uninformed, misinformed or illogical. If you can't, you have to agree, at least in part, though an incomplete analysis is a reason to suspend judgment on the whole.
+- **[11. Agreeing or Disagreeing with an Author](#chapter-11---agreeing-or-disagreeing-with-an-author).** To disagree, show that the author is uninformed, misinformed or illogical on something that matters to the argument. If you can't, you have to agree, at least in part, though an incomplete analysis is a reason to suspend judgment on the whole.
 - **[12. Aids to Reading](#chapter-12---aids-to-reading).** Your own experience, other books, commentaries and reference books can all help, but do your best with the book itself first.
 - **[13. How to Read Practical Books](#chapter-13---how-to-read-practical-books).** Ask what the author wants to achieve and how he proposes to do it. You have to apply the rules to your own situation yourself.
 - **[14. How to Read Imaginative Literature](#chapter-14---how-to-read-imaginative-literature).** Fiction gives you an experience instead of an argument. Let it work on you before you say whether you like it, then try to say why.
