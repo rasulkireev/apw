@@ -1,7 +1,7 @@
 ---
 title: 2019 in Review
 dateCreated: 2019-12-30
-dateUpdated: 2019-12-30
+dateUpdated: 2026-12-29
 published: true
 slug: 2019-in-review
 icon: ./icons/2019_year.svg
@@ -18,24 +18,23 @@ Where should I start? This is the question I'm thinking about right now. That's 
 
 I am now excited to write this post to remind myself that I have been doing good and can expect a lot more from 2020.
 
-## Table of Contents {#start}
+## Table of Contents
 
-- [Table of Contents {#start}](#table-of-contents-start)
-- [Highlights {#highlights}](#highlights-highlights)
-- [## Early 2019  \[↑\] {#early-2019}](#-early-2019---early-2019)
-- [## Starting the hustle \[↑\] {#hustling}](#-starting-the-hustle--hustling)
-- [## Learning Web Dev \[↑\] {#learning-web-dev}](#-learning-web-dev--learning-web-dev)
-- [## Networking \[↑\] {#networking}](#-networking--networking)
-- [## Career Switch \[↑\] {#career-switch}](#-career-switch--career-switch)
-- [## Starting to Data Science \[↑\] {#data-science}](#-starting-to-data-science--data-science)
-- [## Indiehackers \[↑\] {#indiehackers}](#-indiehackers--indiehackers)
-- [## Web Development / SaaS \[↑\] {#building-saas}](#-web-development--saas--building-saas)
-- [## Open Source Community \[↑\] {#open-source}](#-open-source-community--open-source)
-- [## Family \[↑\] {#family}](#-family--family)
-- [## Stoicism \[↑\] {#stoicism}](#-stoicism--stoicism)
-- [## Overall \[↑\] {#overall}](#-overall--overall)
+- [Highlights](#highlights)
+- [Early 2019](#early-2019)
+- [Starting the hustle](#starting-the-hustle)
+- [Learning Web Dev](#learning-web-dev)
+- [Networking](#networking)
+- [Career Switch](#career-switch)
+- [Starting to Data Science](#starting-to-data-science)
+- [Indiehackers](#indiehackers)
+- [Web Development / SaaS](#web-development--saas)
+- [Open Source Community](#open-source-community)
+- [Family](#family)
+- [Stoicism](#stoicism)
+- [Overall](#overall)
 
-## Highlights {#highlights}
+## Highlights
 
 * It was stressful.
 * I learned a ton of web-related technologies.
@@ -44,7 +43,7 @@ I am now excited to write this post to remind myself that I have been doing good
 * There are a ton of cool and exciting things in the world. We have a whole life to discover them. In fact, there are too many, and making sure to only focus on the best and most important is crucial. Only do and learn things that make you say Hell yes.
 
 
-## [##](#early-2019) Early 2019  [\[↑\]](#start) {#early-2019}
+## Early 2019
 
 The beginning of 2019 started off with my wife and me celebrating New Year's in our little room in 5BR in Cambridge, Massachusetts. It was scary because I graduated without any job offers. Our lease was running out in mid-January. We generally did not know what is next. At that time, I was hoping to receive an internship opportunity with my previous employer. So, it was a little scary and somewhat stressful.
 
@@ -52,7 +51,7 @@ Thankfully I received that offer. The office is located in NYC, so we started pa
 
 The only disadvantage to all that is the fact that I didn't receive my EAD card, which would allow me to start my employment. Because of that, we had to take a loan to make payments for our new apartment. Still paying out that loan, with hopes to end that nightmare mid-2020. Huge thanks to my father, who could support us during that time also.
 
-## [##](#hustling) Starting the hustle [\[↑\]](#start) {#hustling}
+## Starting the hustle
 
 While not being employed, I thought it would be cool to start something that could bring us an alternative income. My salary was not going to cover everything. Unfortunately, it still does not.
 
@@ -82,7 +81,7 @@ Still, this was a rewarding experience. I got to work with freelance designers. 
 I stopped this project around the time I received my EAD card and started my internship, ones again.
 
 
-## [##](#learning-web-dev) Learning Web Dev [\[↑\]](#start) {#learning-web-dev}
+## Learning Web Dev
 
 Mid-March I started working for Guy Carpenter. At first, I was extremely excited. Finally, a real job. I was extremely excited about the commute even. I read on my beloved kindle while I was on NJ Transit, then listening to podcasts while walking to work. The same deal on the way back home.
 
@@ -94,7 +93,7 @@ I don't want to go into too much detail. This is not an autobiography, although 
 
 Actually, funny I should mention autobiography. Around the same time, I read The Bullet Journal book. I have been trying to journal, on and off, but this book helped me make it a more stable habit. I'm still working on doing regular entries, but it was a fantastic start, and I can't recommend it more. The BuJo method actually inspired me to build a project I'm working on right now - Kushim.
 
-## [##](#networking) Networking [\[↑\]](#start) {#networking}
+## Networking
 
 Around the same time, I decided to make an effort to meet more people, a.k.a Networking. I do mean professional networking. I struggled to get a single interview while in my last semester at Northeastern. I started contacting people on LinkedIn, asking for advice. I focused on people who work in the Data Science sphere, as it is what I was very interested in. Surprisingly, people are nicer in real life. I got a lot of responses and a lot of meetings.
 
@@ -102,27 +101,27 @@ I am thankful for this act of courage from my side. I have wasted my college yea
 
 I have recently started to prefer stey at work and code my own projects rather than meet new people during lunch. I think this is something I need to return to my schedule. Connections are everything.
 
-## [##](#career-switch) Career Switch [\[↑\]](#start) {#career-switch}
+## Career Switch
 
 I started my employment as an Actuarial intern. I've tried to pass the Actuarial exams several times but failed each time miserably. This is why I decided to meet more people, to find a new job in 6 months, while I was there. I failed in that too. Can you fucking imagine? In six months of job applications and networking, I did not get a single fucking on-site interview. Not one!
 
 Thankfully, my boss at the time offered to extend my internship. So I had another six months to network and applied for jobs. At the same time, my boss asked me whether I want to keep trying to pass exams. While it was scary to say no, as there was a chance I might get fired, not extended. I am grateful that he didn't take it personally and offered to help find a new position within the company. I'm so thankful for that.
 
-## [##](#data-science) Starting to Data Science [\[↑\]](#start) {#data-science}
+## Starting to Data Science
 
 I found an exciting position within GC at a Data Strategy Department. I contacted the hiring manager, Alan Anders, and we talked a little on the phone, even though his calendar had not one single spot. I'm thankful he took the time to speak with me and tell me about the position. I got so excited. The journey of transition started.
 
 I'm now helping him with various data-related tasks. Or rather trying to help. Even though I was interested in Data Analysis for a while now, there were so many new things that I got quickly overwhelmed. Receiving so many errors, and being able to advance during the day is very discouraging. I really like working with Alan. Even if I only work part-time.
 
-## [##](#indiehackers) Indiehackers [\[↑\]](#start) {#indiehackers}
+## Indiehackers
 
-[Indiehackers](https://pages.github.com/) is a fantastic community of people who want to start their own business without venture capital, bootstrapped. Mostly that would mean people who can code and want to build something like a web app.
+[Indiehackers](https://www.indiehackers.com/) is a fantastic community of people who want to start their own business without venture capital, bootstrapped. Mostly that would mean people who can code and want to build something like a web app.
 
 I can't remember how I found that community, I tried really hard but just can't remember. To be honest, though, it doesn't matter. What matters is that I did find it. At the time I found Indiehackers, I just started to build my own website and did not know how to do "professional" coding.
 
 I got extremely excited about building a web app, a SaaS business to support myself and my family. So I have added another goal to my list - learning to build web apps.
 
-## [##](#building-saas) Web Development / SaaS [\[↑\]](#start) {#building-saas}
+## Web Development / SaaS
 
 I started researching what I would need to build a web app, and the list was just too overwhelming... Php, Node.js, JavaScript, Laravel, Ruby on Rails, Django. That was a lot. Since I didn't know anything, I had to pick, that pick would probably be crucial since I would have to stick to it for some time. Just because I learned Python before (for Data Analysis purposes), I decided to teach myself Django.
 
@@ -132,7 +131,7 @@ Again, I don't want to go into too many details, but the rebuild was somewhat su
 
 Now, I am building [Kushim](https://kushim.io) . It is my attempt to create a life management system for myself. The main features are Journaling, Digital Garden, and Network database to help you manage your relationships. I am almost done building a robust V1. The only thing left to do is to set up a billing process for pro accounts. And to set up automated emails for network app. I really hope to finish those soon and move onto the next project.
 
-## [##](#open-source) Open Source Community [\[↑\]](#start) {#open-source}
+## Open Source Community
 
 Learning to code involved using GitHub a lot. On GitHub, people share their code. This encourages sharing and helping. The open-source community is all about sharing helping and doing things together.
 
@@ -147,7 +146,7 @@ At that point, I was obsessed with OS projects. Not very proud, but I started to
 I started contributing to some instructions and other less important things. I even took part in Hacktoberfest winning a t-shirt for contributing to 5 projects. Very proud of that.
 
 
-## [##](#family) Family [\[↑\]](#start) {#family}
+## Family
 
 In the summer, my wife went back home to Russia for a month. I remember that saying goodbye was very, very hard! We promised never to do that again. So when we get in a fight or argue, I try to remember that moment. It helps me remind myself how much I care about her and love her.
 
@@ -156,7 +155,7 @@ Sometimes it is indeed hard, very hard. But going through all the hard things to
 Generally, we have had a lot of ups and downs. We are a young couple, a young family. We have a whole life ahead of us to learn about each other and make a great family. I am thankful for all the good and bad moments. Each one second I spend with her is a great second.
 
 
-## [##](#stoicism) Stoicism [\[↑\]](#start) {#stoicism}
+## Stoicism
 
 Discovering Stoicism was a big help. I feel that attempting to practice Stoicism makes me a better human being. It makes me better at appreciating what I have, makes me better I controlling my emotions. Sometimes they get out of control. I get too angry very quickly, offloading it onto my wife, which is unacceptable.
 
@@ -164,7 +163,7 @@ Please note, I said, "attempting to practice." Becoming a stoic is hard, and I w
 
 Along with Stoicism, I try to exercise and meditate every morning. I try to do this also to keep my brain under control for many things. Keeping emotions under control, being disciplined in my professional life, not allowing myself to distract easily.
 
-## [##](#overall) Overall [\[↑\]](#start) {#overall}
+## Overall
 
 I am very happy I decided and took the time to write this post. I realized that a lot was accomplished in the last year, or even last half a year. This makes me very excited about 2020. A lot of things to do, a lot to learn.
 

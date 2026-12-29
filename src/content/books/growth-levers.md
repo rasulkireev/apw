@@ -3,11 +3,11 @@ title: "Growth Levers and How to Find Them"
 author: "Matt Lerner"
 rating: 7
 slug: "growth-levers"
-description: "My review and notes on Matt Lerner's Growth Levers and How to Find Them: growth models, customer research, and why I found it more useful at Readwise."
+description: "What growth levers are, examples from Airbnb, PayPal and Canva, and how to find your own. My review and notes on Matt Lerner's Growth Levers book."
 cover: "./images/growth-levers.jpg"
 dateRead: 2025-08-10
 dateCreated: 2025-08-10
-dateUpdated: 2026-10-15
+dateUpdated: 2026-12-29
 category: "Business"
 type: book
 notAffiliateLink: https://bookshop.org/a/106638/9781738426225
@@ -25,6 +25,36 @@ tags:
   - Lean Startup
 ---
 
+## What Are Growth Levers?
+
+*Added December 29, 2026, based on my highlights below.*
+
+In this book, a growth lever is work that improves one of your key drivers, such as signups or retention. The key drivers in turn move your North Star Metric, the one number that tracks the value you deliver to customers and leads to revenue. Matt Lerner writes that 90% of the early growth of great startups came from 10% of what they tried. So the job is to find the few big levers, not to pull the small ones harder.
+
+### Growth Lever Examples
+
+These are the [examples from the book](#no-prizes-for-effort):
+
+- **Airbnb** automatically posted each new listing to Craigslist, which brought it many qualified renters for free.
+- **PayPal** used a script that messaged eBay sellers as if it were a buyer and asked if they took PayPal. Sellers thought their buyers wanted it, so they added it.
+- **Canva** made thousands of pages with design templates and tutorials, because many design tasks start with a Google search like "award certificate template".
+- **Facebook and LinkedIn** built inviting friends and colleagues into the onboarding of new users.
+- **A company that sells houses** started to advertise in the obituary section of the local newspaper, an idea that came out of a [customer interview](#jobs-to-be-done-interviews). House viewings went up by 38% and ad spend went down by 70%.
+
+The book also shows how levers fit together in a [growth model for an imaginary meditation app](#4-identify-your-growth-levers). Its North Star Metric is weekly mindful minutes, and each key driver has its own levers:
+
+- **Traffic**, the number of unique prospects: paid marketing, SEO, referrals and organic social.
+- **Conversion to trial**: landing page copy, the signup flow and the quality of the traffic.
+- **Habituation**, the share of trial users who form a habit: the first experience, the welcome sequence and engagement loops.
+
+### How to Find Your Growth Levers
+
+1. **[Understand the customer journey](#step-1-understand-your-customers-journey).** Interview people who bought recently. Find out what problem started their search, where they looked and what worried them before they chose.
+2. **[Map your growth model](#how-to-map-your-growth-model).** Pick a North Star Metric, then two or three key drivers, then the levers that could move each driver. Give every lever its own metric.
+3. **[Find the rate-limiting step](#5-find-your-rate-limiting-step-rls).** This is the bottleneck that holds back the whole business. The book's test is to ask: "If we double our performance in this area, will we double the business?"
+4. **[Run growth sprints](#running-growth-sprints).** Score ideas by key driver, impact and effort, test the best ones quickly, and write down your prediction before each test. Expect most tests to fail, and learn from each one.
+
+The book adds that none of this works if the team keeps [optimizing instead of discovering](#shifting-the-mindset).
 
 ## My Thoughts
 
@@ -74,7 +104,7 @@ Lerner’s system has four parts: understand the customer journey (Struggle → 
 
 4) "A growth model is a flow chart that maps out how your business finds, acquires, and delights new customers."
    - **Why it’s crucial**: Introduces the central tool that aligns teams and reveals leverage mathematically.
-   - **Proposition**: Use an "North Star Metric" with key drivers and metrics to direct investment toward the highest-impact constraints.
+   - **Proposition**: Use a "North Star Metric" with key drivers and metrics to direct investment toward the highest-impact constraints.
 
 5) "To do that, you’ll study the data and find your rate-limiting step: a bottleneck that constrains the overall growth rate of your business."
    - **Why it’s crucial**: Provides a focusing mechanism for action.
@@ -519,7 +549,7 @@ This distinction matters. If you measure the wrong thing, people might hit their
 
 Once you’ve found your key drivers, you can illustrate your growth model with a simple diagram that helps everyone understand how the business works.
 
-![](https://readwise.io/reader/pcei/gAAAAABobnqLoQ_5k_hswDU8apH1OdmQHNzbORUeGRvuLfzcd7juE96GEZa2lur7Ya04pfKja17fHLhvObKYcSZ5bMZZ5P6kVhZ0mGu2_AWJ7ItArDgTs6E=/image_rsrc1GG.jpg)
+![Growth model of a meditation app: traffic leads to trials, habituation and weekly active users, then to weekly mindful minutes, the North Star Metric, and revenue](https://readwise.io/reader/pcei/gAAAAABobnqLoQ_5k_hswDU8apH1OdmQHNzbORUeGRvuLfzcd7juE96GEZa2lur7Ya04pfKja17fHLhvObKYcSZ5bMZZ5P6kVhZ0mGu2_AWJ7ItArDgTs6E=/image_rsrc1GG.jpg)
 
 The growth model for this imaginary app runs from bottom left to top right. The boxes represent absolute numbers: the number of website visitors, conversions, and churned users. The arrows represent conversion percentages, like the conversion rate from visitor to trial user.
 
@@ -535,7 +565,7 @@ Key drivers change as the business matures. For example, I once worked with a di
 
 We’ve finally reached levers, the subject of this book. Once you agree on two or three key drivers, direct your attention to the work needed to move each one. We’ll call that work a “lever.” Work with your key-driver owners to identify the most promising work and give each lever a metric.
 
-![](https://readwise.io/reader/pcei/gAAAAABobnqLIzSsZxHnzZ_LOh3iUHcto9hXq9BzJgQMkE_Yu8MekkoNJ-j91ys00Z2vSFi_tbvP67w-zREzozYjQDIBvPednXm8gwxCqgKV6HeYbCwrrew=/image_rsrc1GH.jpg)
+![Growth model of a meditation app with three key drivers, traffic, conversion to trial and habituation, and the levers under each one](https://readwise.io/reader/pcei/gAAAAABobnqLIzSsZxHnzZ_LOh3iUHcto9hXq9BzJgQMkE_Yu8MekkoNJ-j91ys00Z2vSFi_tbvP67w-zREzozYjQDIBvPednXm8gwxCqgKV6HeYbCwrrew=/image_rsrc1GH.jpg)
 
 
 Your growth levers are all the work you could do to improve your key drivers and boost your North Star. Each lever gets a metric that tracks the results of that work in terms of customer behavior.

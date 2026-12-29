@@ -1,3 +1,11 @@
+## 2026-12-29 — Growth Levers: what they are, examples and how to find them
+
+- The review of "Growth Levers and How to Find Them" never said what a growth lever is or gave an example outside the long highlights. It now opens with a definition, the book's examples (Airbnb, PayPal, Canva, Facebook and LinkedIn, and a company that sells houses), the levers from the book's meditation app diagram, and the four steps to find your own. A dated note marks the new part.
+- The search and share description says what the page has. Two diagrams have a text description for screen readers, and one typo is fixed.
+- In "2019 in Review", the table of contents led nowhere and headings showed raw `{#...}` marks. The links now work and the marks are gone. The Indiehackers link opened GitHub Pages and now opens Indie Hackers. A test catches these marks in other posts.
+- In the Doing Content Right review, the "Search Engine Optimization" link now opens that chapter.
+- Titles, addresses, rating, opinions, book quotes and original dates are unchanged. No new editorial posts.
+
 ## 2026-12-28 — How to Read a Book: a summary, the four questions and every chapter
 
 - The review of "How to Read a Book" had long notes but no short summary, and never listed the four questions the book tells you to ask. It now opens with a summary of the four levels and the four questions, and gives the main point of each of the 21 chapters with links to the highlights. Dated notes mark the new parts.

@@ -8,7 +8,7 @@ description: "Steph is taking you on a journey from figuring out what you can wr
 cover: "./images/doing-content-right.jpg"
 dateRead: 2021-12-02
 dateCreated: 2021-12-04
-dateUpdated: 2026-10-31
+dateUpdated: 2026-12-29
 category: "Writing"
 type: book
 twitterLink: "https://twitter.com/rasulkireev/status/1469338945213419533"
@@ -55,7 +55,7 @@ As you will see in the [highlights](#highlights), the book consists of five part
 1. [Your Personal Monopoly](#chapter-1---your-personal-monopoly)
 2. [Building Your Home](#chapter-2---building-your-home)
 3. [Distribution](#chapter-3---distribution)
-4. [Search Engine Optimization](#chapter-4---channels)
+4. [Search Engine Optimization](#chapter-4---search-engine-optimization)
 5. [Monetization](#chapter-5---monetization)
 
 Steph is taking you on a journey from figuring out what you can write about all the way to earning money from it. Here are the key ideas that you will see in this book that will help you achieve your goals in writing.
