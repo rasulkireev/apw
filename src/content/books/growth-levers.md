@@ -29,7 +29,7 @@ tags:
 
 *Added December 29, 2026, based on my highlights below.*
 
-In this book, a growth lever is work that improves one of your key drivers, such as signups or retention. The key drivers in turn move your North Star Metric, the one number that tracks the value you deliver to customers and leads to revenue. Matt Lerner writes that 90% of the early growth of great startups came from 10% of what they tried. So the job is to find the few big levers, not to pull the small ones harder.
+In this book, a growth lever is work that could improve one of your key drivers, such as signups or retention. The key drivers in turn move your North Star Metric, the one number that tracks the value you deliver to customers and leads to revenue. Matt Lerner writes that 90% of the early growth of great startups came from 10% of what they tried. So the job is to find the few big levers, not to pull the small ones harder.
 
 ### Growth Lever Examples
 
