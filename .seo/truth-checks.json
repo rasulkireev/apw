@@ -276,5 +276,20 @@
       "Burkman",
       "relatinship"
     ]
+  },
+  {
+    "claim": "The Growth Levers review says what a growth lever is, gives examples from the book and explains how to find them",
+    "paths": [
+      "src/content/books/growth-levers.md"
+    ],
+    "must_match": [
+      "## What Are Growth Levers\\?",
+      "### Growth Lever Examples",
+      "### How to Find Your Growth Levers",
+      "House viewings went up by 38% and ad spend went down by 70%"
+    ],
+    "must_not_match": [
+      "Use an \"North Star"
+    ]
   }
 ]
