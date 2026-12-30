@@ -5,7 +5,7 @@
 
 <div class="reading-tracker not-prose" id="track-your-progress">
   <div data-tracker hidden>
-    <p><strong>Track your progress.</strong> Tick off each reading as you finish it. Your ticks are saved in this browser only. Titles that are already crossed out don't count toward your total.</p>
+    <p><strong>Track your progress.</strong> Tick off each reading as you finish it. Your ticks are saved in this browser only. Some titles are already crossed out on this page. Tick those too once you've read them.</p>
     <p class="reading-tracker-count" data-count aria-live="polite"></p>
     <progress data-bar value="0" max="1" aria-label="Readings done"></progress>
   </div>
@@ -25,10 +25,15 @@
 
   if (box && years.length) {
     let saved = new Set<string>();
-    try {
-      const stored = JSON.parse(localStorage.getItem(STORE) || '[]');
-      if (Array.isArray(stored)) saved = new Set(stored.filter(key => typeof key === 'string'));
-    } catch { /* Storage is blocked or damaged: start with no ticks. */ }
+    const load = () => {
+      let raw: string | null;
+      try { raw = localStorage.getItem(STORE); } catch { return; } // Blocked: keep the ticks on the page.
+      try {
+        const stored = JSON.parse(raw || '[]');
+        saved = new Set(Array.isArray(stored) ? stored.filter(key => typeof key === 'string') : []);
+      } catch { saved = new Set(); } // Damaged: start again.
+    };
+    load();
 
     const ownTitle = (item: Element) => {
       const copy = item.cloneNode(true) as Element;
@@ -78,31 +83,39 @@
       for (const year of perYear) year.count.textContent = `(${ticked(year.boxes)} of ${year.boxes.length} done)`;
     };
 
-    const save = () => {
-      // Keep keys this version of the page doesn't know, unless the reader clears everything.
-      for (const input of inputs) input.checked ? saved.add(input.value) : saved.delete(input.value);
-      try {
-        localStorage.setItem(STORE, JSON.stringify([...saved]));
-        show();
-      } catch {
-        show(' Your browser is blocking storage, so the ticks will be gone when you leave this page.');
-      }
+    const showSaved = () => {
+      for (const input of inputs) input.checked = saved.has(input.value);
     };
 
-    for (const input of inputs) input.addEventListener('change', save);
+    const save = () => {
+      let note = '';
+      try {
+        localStorage.setItem(STORE, JSON.stringify([...saved]));
+      } catch {
+        note = ' Your browser is blocking storage, so the ticks will be gone when you leave this page.';
+      }
+      showSaved();
+      show(note);
+    };
 
-    // Another tab with the plan open would otherwise overwrite these ticks with its old ones.
+    // Read the stored ticks again and change only this one, so two open tabs keep each other's ticks.
+    for (const input of inputs) input.addEventListener('change', () => {
+      const { checked, value } = input;
+      load();
+      checked ? saved.add(value) : saved.delete(value);
+      save();
+    });
+
     window.addEventListener('storage', event => {
       if (event.key !== STORE && event.key !== null) return;
-      try { saved = new Set(JSON.parse(event.newValue || '[]')); } catch { return; }
-      for (const input of inputs) input.checked = saved.has(input.value);
+      load();
+      showSaved();
       show();
     });
 
     clear.addEventListener('click', () => {
       if (!window.confirm('Clear all your ticks on this page?')) return;
       saved.clear();
-      for (const input of inputs) input.checked = false;
       save();
       print.focus();
     });
