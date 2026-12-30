@@ -1,3 +1,10 @@
+## 2026-12-30 — Great Books reading plan: tick off what you read, or take the list with you
+
+- The ten-year Great Books reading plan now has a tick box next to every reading, with a count for the whole plan and for each year. Ticks are saved in the reader's own browser and are not sent anywhere.
+- The plan can be downloaded as a spreadsheet (CSV) with the year, the reading and its free text links. It is built from the same list as the page, so the two can't drift apart.
+- "Print or save as PDF" prints only the ten lists, with the boxes, instead of the whole post.
+- Without JavaScript the lists look the same as before and the spreadsheet link still works. The list, links, text, title, address, description and original date are unchanged. No new editorial posts.
+
 ## 2026-12-29 — Growth Levers: what they are, examples and how to find them
 
 - The review of "Growth Levers and How to Find Them" never said what a growth lever is or gave an example outside the long highlights. It now opens with a definition, the book's examples (Airbnb, PayPal, Canva, Facebook and LinkedIn, and a company that sells houses), the levers from the book's meditation app diagram, and the four steps to find your own. A dated note marks the new part.
