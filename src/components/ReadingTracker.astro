@@ -1,0 +1,227 @@
+---
+// Adds a tick box to every reading in the FoldableParagraph lists on the page.
+// Without JavaScript only the spreadsheet link shows and the lists stay as they are.
+---
+
+<div class="reading-tracker not-prose" id="track-your-progress">
+  <div data-tracker hidden>
+    <p><strong>Track your progress.</strong> Tick off each reading as you finish it. Your ticks are saved in this browser only. Some titles are already crossed out on this page. Tick those too once you've read them.</p>
+    <p class="reading-tracker-count" data-count aria-live="polite"></p>
+    <progress data-bar value="0" max="1" aria-label="Readings done"></progress>
+  </div>
+  <p class="reading-tracker-actions">
+    <a href="/10-years-of-great-books.csv" download="great-books-10-year-reading-plan.csv">Download as a spreadsheet (CSV)</a>
+    <button type="button" data-print hidden>Print or save as PDF</button>
+    <button type="button" data-clear hidden>Clear my ticks</button>
+  </p>
+</div>
+
+<script>
+  import { cleanTitle, joinTitle, readingKey } from '../lib/reading-plan.mjs';
+
+  const STORE = 'great-books-plan';
+  const box = document.querySelector<HTMLElement>('.reading-tracker');
+  const years = [...document.querySelectorAll<HTMLDetailsElement>('.reading-year')];
+
+  if (box && years.length) {
+    let saved = new Set<string>();
+    const load = () => {
+      let raw: string | null;
+      try { raw = localStorage.getItem(STORE); } catch { return; } // Blocked: keep the ticks on the page.
+      try {
+        const stored = JSON.parse(raw || '[]');
+        saved = new Set(Array.isArray(stored) ? stored.filter(key => typeof key === 'string') : []);
+      } catch { saved = new Set(); } // Damaged: start again.
+    };
+    load();
+
+    const ownTitle = (item: Element) => {
+      const copy = item.cloneNode(true) as Element;
+      copy.querySelectorAll('ul, ol, a').forEach(node => node.remove());
+      // What is left of the links group is brackets and commas: "(, )".
+      return cleanTitle((copy.textContent || '').replace(/\([\s,]*\)/g, ''));
+    };
+
+    const inputs: HTMLInputElement[] = [];
+    const perYear = years.map((details, index) => {
+      const boxes: HTMLInputElement[] = [];
+      for (const item of details.querySelectorAll('.reading-year-content > ol > li')) {
+        const children = [...item.querySelectorAll('li')];
+        for (const reading of children.length ? children : [item]) {
+          const title = children.length ? joinTitle(ownTitle(item), ownTitle(reading)) : ownTitle(item);
+          const input = document.createElement('input');
+          input.type = 'checkbox';
+          input.className = 'reading-check';
+          input.value = readingKey(index + 1, title);
+          input.checked = saved.has(input.value);
+          input.setAttribute('aria-label', `Done: ${title}`);
+          // Loose lists wrap the text in a paragraph.
+          const first = reading.firstElementChild;
+          (first?.tagName === 'P' ? first : reading).prepend(input);
+          boxes.push(input);
+        }
+      }
+      const count = document.createElement('span');
+      count.className = 'reading-year-count';
+      details.querySelector('summary')?.append(' ', count);
+      inputs.push(...boxes);
+      return { boxes, count };
+    });
+
+    const count = box.querySelector<HTMLElement>('[data-count]')!;
+    const bar = box.querySelector<HTMLProgressElement>('[data-bar]')!;
+    const clear = box.querySelector<HTMLButtonElement>('[data-clear]')!;
+    const print = box.querySelector<HTMLButtonElement>('[data-print]')!;
+    const ticked = (boxes: HTMLInputElement[]) => boxes.filter(input => input.checked).length;
+
+    const show = (note = '') => {
+      const done = ticked(inputs);
+      count.textContent = `${done} of ${inputs.length} readings done.${note}`;
+      bar.max = inputs.length;
+      bar.value = done;
+      clear.hidden = done === 0;
+      for (const year of perYear) year.count.textContent = `(${ticked(year.boxes)} of ${year.boxes.length} done)`;
+    };
+
+    const showSaved = () => {
+      for (const input of inputs) input.checked = saved.has(input.value);
+    };
+
+    const save = () => {
+      let note = '';
+      try {
+        localStorage.setItem(STORE, JSON.stringify([...saved]));
+      } catch {
+        note = ' Your browser is blocking storage, so the ticks will be gone when you leave this page.';
+      }
+      showSaved();
+      show(note);
+    };
+
+    // Read the stored ticks again and change only this one, so two open tabs keep each other's ticks.
+    for (const input of inputs) input.addEventListener('change', () => {
+      const { checked, value } = input;
+      load();
+      checked ? saved.add(value) : saved.delete(value);
+      save();
+    });
+
+    window.addEventListener('storage', event => {
+      if (event.key !== STORE && event.key !== null) return;
+      load();
+      showSaved();
+      show();
+    });
+
+    clear.addEventListener('click', () => {
+      if (!window.confirm('Clear all your ticks on this page?')) return;
+      saved.clear();
+      save();
+      print.focus();
+    });
+
+    // Print only the ten lists, all open, then put the page back.
+    print.addEventListener('click', () => {
+      const closed = years.filter(details => !details.open);
+      for (const details of closed) details.open = true;
+      document.documentElement.dataset.printPlan = '';
+      window.addEventListener('afterprint', () => {
+        delete document.documentElement.dataset.printPlan;
+        for (const details of closed) details.open = false;
+      }, { once: true });
+      window.print();
+    });
+
+    box.querySelector<HTMLElement>('[data-tracker]')!.hidden = false;
+    print.hidden = false;
+    show();
+  }
+</script>
+
+<style is:global>
+  .reading-tracker {
+    margin-block: 1.5rem;
+    padding: 1rem;
+    border: 1px solid #bfdbfe;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .reading-tracker progress {
+    display: block;
+    width: 100%;
+    height: 0.75rem;
+    margin-block: 0.25rem 0.75rem;
+    appearance: none;
+    border: 0;
+    border-radius: 0.375rem;
+    overflow: hidden;
+    background: #dbeafe;
+  }
+
+  .reading-tracker progress::-webkit-progress-bar {
+    background: #dbeafe;
+  }
+
+  .reading-tracker progress::-webkit-progress-value {
+    background: #1d4ed8;
+  }
+
+  .reading-tracker progress::-moz-progress-bar {
+    background: #1d4ed8;
+  }
+
+  .reading-tracker-count {
+    margin-top: 0.5rem;
+    font-weight: 600;
+  }
+
+  .reading-tracker-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+  }
+
+  .reading-tracker-actions > * {
+    padding-block: 0.375rem;
+    color: #1d4ed8;
+    text-decoration: underline;
+  }
+
+  .reading-tracker-actions > [hidden] {
+    display: none;
+  }
+
+  .reading-check {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-right: 0.5rem;
+    vertical-align: -0.2em;
+    cursor: pointer;
+    accent-color: #1d4ed8;
+  }
+
+  .reading-year-count {
+    font-weight: 400;
+  }
+
+  @media print {
+    .reading-tracker {
+      display: none;
+    }
+
+    html[data-print-plan] .prose > :not(h3):not(.reading-year) {
+      display: none;
+    }
+
+    html[data-print-plan] .reading-year > summary {
+      display: none;
+    }
+
+    /* A printed checklist starts without the titles crossed out on the page. */
+    html[data-print-plan] .reading-year del {
+      text-decoration: none;
+    }
+  }
+</style>
