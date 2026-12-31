@@ -50,7 +50,7 @@ Feel free to check [our documentation](https://docs.astro.build) or jump into ou
 
 The shared layout loads PostHog on `rasulkireev.com` and `www.rasulkireev.com`
 only, in production builds with a configured key. Development and preview hosts
-do not send events. Existing Plausible scripts are unchanged.
+do not send events. PostHog is the only analytics script.
 
 Project: https://us.posthog.com/project/632904
 

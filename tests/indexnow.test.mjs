@@ -60,7 +60,7 @@ test('build uses final canonical URLs and tracks actual generated HTML changes',
     await writeFile(join(dir, 'hello/index.html'), '<h1>Hello</h1>');
     await writeFile(join(dir, 'sitemap-0.xml'), `<urlset><url><loc>${config.sitemapOrigin}/hello/</loc></url></urlset>`);
     const first = await buildManifest(dir, 'one');
-    assert.equal(first.version, 2);
+    assert.equal(first.version, 3);
     assert.deepEqual(Object.keys(first.pages), [url('hello/')]);
     await writeFile(join(dir, 'hello/index.html'), '<h1>Updated</h1>');
     const second = await buildManifest(dir, 'two');
@@ -78,6 +78,11 @@ test('build identifiers do not notify unchanged pages, while content and SEO cha
   for (const [from, to] of [['<h1>Review', '<h1>Updated'], ['href="/notes"', 'href="/books"'], ['Image123', 'Image456'], ['Personal notes', 'New preview'], ['{"name":"Review"}', '{"name":"Other"}']]) {
     assert.notEqual(contentFingerprint(html), contentFingerprint(html.replace(from, to)), from);
   }
+  // Adding or removing an analytics tag is not a page change; the site's own and inline scripts still are.
+  const head = html.replace('<main', '<script async defer data-domain="example.com" src="https://stats.example.com/js/index.js"></script><main');
+  assert.equal(contentFingerprint(html), contentFingerprint(head));
+  assert.notEqual(contentFingerprint(html), contentFingerprint(html.replace('<main', '<script src="/own.js"></script><main')));
+  assert.notEqual(contentFingerprint(html), contentFingerprint(html.replace('<main', '<script src="https://stats.example.com/a.js">run()</script><main')));
   const inline = '<script>const example = "<link href=\"/_astro/a.Abcd1234.css\">";</script>';
   assert.notEqual(contentFingerprint(inline), contentFingerprint(inline.replace('Abcd1234', 'NewHash1')));
   const meta = '<meta name="description" content="Example data-astro-cid-abcdefgh">';
@@ -96,7 +101,7 @@ test('pre-rollout migration reconstructs only verified legacy HTML and preserves
     await writeFile(previousPath, JSON.stringify(legacy));
     await prepareBaseline({ previousPath, fetchFn });
     const upgraded = JSON.parse(await readFile(previousPath));
-    assert.equal(upgraded.version, 2);
+    assert.equal(upgraded.version, 3);
     assert.equal(upgraded.pages[url('same')], contentFingerprint(html));
     assert.equal(upgraded.rawPages[url('same')], raw);
     await prepareBaseline({ previousPath, fetchFn: () => { throw new Error('Already upgraded; no network expected'); } });
@@ -107,6 +112,33 @@ test('pre-rollout migration reconstructs only verified legacy HTML and preserves
       await assert.rejects(prepareBaseline({ previousPath, fetchFn }), /differs|not the live baseline/);
       assert.deepEqual(JSON.parse(await readFile(previousPath)), legacy);
     }
+  } finally { await rm(dir, { recursive: true, force: true }); }
+});
+
+test('version 2 state is upgraded from live HTML, so removing an analytics tag submits nothing', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'indexnow-v3-'));
+  try {
+    const previousPath = join(dir, 'state.json');
+    const before = '<head><script defer src="https://stats.example.com/a.js"></script></head><h1>Same</h1>';
+    const after = before.replace(/<script.*<\/script>/, '');
+    const raw = text => createHash('sha256').update(text).digest('hex');
+    const v2 = { version: 2, revision: 'abc', pages: { [url('same')]: hash }, rawPages: { [url('same')]: raw(before) } };
+    const current = { version: 3, revision: 'new', pages: { [url('same')]: contentFingerprint(after) }, rawPages: { [url('same')]: raw(after) } };
+    // Without the verified upgrade the deploy must stop instead of guessing.
+    assert.throws(() => changedUrls(v2, current), /reconcile before migration/);
+    let body = before;
+    const fetchFn = async target => target.includes('manifest') ? Response.json(v2) : new Response(body);
+    await writeFile(previousPath, JSON.stringify(v2));
+    await prepareBaseline({ previousPath, fetchFn });
+    const upgraded = JSON.parse(await readFile(previousPath));
+    assert.equal(upgraded.version, 3);
+    assert.deepEqual(upgraded.rawPages, v2.rawPages);
+    assert.deepEqual(changedUrls(upgraded, current), []);
+    assert.throws(() => changedUrls(current, v2), /downgrade/);
+    await writeFile(previousPath, JSON.stringify(v2));
+    body = after;
+    await assert.rejects(prepareBaseline({ previousPath, fetchFn }), /differs from cached hash/);
+    assert.deepEqual(JSON.parse(await readFile(previousPath)), v2);
   } finally { await rm(dir, { recursive: true, force: true }); }
 });
 

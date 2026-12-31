@@ -1,3 +1,9 @@
+## 2026-12-31 — Two dead analytics scripts removed from every page
+
+- Every page asked for two old Plausible analytics scripts that no longer exist: one address is gone and the other has a broken certificate. Both requests failed on every visit. They are removed; PostHog stays and is the only analytics script.
+- Search engines are told about a page through IndexNow when its HTML changes. Analytics tags no longer count as a change, so this edit does not resubmit all 485 pages. The saved page list is upgraded once, before the deploy, from live pages that match it exactly.
+- What readers see is unchanged. No new editorial posts.
+
 ## 2026-12-31 — Mochi waffles: cups as well as grams, and what differs from the original
 
 - The mochi waffle recipe listed the main ingredients only in grams. Flour, milk and sugar now have cup or tablespoon amounts too. The quantities are the same.
