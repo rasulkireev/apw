@@ -9,7 +9,7 @@ const statePath = '.indexnow-state/manifest.json';
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 export function validateManifest(manifest) {
-  if (![1, 2].includes(manifest?.version) || typeof manifest.revision !== 'string' ||
+  if (![1, 2, 3].includes(manifest?.version) || typeof manifest.revision !== 'string' ||
       !manifest.pages || typeof manifest.pages !== 'object' || Array.isArray(manifest.pages)) {
     throw new Error('Invalid IndexNow manifest');
   }
@@ -20,8 +20,8 @@ export function validateManifest(manifest) {
       throw new Error(`Invalid IndexNow page: ${url}`);
     }
   }
-  if (manifest.version === 2) {
-    // Keep raw hashes for a lossless, one-time upgrade from the legacy cache.
+  if (manifest.version > 1) {
+    // Keep raw hashes for a lossless, one-time upgrade when the fingerprint changes.
     validateManifest({ version: 1, revision: manifest.revision, pages: manifest.rawPages });
     if (JSON.stringify(Object.keys(manifest.pages).sort()) !==
         JSON.stringify(Object.keys(manifest.rawPages).sort())) {
@@ -31,14 +31,18 @@ export function validateManifest(manifest) {
   return manifest;
 }
 
+// Version 1 stored only raw hashes; later versions keep them next to the fingerprints.
+const rawHashes = manifest => manifest.version === 1 ? manifest.pages : manifest.rawPages;
+
 export function changedUrls(previous, current) {
   validateManifest(previous);
   validateManifest(current);
   if (previous.version !== current.version) {
-    if (previous.version !== 1 || current.version !== 2) throw new Error('IndexNow manifest downgrade refused');
+    if (previous.version > current.version) throw new Error('IndexNow manifest downgrade refused');
+    const previousRaw = rawHashes(previous);
     // Never compare unlike hash algorithms or silently forget a pending edit.
     for (const url of Object.keys(previous.pages)) {
-      if (url in current.pages && previous.pages[url] !== current.rawPages[url]) {
+      if (url in current.pages && previousRaw[url] !== current.rawPages[url]) {
         throw new Error('Legacy IndexNow baseline differs from live HTML; reconcile before migration');
       }
     }
@@ -50,10 +54,12 @@ export function changedUrls(previous, current) {
 }
 
 export function contentFingerprint(html) {
-  // Ignore only Astro-generated build identifiers in tags. Keep body text,
-  // metadata, JSON-LD, public links, images and inline scripts byte-sensitive.
+  // Ignore Astro-generated build identifiers in tags, and empty script tags that
+  // load a file from another site (analytics). Keep body text, metadata, JSON-LD,
+  // public links, images and inline scripts byte-sensitive.
   const stable = html.replace(/<script\b[^>]*>[\s\S]*?<\/script\s*>|<!--[\s\S]*?-->|<[^>]+>/gi, token => {
     if (token.startsWith('<!--')) return token;
+    if (/^<script\b[^>]*\ssrc=["']https?:\/\/[^>]*>\s*<\/script\s*>$/i.test(token)) return '';
     const end = token.indexOf('>') + 1;
     let tag = token.slice(0, end);
     const island = /^<astro-island\b/i.test(tag);
@@ -77,7 +83,7 @@ export async function prepareBaseline({ fetchFn = fetch, previousPath = statePat
   let previous;
   try { previous = validateManifest(JSON.parse(await readFile(previousPath, 'utf8'))); }
   catch (error) { if (error.code === 'ENOENT') return; throw error; }
-  if (previous.version === 2) return;
+  if (previous.version === 3) return;
   // Run BEFORE deployment. Reconstruct the old fingerprint only from HTML
   // proven to match the exact cached legacy baseline, never from the new site.
   const signal = AbortSignal.timeout(180000);
@@ -87,24 +93,24 @@ export async function prepareBaseline({ fetchFn = fetch, previousPath = statePat
     return response;
   };
   const live = validateManifest(await (await get(`${config.origin}${manifestPath}`)).json());
-  if (live.version !== 1 || live.revision !== previous.revision ||
+  if (live.version !== previous.version || live.revision !== previous.revision ||
       Object.keys(live.pages).length !== Object.keys(previous.pages).length ||
       Object.keys(previous.pages).some(url => live.pages[url] !== previous.pages[url])) {
     throw new Error('Legacy cache is not the live baseline; reconcile before migration');
   }
-  const pages = {}, urls = Object.keys(previous.pages);
+  const pages = {}, urls = Object.keys(previous.pages), rawPages = rawHashes(previous);
   let next = 0;
   await Promise.all(Array.from({ length: Math.min(4, urls.length) }, async () => {
     while (next < urls.length) {
       const url = urls[next++];
       const html = await (await get(url)).text();
-      if (createHash('sha256').update(html).digest('hex') !== previous.pages[url]) {
+      if (createHash('sha256').update(html).digest('hex') !== rawPages[url]) {
         throw new Error('Legacy live HTML differs from cached hash; state not advanced');
       }
       pages[url] = contentFingerprint(html);
     }
   }));
-  const upgraded = validateManifest({ version: 2, revision: previous.revision, pages, rawPages: previous.pages });
+  const upgraded = validateManifest({ version: 3, revision: previous.revision, pages, rawPages });
   await writeFile(previousPath, JSON.stringify(upgraded));
   console.log(`IndexNow baseline upgraded: ${urls.length} verified live pages, no submissions`);
 }
@@ -130,7 +136,7 @@ export async function buildManifest(dist = 'dist/client', revision = process.env
     }
   }
   if (!Object.keys(pages).length) throw new Error('Empty sitemap');
-  const manifest = validateManifest({ version: 2, revision, pages, rawPages });
+  const manifest = validateManifest({ version: 3, revision, pages, rawPages });
   await writeFile(join(dist, manifestPath.slice(1)), JSON.stringify(manifest));
   console.log(`IndexNow manifest: ${Object.keys(pages).length} pages`);
   return manifest;
