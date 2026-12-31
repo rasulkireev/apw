@@ -61,6 +61,12 @@
     "must_not_match": ["baking soda"]
   },
   {
+    "claim": "Mochi Waffles keeps the author's quantities and quotes the original recipe's conflicting sugar amounts as published",
+    "paths": ["src/content/recipes/mochi-waffles.md"],
+    "must_match": ["225g \\(1½ cups\\) mochiko flour", "180 grams \\(¾ cup\\) of milk", "30g \\(about 2½ tablespoons\\) sugar", "\"¾ cup \\(70g\\)\"", "about 150g, not 70g"],
+    "must_not_match": []
+  },
+  {
     "claim": "Existing Pocket workflows are historical after the verified service and API shutdown",
     "paths": ["src/content/articles/save-emails-to-pocket.md", "src/content/articles/pocket-workflow.md"],
     "must_match": ["Historical workflow", "July 8, 2025", "November 12, 2025", "https://support\\.mozilla\\.org/en-US/kb/future-of-pocket"],
