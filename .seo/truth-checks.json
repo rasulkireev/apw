@@ -63,7 +63,7 @@
   {
     "claim": "Mochi Waffles keeps the author's quantities and quotes the original recipe's conflicting sugar amounts as published",
     "paths": ["src/content/recipes/mochi-waffles.md"],
-    "must_match": ["225g \\(1½ cups\\) mochiko flour", "180 grams \\(¾ cup\\) of milk", "30g \\(about 2½ tablespoons\\) sugar", "\"¾ cup \\(70g\\)\"", "about 150g, not 70g"],
+    "must_match": ["225g \\(about 1½ cups\\) mochiko flour", "180 grams \\(¾ cup\\) of milk", "30g \\(about 2½ tablespoons\\) sugar", "\"¾ cup \\(70g\\)\"", "about 150g, not 70g"],
     "must_not_match": []
   },
   {

@@ -2,7 +2,7 @@
 
 - The mochi waffle recipe listed the main ingredients only in grams. Flour, milk and sugar now have cup or tablespoon amounts too. The quantities are the same.
 - A new part compares the ingredients with Joshua Weissman's original and gives its waffle iron tips. It also warns that the original's sugar amount, "¾ cup (70g)", contradicts itself: ¾ cup of sugar is about 150g. A dated note marks the new part.
-- Ingredients and Steps are real headings now, so the table of contents is no longer empty. The link goes straight to the original recipe's current address, two typos are fixed, and the search description says how much sugar is saved.
+- Ingredients and Steps are real headings now, so the table of contents is no longer empty. The link goes straight to the original recipe's current address, two typos are fixed, and the search description says what the page has.
 - Title, address, story, steps and original date are unchanged. No new editorial posts.
 
 ## 2026-12-30 — Great Books reading plan: tick off what you read, or take the list with you

@@ -1,7 +1,7 @@
 ---
 title: "Mochi Waffles"
 slug: "mochi-waffles"
-description: "Joshua Weissman's mochi waffles with less sugar: 30g instead of 70g. Amounts in grams and cups, and how to get them chewy or crisp on the outside."
+description: "Mochi waffles adapted from Joshua Weissman's recipe, with only 30g sugar. Amounts in grams and cups, what I changed, and how to get them chewy or crisp."
 dateCreated: 2023-11-11
 dateUpdated: 2026-12-31
 category: Breakfast
@@ -15,7 +15,7 @@ My Wife's Favorite Breakfast. 99% the credit goes to [Joshua Weissman](https://w
 
 ## Ingredients
 
-- 225g (1½ cups) mochiko flour, also sold as sweet or glutinous rice flour
+- 225g (about 1½ cups) mochiko flour, also sold as sweet or glutinous rice flour
 - 1.5 teaspoons baking powder
 - 180 grams (¾ cup) of milk
 - 1 egg
@@ -48,7 +48,7 @@ My Wife's Favorite Breakfast. 99% the credit goes to [Joshua Weissman](https://w
 | Salt | a pinch | ½ teaspoon (4g) |
 | Melted unsalted butter | 28g | 28g |
 
-If you make the original, weigh the sugar. Its two sugar amounts don't match: ¾ cup of granulated sugar is about 150g, not 70g.
+If you make the original, weigh the sugar. Its two sugar amounts don't match: ¾ cup of granulated sugar is about 150g, not 70g. Weigh the flour too if you can. The 1½ cups come from the original, but a cup of mochiko can weigh more or less depending on the brand and how you fill the cup.
 
 The original also mixes in a different order: egg, milk and butter first, then salt, baking powder and sugar, and the flour last. For the waffle iron it says to:
 
