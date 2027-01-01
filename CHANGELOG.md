@@ -1,7 +1,7 @@
 ## 2027-01-01 — The Algebra of Wealth: the formula, your number and where to start
 
 - The review of "The Algebra of Wealth" showed the book's formula only as an image with no text description, so search engines and screen readers could not read it. It now opens with the formula, what each of the four parts means, the book's rough way to work out how much money is enough, and its first steps. A dated note marks the new part, and the facts were checked against the book.
-- A dated note corrects one chart: taking money out of a Roth plan early can cost extra tax on what it earned. Both charts have a text description.
+- A dated note corrects the book's retirement plan chart, using the US tax office's own pages: early withdrawals from Roth plans are not always free of tax, and people born in 1960 or later must start withdrawals from traditional plans at 75, not 73. Both charts have a text description.
 - The search and share description says what the page has, and nine typos are fixed.
 - Title, address, rating, opinions, book quotes and original date are unchanged. No new editorial posts.
 

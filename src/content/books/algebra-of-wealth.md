@@ -67,7 +67,7 @@ These come from the reviews at the end of each chapter:
 - Save something every month, even a few dollars.
 - If your employer matches your 401(k) contributions, get the full match before you spend or invest anywhere else.
 - Set small savings goals with a date. "$5,000 by October 1" helps you decide things today, "a million by 30" doesn't.
-- Invest mainly in low-cost, diversified funds, and don't day trade. To learn how markets work, he suggests picking your own investments with 20% of the first $10,000 you save.
+- Invest mainly in low-cost, diversified funds, and don't day trade. Only after you have an emergency cushion and make full use of your retirement plans, he suggests picking your own investments with 20% of the next $10,000 you save, to learn how markets work.
 - Buy a home when it fits your stage of life, not just because it is an investment.
 
 Galloway wrote this for people whose finances are already in order. If bill collectors are after you, he says to start with Suze Orman instead. The tax and retirement parts are about the US, and this is a summary of the book, not financial advice.
@@ -340,10 +340,14 @@ Diversification is our take on the traditional personal finance questions, a roa
 #### INVESTING’S FINAL BOSS: THE TAXMAN
 
 
-- ![Chart of four US retirement plans. Traditional 401(k) and traditional IRA: tax break now, penalty for withdrawals before age 59.5, mandatory withdrawals at age 73. Roth 401(k) and Roth IRA: tax break later, no penalty for withdrawals before age 59.5, no mandatory withdrawals. The 401(k) plans come from an employer and have a high contribution limit. The IRAs you open yourself and have a low contribution limit.](https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/171654596/WW3MMIxvckDcnF92gKxJUduiNmx7OkZYXZpV1yb5SS8-id33-00031.jpg)
+- ![The book's chart of four US retirement plans, which is simplified; see the correction below. Traditional 401(k) and traditional IRA: tax break now, penalty for withdrawals before age 59.5, mandatory withdrawals at age 73. Roth 401(k) and Roth IRA: tax break later, no penalty for withdrawals before age 59.5, no mandatory withdrawals. The 401(k) plans come from an employer and have a high contribution limit. The IRAs you open yourself and have a low contribution limit.](https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/171654596/WW3MMIxvckDcnF92gKxJUduiNmx7OkZYXZpV1yb5SS8-id33-00031.jpg)
 **Note:** Roth, no penalty for early withdrawal
 
-*Added January 1, 2027:* the chart leaves something out. The book's text says you can take out the money you put into a Roth plan at any time, but not what it earned. The [IRS](https://www.irs.gov/taxtopics/tc557) can charge an extra 10% tax on earnings taken out early.
+*Correction added January 1, 2027.* The chart is too simple in three ways:
+
+- **Roth IRA:** you can take out the money you put in at any time, but what it earned can be taxed, with an [extra 10%](https://www.irs.gov/taxtopics/tc557) if you take it out early.
+- **Roth 401(k):** you can take money out only when the plan allows it, and an early withdrawal [usually includes some of the earnings](https://www.irs.gov/retirement-plans/ten-differences-between-a-roth-ira-and-a-designated-roth-account), which can be taxed.
+- **Traditional plans:** mandatory withdrawals start at 75, not 73, if you were born [in 1960 or later](https://www.irs.gov/irb/2024-33_IRB).
 
 
 - Between retirement plans and other vehicles, you need to be thinking about your income as something you can slide around in time—take it when your marginal tax rates are low, defer it when they are high. In your peak earning years, deferral is usually your objective, but the right answer for you in any given year may change. The objective is to minimize your taxes over your lifetime, not in any specific year. That said, taxes you pay early in your career are more expensive than those you pay later because of the opportunity cost associated with not investing that money.
