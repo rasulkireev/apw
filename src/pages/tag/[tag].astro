@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
+import { newestFirst } from '../../lib/content-order.mjs';
 import { Image } from 'astro:assets';
 
 // This function is required for dynamic routes in static site generation
@@ -46,7 +47,7 @@ const allPrompts = await getCollection('prompts');
 function filterContentByTag(collection, tagName) {
   return collection.filter(item =>
     item.data.tags && item.data.tags.includes(tagName)
-  );
+  ).sort(newestFirst('dateUpdated', 'dateCreated'));
 }
 
 // Get content with the current tag

@@ -15,7 +15,7 @@ const entries = collections.flatMap(collection => collection.entries.map(entry =
   date: new Date(entry.data.dateCreated).toISOString(),
   key: collection.key,
   label: collection.label,
-}))).sort((a, b) => b.date.localeCompare(a.date));
+}))).sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title, 'en') || a.href.localeCompare(b.href, 'en'));
 const currentYear = new Date().getUTCFullYear();
 const firstYear = entries.length ? Math.min(...entries.map(entry => new Date(entry.date).getUTCFullYear())) : currentYear;
 const lastYear = Math.max(currentYear, ...entries.map(entry => new Date(entry.date).getUTCFullYear()));

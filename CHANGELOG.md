@@ -5,6 +5,13 @@
 - The search and share description says what the page has, and nine typos are fixed.
 - Title, address, rating, opinions, book quotes and original date are unchanged. No new editorial posts.
 
+## 2027-01-01 — Lists keep the same order on every build, and the RSS feeds are newest first
+
+- Posts with the same date changed places each time the site was built. Search engines were then told that list and tag pages had changed when nothing had. Ties now go by title, so unchanged pages stay the same.
+- The RSS feed and the Django RSS feed listed posts in no particular order. They now start with the newest. Post links and identifiers are the same, so feed readers should not show old posts as new.
+- Posts on tag pages are newest first, and the tags page is sent in the A to Z order it already showed.
+- No post content changed. No new editorial posts.
+
 ## 2026-12-31 — Two dead analytics scripts removed from every page
 
 - Every page asked for two old Plausible analytics scripts that no longer exist: one address is gone and the other has a broken certificate. Both requests failed on every visit. They are removed; PostHog stays and is the only analytics script.
@@ -347,7 +354,6 @@
 ## 2026-10-08 — Newsletter cutover verification
 
 - Record live signup/delivery/unsubscribe and offsite recovery verification; document the revoked legacy Windmill token and safe rollback limitations.
-
 
 ## 2026-10-08 — Native newsletter signup
 

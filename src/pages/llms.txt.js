@@ -1,4 +1,5 @@
 import { getCollection } from 'astro:content';
+import { newestFirst } from '../lib/content-order.mjs';
 import fs from 'fs';
 import path from 'path';
 import { localEntryUrl } from '../utils/discovery-urls.mjs';
@@ -218,11 +219,7 @@ export async function GET(context) {
   textContent += `## Content Collections\n\n`;
 
   // Sort entries by date (newest first)
-  const sortedEntries = allContentEntries.sort((a, b) => {
-    const dateA = a.data.dateUpdated || a.data.dateCreated || new Date(0);
-    const dateB = b.data.dateUpdated || b.data.dateCreated || new Date(0);
-    return dateB.valueOf() - dateA.valueOf();
-  });
+  const sortedEntries = allContentEntries.sort(newestFirst('dateUpdated', 'dateCreated'));
 
   // Process each content entry
   for (const entry of sortedEntries) {

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
+import { newestFirst } from '../lib/content-order.mjs';
 import { Image } from 'astro:assets';
 
 const pageTitle = "AI Prompts Collection by Rasul Kireev";
@@ -10,7 +11,7 @@ const pageKeywords = "AI prompts, ChatGPT prompts, Claude prompts, prompt engine
 const allPrompts = await getCollection('prompts');
 
 // Sort articles by date
-allPrompts.sort((a, b) => b.data.dateUpdated.valueOf() - a.data.dateUpdated.valueOf());
+allPrompts.sort(newestFirst('dateUpdated'));
 
 // Get unique tags from all articles
 const allTags = [...new Set(allPrompts.flatMap(prompt => prompt.data.tags || []))].sort();

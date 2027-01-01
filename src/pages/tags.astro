@@ -27,7 +27,9 @@ function extractAllTagsWithCounts(content) {
   }
 
   return Array.from(tagMap.entries())
-    .map(([tag, count]) => ({ tag, count }));
+    .map(([tag, count]) => ({ tag, count }))
+    // Same order as the A-Z button, which is the default view.
+    .sort((a, b) => a.tag.localeCompare(b.tag, 'en') || (a.tag < b.tag ? -1 : 1));
 }
 
 // Get all tags with their counts
@@ -91,7 +93,7 @@ const allTags = extractAllTagsWithCounts(allContent);
     // Function to sort tags alphabetically
     function sortAlphabetically() {
       tagElements.sort((a, b) => {
-        return a.getAttribute('data-tag').localeCompare(b.getAttribute('data-tag'));
+        return a.getAttribute('data-tag').localeCompare(b.getAttribute('data-tag'), 'en');
       });
 
       // Update active button state

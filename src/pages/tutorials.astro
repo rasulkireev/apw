@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
+import { newestFirst } from '../lib/content-order.mjs';
 import { Image } from 'astro:assets';
 
 const pageTitle = "Programming Tutorials by Rasul Kireev";
@@ -10,7 +11,7 @@ const pageKeywords = "programming tutorials, Django tutorials, Python tutorials,
 const allTutorials = await getCollection('tutorials');
 
 // Sort tutorials by date
-allTutorials.sort((a, b) => b.data.dateUpdated.valueOf() - a.data.dateUpdated.valueOf());
+allTutorials.sort(newestFirst('dateUpdated'));
 
 // Get unique tags from all tutorials
 const allTags = [...new Set(allTutorials.flatMap(tutorial => tutorial.data.tags || []))].sort();
