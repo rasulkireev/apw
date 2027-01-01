@@ -1,6 +1,7 @@
 import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
 import { feedItem } from '../utils/discovery-urls.mjs';
+import { newestFirst } from '../lib/content-order.mjs';
 
 
 export async function GET(context) {
@@ -12,7 +13,7 @@ export async function GET(context) {
     ...articleEntries,
     ...bookEntries,
     ...tutorialEntries
-  ];
+  ].sort(newestFirst('dateCreated'));
 
   return rss({
     title: "Rasul's Blog",
