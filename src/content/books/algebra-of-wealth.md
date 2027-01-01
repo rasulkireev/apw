@@ -4,11 +4,11 @@ subtitle: A Simple Formula for Financial Security
 author: Scott Galloway
 rating: 8
 slug: algebra-of-wealth
-description: Great guide to building financial security in our modern, tech-driven world. Cuts through the bullshit and just speaks plain facts.
+description: "The Algebra of Wealth formula explained: Wealth = Focus + (Stoicism × Time × Diversification). My summary, review and highlights of Scott Galloway's book."
 cover: "./images/algebra-of-wealth.jpg"
 dateRead: 2024-06-26
 dateCreated: 2024-06-26
-dateUpdated: 2026-12-18
+dateUpdated: 2027-01-01
 category: "Life"
 type: book
 hasSummaries: true
@@ -32,12 +32,52 @@ tags:
 
 ---
 
+## What Is the Algebra of Wealth?
+
+*Added January 1, 2027, based on the book.*
+
+It is Scott Galloway's formula for economic security:
+
+**Wealth = Focus + (Stoicism × Time × Diversification)**
+
+The book doesn't ask you to put numbers into it. Each part is a chapter:
+
+- **[Focus](#2-focus)** brings in the money. Get great at something you are good at, in a market that is growing. Galloway calls income the necessary first step, but says it won't make you wealthy on its own.
+- **[Stoicism](#1-stoicism)** is how you keep it: save, build a strong character, and have good people around you.
+- **[Time](#3-time)** makes it grow. Compound interest needs years, so start early. Inflation compounds too, against you.
+- **[Diversification](#4-diversification)** protects it. Spread your money so the returns are steady. The book's basic plan is about six low-cost, diversified funds (ETFs), mostly in US stocks, that you keep adding to.
+
+### How Much Money Is Enough?
+
+For Galloway, you are wealthy when your passive income is higher than what you spend. This is his rough way to find your number:
+
+1. Add up what you expect to spend in a year.
+2. Add 20% for taxes, or 30% in a high-tax state like California or New York.
+3. Multiply the result by 25.
+
+So if you need $80,000 a year, taxes included, your number is $2 million. The 25 assumes that your investments earn 4% a year on top of inflation. That is $2 million in today's money. If you plan to get there in 25 years, he says inflation pushes it closer to $5 million.
+
+He calls this a rough sketch and a useful target, not a plan. As your finances get more complex, he suggests a financial planner who is legally required to put your interests first.
+
+### Where to Start
+
+These come from the reviews at the end of each chapter:
+
+- Track what you actually spend. If you track only one number, make it this one.
+- Save something every month, even a few dollars.
+- If your employer matches your 401(k) contributions, get the full match before you spend or invest anywhere else.
+- Set small savings goals with a date. "$5,000 by October 1" helps you decide things today, "a million by 30" doesn't.
+- Invest mainly in low-cost, diversified funds, and don't day trade. Only after you have an emergency cushion and make full use of your retirement plans, he suggests picking your own investments with 20% of the next $10,000 you save, to learn how markets work.
+- Buy a home when it fits your stage of life, not just because it is an investment.
+
+Galloway wrote this for people whose finances are already in order. If bill collectors are after you, he says to start with Suze Orman instead. The tax and retirement parts are about the US, and this is a summary of the book, not financial advice.
+
 ## Summary
 
 The Algebra of Wealth has four main components: [Stoicism](https://durmonski.com/book-summaries/the-little-book-of-stoicism/), [Focus](https://signalvnoise.com/svn3/how-do-you-focus/), [Time](https://m.signalvnoise.com/compounding-time/), and [Diversification](https://ofdollarsanddata.com/its-not-about-the-money/).
 
 - Stoicism:
-    - Living an [intenational life](https://en.wikipedia.org/wiki/Intentional_living) is one of the greatest things you can do. Don't just go with the flow, actually plan out your life. Have [goals](https://www.joelonsoftware.com/2009/01/08/goals/).
+    - Living an [intentional life](https://en.wikipedia.org/wiki/Intentional_living) is one of the greatest things you can do. Don't just go with the flow, actually plan out your life. Have [goals](https://www.joelonsoftware.com/2009/01/08/goals/).
     - [Saving money](https://durmonski.com/life-advice/art-of-saving-money/), [developing strong character](https://www.nateliason.com/blog/focus-mental-operating-system-not-apps), and connecting with community will do wonders for your [happiness](https://tetw.org/Happiness).
     - Virtues to focus on and grow: courage, [wisdom](https://www.nateliason.com/notes/lessons-seeking-wisdom-peter-bevelin), justice, and [temperance](https://www.nateliason.com/notes/autobiography-benjamin-franklin).
 
@@ -47,19 +87,19 @@ The Algebra of Wealth has four main components: [Stoicism](https://durmonski.com
     - Find something you're good at and become great at it.
 
 - Time:
-    - This is you most important asset in your life. Use it well.
-    - This doesn't only apply to what [you do](https://matt-rickard.com/showing-up-everyday), but what your money does too. [Compund interest](https://ofdollarsanddata.com/wanna-get-rich-think-fractally/) is one of the strongest forces.
-    - Improve you [time management skills](https://m.signalvnoise.com/manufacturing-quality-time/). That might mean a "[digital detox](https://durmonski.com/life-advice/why-i-quit-social-media/)" or just [intentional media consumption](https://durmonski.com/life-advice/benefits-of-staying-off-social-media/).
+    - This is the most important asset in your life. Use it well.
+    - This doesn't only apply to what [you do](https://matt-rickard.com/showing-up-everyday), but what your money does too. [Compound interest](https://ofdollarsanddata.com/wanna-get-rich-think-fractally/) is one of the strongest forces.
+    - Improve your [time management skills](https://m.signalvnoise.com/manufacturing-quality-time/). That might mean a "[digital detox](https://durmonski.com/life-advice/why-i-quit-social-media/)" or just [intentional media consumption](https://durmonski.com/life-advice/benefits-of-staying-off-social-media/).
 
 - Diversification:
-    - This part is very hard to properly summarize. There is just so much details and nuance that Scott goes into.
+    - This part is very hard to properly summarize. There are just so many details and so much nuance that Scott goes into.
     - He goes into a lot of detail on different asset classes and financial and economic principles that will help you make choices regarding your finances and goals.
 
 Key Advice:
 - Economic security is more about what you keep than what you earn.
 - Success often comes from persistence and the ability to move through failure.
 - Building a strong community and [network](https://vadimkravcenko.com/shorts/networking-introvert-cto/) is crucial for success.
-- Consider market dynamics when choosing a career path. Since we covered no "following your passion" it makes a lot of sense to choose you calling based on the market interest. For example, with the advancements in AI it might make sense to learn about that from the prism of your talents.
+- Consider market dynamics when choosing a career path. Since we covered not "following your passion" it makes a lot of sense to choose your calling based on the market interest. For example, with the advancements in AI it might make sense to learn about that from the prism of your talents.
 - Invest in real estate when it aligns with your life stage. Buying a house is probably going to be the largest purchase in your life. It can be a great asset, but might not be the best investment if you are early in your career.
 - Convert income into capital and diversify investments. The difference being that income is something you earn and spend, while capital is something that works for you.
 - Be aware of and strategically plan for taxes.
@@ -70,7 +110,7 @@ Key Advice:
 
 I loved this book.
 
-It cuts through the bullshit and just states plain facts. [Scott Galloway](https://profgmedia.com/) is master communicator.
+It cuts through the bullshit and just states plain facts. [Scott Galloway](https://profgmedia.com/) is a master communicator.
 
 There is no groundbreaking information here, just useful things for your life that you might have not considered or forgot about.
 
@@ -80,7 +120,7 @@ There is no groundbreaking information here, just useful things for your life th
 - My first piece of advice is you should assume you are not Jay-Z, Ronald Read, or Warren Buffett. Each was an outlier, not just in talent but in good fortune. Less romanticized, but more common, are the frugal janitors and prudent investors whose early trajectory was more consistent than explosive. Outliers make for great inspiration . . . but lousy role models.
 
 
-- ![](https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/171654596/P4eqH3RcmjOyZAGEs9HJ1qAaOUXjdVy_xGVzEUxRbYY-id19-00017.jpg)
+- ![Wealth = Focus + (Stoicism × Time × Diversification)](https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/171654596/P4eqH3RcmjOyZAGEs9HJ1qAaOUXjdVy_xGVzEUxRbYY-id19-00017.jpg)
 
 
 - This is the first lesson in this book: economic security isn’t a function of what you earn but what you keep and knowing how much is enough for you. As the great philosopher Sheryl Crow once said, happiness isn’t “having what you want, it’s wanting what you’ve got.” It’s not about getting more . . . but ascertaining what you need and applying the right strategy to get you there, so you can focus on other things.
@@ -300,8 +340,14 @@ Diversification is our take on the traditional personal finance questions, a roa
 #### INVESTING’S FINAL BOSS: THE TAXMAN
 
 
-- ![](https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/171654596/WW3MMIxvckDcnF92gKxJUduiNmx7OkZYXZpV1yb5SS8-id33-00031.jpg)
-**Note:** Tooth, no penalty for early withdrawal
+- ![The book's chart of four US retirement plans, which is simplified; see the correction below. Traditional 401(k) and traditional IRA: tax break now, penalty for withdrawals before age 59.5, mandatory withdrawals at age 73. Roth 401(k) and Roth IRA: tax break later, no penalty for withdrawals before age 59.5, no mandatory withdrawals. The 401(k) plans come from an employer and have a high contribution limit. The IRAs you open yourself and have a low contribution limit.](https://readwise-assets.s3.amazonaws.com/media/reader/parsed_document_assets/171654596/WW3MMIxvckDcnF92gKxJUduiNmx7OkZYXZpV1yb5SS8-id33-00031.jpg)
+**Note:** Roth, no penalty for early withdrawal
+
+*Correction added January 1, 2027.* The chart is too simple in three ways:
+
+- **Roth IRA:** you can take out the money you put in at any time, but what it earned can be taxed, with an [extra 10%](https://www.irs.gov/taxtopics/tc557) if you take it out early.
+- **Roth 401(k):** you can take money out only when the plan allows it, and an early withdrawal [usually includes some of the earnings](https://www.irs.gov/retirement-plans/ten-differences-between-a-roth-ira-and-a-designated-roth-account), which can be taxed.
+- **Traditional plans:** mandatory withdrawals start at 75, not 73, if you were born [in 1960 or later](https://www.irs.gov/irb/2024-33_IRB).
 
 
 - Between retirement plans and other vehicles, you need to be thinking about your income as something you can slide around in time—take it when your marginal tax rates are low, defer it when they are high. In your peak earning years, deferral is usually your objective, but the right answer for you in any given year may change. The objective is to minimize your taxes over your lifetime, not in any specific year. That said, taxes you pay early in your career are more expensive than those you pay later because of the opportunity cost associated with not investing that money.
