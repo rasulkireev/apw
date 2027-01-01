@@ -93,7 +93,7 @@ const allTags = extractAllTagsWithCounts(allContent);
     // Function to sort tags alphabetically
     function sortAlphabetically() {
       tagElements.sort((a, b) => {
-        return a.getAttribute('data-tag').localeCompare(b.getAttribute('data-tag'));
+        return a.getAttribute('data-tag').localeCompare(b.getAttribute('data-tag'), 'en');
       });
 
       // Update active button state
