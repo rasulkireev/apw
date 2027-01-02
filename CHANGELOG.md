@@ -1,3 +1,9 @@
+## 2027-01-02 — Oh Crap! I Have a Toddler: what each chapter says, and what to do instead of a time-out
+
+- The review of "Oh Crap! I Have a Toddler" had quotes from all 19 chapters but never said in plain words what the book is about or what each chapter advises. It now has a short answer, one or two sentences per chapter, and the book's ten alternatives to time-outs. A dated note marks the new part, and the facts were checked against the book.
+- It also says that the American Academy of Pediatrics still suggests time-outs, with a link, and tells parents to ask a doctor before cutting foods out.
+- Title, address, rating, search description, opinions, book quotes and original date are unchanged. No new editorial posts.
+
 ## 2027-01-01 — The Algebra of Wealth: the formula, your number and where to start
 
 - The review of "The Algebra of Wealth" showed the book's formula only as an image with no text description, so search engines and screen readers could not read it. It now opens with the formula, what each of the four parts means, the book's rough way to work out how much money is enough, and its first steps. A dated note marks the new part, and the facts were checked against the book.

@@ -7,7 +7,7 @@ description: "My review of Oh Crap! I Have a Toddler by Jamie Glowacki, with cha
 cover: "./images/i-have-a-toddler.jpg"
 dateRead: 2024-06-29
 dateCreated: 2024-06-29
-dateUpdated: 2026-12-14
+dateUpdated: 2027-01-02
 category: "Parenting"
 type: book
 hasSummaries: true
@@ -20,6 +20,60 @@ tags:
   - Parenting
   - Toddlers
 ---
+
+## What Is the Book About?
+
+*Added January 2, 2027, based on the book.*
+
+Oh Crap! I Have a Toddler is a 2019 parenting book by Jamie Glowacki, a former social worker who trains kids to use the potty for a living. It is about behavior, not potty training. That is her other book, Oh Crap! Potty Training.
+
+Her main idea is that bad behavior is a symptom. Your kid may be acting out a feeling, testing a limit, curious, or just bored ("Bored. Not bad."). So look for the reason first, and start with yourself: how you run the day and how you react. She thinks kids under six need clear rules more than endless choices.
+
+Most of her examples are about kids from three to five. She writes for parents of typically developing kids and says so, and she swears a lot.
+
+### All 19 Chapters in Short
+
+**The parent part**
+
+1. **Boundaries:** a no stays a no, whatever the crying. If you already know you will give in, say yes right away, so the whining isn't what wins.
+2. **Parenting philosophies:** be firm and loving at the same time, and change course when your approach stops working.
+3. **Connection:** kids run on an "emotional gas tank". Twenty to thirty minutes of your full attention fills it better than a whole day of half attention.
+4. **Parents' self-care:** put on your own oxygen mask first. Sleep, movement and time alone count.
+5. **Not enough time:** seven steps for finding time. Decide what you want the time for, pick three priorities, then cut the busywork that only feels productive.
+6. **Parental anxiety:** too much advice can freeze you. Come back to the present, and trust what you know about your own child.
+7. **Reactionary parenting:** when you explode over something small, the cause is often an old wound or a value of yours that got stepped on. Learn which.
+
+**The kid part**
+
+8. **Stop educating:** learning at this age should be play. Early academics can wait.
+9. **Executive functioning:** planning, focus and self-control are still growing, so break tasks into small steps.
+10. **Stop talking so much:** leave kids room to notice things and have their own opinion, even if they say the sky is pink.
+11. **Cultivating creativity:** choose open-ended art and simple toys, and don't expect a finished product.
+12. **Proprioception and vestibular movement:** kids need to spin, climb, jump and take some physical risks. She calls this Big Play, and thinks it may be the most important topic in the book.
+13. **Free play versus structured play:** free play is led by kids. Soccer practice doesn't count, and boredom is useful.
+14. **More sleep, lots more:** if bedtime is a fight, it is probably too late. Move it earlier, 15 minutes at a time.
+15. **Validating feelings:** accept the feeling without fixing everything or giving in. Say "yes, and" instead of "yes, but".
+16. **Discipline and why time-outs suck:** ten things to do instead, listed below.
+17. **They just don't listen:** go to your child, make eye contact, and use very few words. "Shoes on" is enough.
+18. **Transitions:** start early, say what happens next in short steps, and use a timer or a picture list.
+19. **Food and behavior:** she thinks food can be behind very frequent meltdowns, and sends parents to a doctor to check for allergies. She says she is not an allergy expert, so ask your doctor before cutting foods out.
+
+### What to Do Instead of a Time-Out
+
+Chapter 16 gives ten options, in no special order:
+
+1. Leave the room yourself until you are calm, and say you will be back.
+2. Whisper instead of yelling.
+3. Kneel down to eye level.
+4. Take a break together, or offer one alone. It is not a punishment.
+5. Give a tight hug.
+6. Once things are calmer, talk about the feeling in a few words.
+7. Leave the party, the shop or the park.
+8. Do what you said you would do. She gives one chance, not three.
+9. Use a consequence that is small, immediate and fits what happened. If blocks are being thrown, the blocks go away.
+10. Use a firm, low voice, and don't turn it into a question.
+
+Not everyone agrees with her about time-outs. The American Academy of Pediatrics [still suggests them](https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Disciplining-Your-Child.aspx) for when a specific rule is broken: warn first, stay calm, and keep it to about one minute per year of age. If your child's outbursts put anyone in danger, Glowacki says to get help.
 
 ## Summary
 
