@@ -60,7 +60,7 @@ Most of her examples are about kids from three to five. She writes for parents o
 
 ### What to Do Instead of a Time-Out
 
-Chapter 16 gives ten options, in no special order:
+Chapter 16 gives ten options, in no special order. The safety notes in steps 1 and 5 are additions, not from the book.
 
 1. Take a short break yourself until you are calm, and say you will be back. Make sure your child is somewhere safe first.
 2. Whisper instead of yelling.
