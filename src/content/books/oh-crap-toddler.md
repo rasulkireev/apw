@@ -37,9 +37,9 @@ Most of her examples are about kids from three to five. She writes for parents o
 
 1. **Boundaries:** a no stays a no, whatever the crying. If you already know you will give in, say yes right away, so the whining isn't what wins.
 2. **Parenting philosophies:** be firm and loving at the same time, and change course when your approach stops working.
-3. **Connection:** kids run on an "emotional gas tank". Twenty to thirty minutes of your full attention fills it better than a whole day of half attention.
+3. **Connection:** kids run on an "emotional gas tank". Short bursts of your full attention, repeated through the day, fill it better than hours of half attention. Two-year-olds need them more often than five-year-olds.
 4. **Parents' self-care:** put on your own oxygen mask first. Sleep, movement and time alone count.
-5. **Not enough time:** seven steps for finding time. Decide what you want the time for, pick three priorities, then cut the busywork that only feels productive.
+5. **Not enough time:** seven steps for finding time. Decide what you want the time for, pick no more than three priorities at a time, then cut the busywork that only feels productive.
 6. **Parental anxiety:** too much advice can freeze you. Come back to the present, and trust what you know about your own child.
 7. **Reactionary parenting:** when you explode over something small, the cause is often an old wound or a value of yours that got stepped on. Learn which.
 
@@ -49,31 +49,31 @@ Most of her examples are about kids from three to five. She writes for parents o
 9. **Executive functioning:** planning, focus and self-control are still growing, so break tasks into small steps.
 10. **Stop talking so much:** leave kids room to notice things and have their own opinion, even if they say the sky is pink.
 11. **Cultivating creativity:** choose open-ended art and simple toys, and don't expect a finished product.
-12. **Proprioception and vestibular movement:** kids need to spin, climb, jump and take some physical risks. She calls this Big Play, and thinks it may be the most important topic in the book.
+12. **Proprioception and vestibular movement:** kids need to spin, climb, jump and take reasonable physical risks. She calls this Big Play, and thinks it may be the most important topic in the book.
 13. **Free play versus structured play:** free play is led by kids. Soccer practice doesn't count, and boredom is useful.
-14. **More sleep, lots more:** if bedtime is a fight, it is probably too late. Move it earlier, 15 minutes at a time.
+14. **More sleep, lots more:** if bedtime is a fight, it is probably too late. Move it earlier, 15 minutes at a time. Frequent snoring is worth a trip to the doctor.
 15. **Validating feelings:** accept the feeling without fixing everything or giving in. Say "yes, and" instead of "yes, but".
 16. **Discipline and why time-outs suck:** ten things to do instead, listed below.
-17. **They just don't listen:** go to your child, make eye contact, and use very few words. "Shoes on" is enough.
+17. **They just don't listen:** go to your child, make eye contact, use very few words ("Shoes on" is enough), then wait. She says it can take a toddler up to 45 seconds to hear you.
 18. **Transitions:** start early, say what happens next in short steps, and use a timer or a picture list.
-19. **Food and behavior:** she thinks food can be behind very frequent meltdowns, and sends parents to a doctor to check for allergies. She says she is not an allergy expert, so ask your doctor before cutting foods out.
+19. **Food and behavior:** she thinks food can be behind very frequent meltdowns, and sends parents to a doctor to check for allergies. She also says you can try diet changes on your own, but she is not an allergy expert. It is safer to ask your doctor before cutting foods out.
 
 ### What to Do Instead of a Time-Out
 
 Chapter 16 gives ten options, in no special order:
 
-1. Leave the room yourself until you are calm, and say you will be back.
+1. Take a short break yourself until you are calm, and say you will be back. Make sure your child is somewhere safe first.
 2. Whisper instead of yelling.
 3. Kneel down to eye level.
 4. Take a break together, or offer one alone. It is not a punishment.
-5. Give a tight hug.
+5. Offer a tight hug, and let go if your child pushes away.
 6. Once things are calmer, talk about the feeling in a few words.
 7. Leave the party, the shop or the park.
 8. Do what you said you would do. She gives one chance, not three.
 9. Use a consequence that is small, immediate and fits what happened. If blocks are being thrown, the blocks go away.
 10. Use a firm, low voice, and don't turn it into a question.
 
-Not everyone agrees with her about time-outs. The American Academy of Pediatrics [still suggests them](https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Disciplining-Your-Child.aspx) for when a specific rule is broken: warn first, stay calm, and keep it to about one minute per year of age. If your child's outbursts put anyone in danger, Glowacki says to get help.
+Not everyone agrees with her about time-outs. The American Academy of Pediatrics [still suggests them](https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Disciplining-Your-Child.aspx) for when a specific rule is broken: warn first, stay calm, and keep it to about one minute per year of age. Glowacki says to get help if your child's outbursts put anyone in danger, or if breaks and normal consequences don't work.
 
 ## Summary
 
